@@ -1,0 +1,1341 @@
+category,ticker,fiscal_year,check_name,status,details
+Project Files,ALL,ALL,Required File Exists,PASS,database/financial_health.db
+Project Files,ALL,ALL,Required File Exists,PASS,data/kpi/financial_kpis.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/kpi/kpi_data_dictionary.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/kpi/kpi_calculation_summary.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/kpi/kpi_data_quality.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/03_revenue_growth_yoy.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/04_revenue_cagr.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/05_gross_profit_margin.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/06_operating_profit_margin.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/07_net_profit_margin.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/08_current_ratio.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/09_working_capital.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/10_debt_to_equity_ratio.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/11_debt_to_assets_ratio.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/12_return_on_assets.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/13_return_on_equity.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/14_free_cash_flow.csv
+Project Files,ALL,ALL,Required File Exists,PASS,data/analytics/15_free_cash_flow_growth.csv
+Database Integrity,ALL,ALL,SQLite Integrity,PASS,ok
+Database Integrity,ALL,ALL,Foreign Key Integrity,PASS,Violations: 0
+Database Integrity,ALL,ALL,Source Company-Year Coverage,PASS,Source records: 15
+Database Integrity,ALL,ALL,No Source Validation Failures,PASS,
+Dataset Structure,ALL,ALL,Column Structure,PASS,Actual columns: 38
+Dataset Structure,ALL,ALL,Record Count,PASS,Actual records: 15
+Dataset Structure,ALL,ALL,Unique Company-Year Records,PASS,
+Dataset Structure,ALL,ALL,Complete Company-Year Coverage,PASS,
+Dataset Structure,AAPL,2021,Company-Year Metadata,PASS,
+Dataset Structure,AAPL,2022,Company-Year Metadata,PASS,
+Dataset Structure,AAPL,2023,Company-Year Metadata,PASS,
+Dataset Structure,AAPL,2024,Company-Year Metadata,PASS,
+Dataset Structure,AAPL,2025,Company-Year Metadata,PASS,
+Dataset Structure,GOOGL,2021,Company-Year Metadata,PASS,
+Dataset Structure,GOOGL,2022,Company-Year Metadata,PASS,
+Dataset Structure,GOOGL,2023,Company-Year Metadata,PASS,
+Dataset Structure,GOOGL,2024,Company-Year Metadata,PASS,
+Dataset Structure,GOOGL,2025,Company-Year Metadata,PASS,
+Dataset Structure,MSFT,2021,Company-Year Metadata,PASS,
+Dataset Structure,MSFT,2022,Company-Year Metadata,PASS,
+Dataset Structure,MSFT,2023,Company-Year Metadata,PASS,
+Dataset Structure,MSFT,2024,Company-Year Metadata,PASS,
+Dataset Structure,MSFT,2025,Company-Year Metadata,PASS,
+Independent Financial Formulas,AAPL,2021,revenue_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,net_income_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,operating_income_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,total_assets_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,gross_profit_margin,PASS,Actual: 41.77935962516778; Expected: 41.77935962516777514440280249
+Independent Financial Formulas,AAPL,2021,operating_profit_margin,PASS,Actual: 29.782377527561593; Expected: 29.78237752756159500515284965
+Independent Financial Formulas,AAPL,2021,net_profit_margin,PASS,Actual: 25.88179335569424; Expected: 25.88179335569424056290440302
+Independent Financial Formulas,AAPL,2021,return_on_assets,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,return_on_equity,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,current_ratio,PASS,Actual: 1.0745531195957954; Expected: 1.074553119595795379380145201
+Independent Financial Formulas,AAPL,2021,cash_ratio,PASS,Actual: 0.2784485300563432; Expected: 0.2784485300563431913994947442
+Independent Financial Formulas,AAPL,2021,working_capital,PASS,Actual: 9355000000; Expected: 9355000000
+Independent Financial Formulas,AAPL,2021,working_capital_to_revenue,PASS,Actual: 2.557289573748623; Expected: 2.557289573748622945352457650
+Independent Financial Formulas,AAPL,2021,operating_cash_flow_ratio,PASS,Actual: 0.8291135709788733; Expected: 0.8291135709788732955586901603
+Independent Financial Formulas,AAPL,2021,total_debt,PASS,Actual: 124719000000; Expected: 124719000000
+Independent Financial Formulas,AAPL,2021,debt_to_equity_ratio,PASS,Actual: 1.9768426058012363; Expected: 1.976842605801236329053732763
+Independent Financial Formulas,AAPL,2021,debt_to_assets_ratio,PASS,Actual: 35.532276169366554; Expected: 35.53227616936655631591842782
+Independent Financial Formulas,AAPL,2021,liabilities_to_assets_ratio,PASS,Actual: 82.02574344305731; Expected: 82.02574344305730451678338015
+Independent Financial Formulas,AAPL,2021,equity_to_assets_ratio,PASS,Actual: 17.974256556942695; Expected: 17.97425655694269548321661985
+Independent Financial Formulas,AAPL,2021,asset_turnover_ratio,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,equity_multiplier,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,operating_expense_ratio,PASS,Actual: 11.99698209760618; Expected: 11.99698209760618013924995285
+Independent Financial Formulas,AAPL,2021,cost_of_revenue_ratio,PASS,Actual: 58.22064037483222; Expected: 58.22064037483222485559719751
+Independent Financial Formulas,AAPL,2021,free_cash_flow,PASS,Actual: 92953000000; Expected: 92953000000
+Independent Financial Formulas,AAPL,2021,free_cash_flow_margin,PASS,Actual: 25.40969938521173; Expected: 25.40969938521173154883452655
+Independent Financial Formulas,AAPL,2021,operating_cash_flow_margin,PASS,Actual: 28.439903011615097; Expected: 28.43990301161509716606937348
+Independent Financial Formulas,AAPL,2021,free_cash_flow_growth,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2021,capital_expenditure_to_revenue,PASS,Actual: 3.030203626403366; Expected: 3.030203626403365617234846932
+Independent Financial Formulas,AAPL,2021,cash_conversion_ratio,PASS,Actual: 1.0988381918039714; Expected: 1.098838191803971271651880017
+Independent Financial Formulas,AAPL,2022,revenue_growth_yoy,PASS,Actual: 7.7937876041846055; Expected: 7.793787604184605964184277900
+Independent Financial Formulas,AAPL,2022,net_income_growth_yoy,PASS,Actual: 5.410857625686523; Expected: 5.410857625686523024926066800
+Independent Financial Formulas,AAPL,2022,operating_income_growth_yoy,PASS,Actual: 9.626522501353845; Expected: 9.626522501353844459334183900
+Independent Financial Formulas,AAPL,2022,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2022,total_assets_growth_yoy,PASS,Actual: 0.49942735369029234; Expected: 0.499427353690292363006478600
+Independent Financial Formulas,AAPL,2022,gross_profit_margin,PASS,Actual: 43.30963056136009; Expected: 43.30963056136008601976019963
+Independent Financial Formulas,AAPL,2022,operating_profit_margin,PASS,Actual: 30.288744395528592; Expected: 30.28874439552859548396258952
+Independent Financial Formulas,AAPL,2022,net_profit_margin,PASS,Actual: 25.309640705199733; Expected: 25.30964070519973220263334077
+Independent Financial Formulas,AAPL,2022,return_on_assets,PASS,Actual: 28.362915040276686; Expected: 28.36291504027668641306587359
+Independent Financial Formulas,AAPL,2022,return_on_equity,PASS,Actual: 175.45929220653645; Expected: 175.4592922065364532972345775
+Independent Financial Formulas,AAPL,2022,current_ratio,PASS,Actual: 0.8793560286267226; Expected: 0.8793560286267226039407203439
+Independent Financial Formulas,AAPL,2022,cash_ratio,PASS,Actual: 0.15356340351469652; Expected: 0.1535634035146965229702172981
+Independent Financial Formulas,AAPL,2022,working_capital,PASS,Actual: -18577000000; Expected: -18577000000
+Independent Financial Formulas,AAPL,2022,working_capital_to_revenue,PASS,Actual: -4.711052727678481; Expected: -4.711052727678480858574587653
+Independent Financial Formulas,AAPL,2022,operating_cash_flow_ratio,PASS,Actual: 0.7932810328479952; Expected: 0.7932810328479952202205452585
+Independent Financial Formulas,AAPL,2022,total_debt,PASS,Actual: 120069000000; Expected: 120069000000
+Independent Financial Formulas,AAPL,2022,debt_to_equity_ratio,PASS,Actual: 2.3695334701610355; Expected: 2.369533470161035680454688980
+Independent Financial Formulas,AAPL,2022,debt_to_assets_ratio,PASS,Actual: 34.03750478377344; Expected: 34.03750478377344048985840031
+Independent Financial Formulas,AAPL,2022,liabilities_to_assets_ratio,PASS,Actual: 85.63535598361469; Expected: 85.63535598361469008235177389
+Independent Financial Formulas,AAPL,2022,equity_to_assets_ratio,PASS,Actual: 14.364644016385311; Expected: 14.36464401638530991764822611
+Independent Financial Formulas,AAPL,2022,asset_turnover_ratio,PASS,Actual: 1.1206368107173357; Expected: 1.120636810717335671261529193
+Independent Financial Formulas,AAPL,2022,equity_multiplier,PASS,Actual: 6.186222112832053; Expected: 6.186222112832052882333292312
+Independent Financial Formulas,AAPL,2022,operating_expense_ratio,PASS,Actual: 13.020886165831492; Expected: 13.02088616583149053579761011
+Independent Financial Formulas,AAPL,2022,cost_of_revenue_ratio,PASS,Actual: 56.69036943863991; Expected: 56.69036943863991398023980037
+Independent Financial Formulas,AAPL,2022,free_cash_flow,PASS,Actual: 111443000000; Expected: 111443000000
+Independent Financial Formulas,AAPL,2022,free_cash_flow_margin,PASS,Actual: 28.261498042238948; Expected: 28.26149804223894828670548376
+Independent Financial Formulas,AAPL,2022,operating_cash_flow_margin,PASS,Actual: 30.977003915522104; Expected: 30.97700391552210342658903248
+Independent Financial Formulas,AAPL,2022,free_cash_flow_growth,PASS,Actual: 19.89177326175594; Expected: 19.89177326175594117457209560
+Independent Financial Formulas,AAPL,2022,capital_expenditure_to_revenue,PASS,Actual: 2.715505873283155; Expected: 2.715505873283155139883548721
+Independent Financial Formulas,AAPL,2022,cash_conversion_ratio,PASS,Actual: 1.2239211246154926; Expected: 1.223921124615492520264921896
+Independent Financial Formulas,AAPL,2023,revenue_growth_yoy,PASS,Actual: -2.8004605303199366; Expected: -2.800460530319936702440607820
+Independent Financial Formulas,AAPL,2023,net_income_growth_yoy,PASS,Actual: -2.8135426790777833; Expected: -2.813542679077783232968948830
+Independent Financial Formulas,AAPL,2023,operating_income_growth_yoy,PASS,Actual: -4.300174987650393; Expected: -4.300174987650393094267270610
+Independent Financial Formulas,AAPL,2023,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2023,total_assets_growth_yoy,PASS,Actual: -0.04875905373417811; Expected: -0.0487590537341781122875650200
+Independent Financial Formulas,AAPL,2023,gross_profit_margin,PASS,Actual: 44.13112957720756; Expected: 44.13112957720756095333759474
+Independent Financial Formulas,AAPL,2023,operating_profit_margin,PASS,Actual: 29.821412265024723; Expected: 29.82141226502472050823799523
+Independent Financial Formulas,AAPL,2023,net_profit_margin,PASS,Actual: 25.30623426432028; Expected: 25.30623426432028386187823682
+Independent Financial Formulas,AAPL,2023,return_on_assets,PASS,Actual: 27.503126160791; Expected: 27.50312616079099665692192963
+Independent Financial Formulas,AAPL,2023,return_on_equity,PASS,Actual: 171.94951160275843; Expected: 171.9495116027584250740130121
+Independent Financial Formulas,AAPL,2023,current_ratio,PASS,Actual: 0.9880116717592975; Expected: 0.9880116717592974922234150907
+Independent Financial Formulas,AAPL,2023,cash_ratio,PASS,Actual: 0.20621713876730807; Expected: 0.2062171387673080628733448950
+Independent Financial Formulas,AAPL,2023,working_capital,PASS,Actual: -1742000000; Expected: -1742000000
+Independent Financial Formulas,AAPL,2023,working_capital_to_revenue,PASS,Actual: -0.4544920881328515; Expected: -0.4544920881328515334542181405
+Independent Financial Formulas,AAPL,2023,operating_cash_flow_ratio,PASS,Actual: 0.7607495802020535; Expected: 0.7607495802020535689707380186
+Independent Financial Formulas,AAPL,2023,total_debt,PASS,Actual: 111088000000; Expected: 111088000000
+Independent Financial Formulas,AAPL,2023,debt_to_equity_ratio,PASS,Actual: 1.7875325845589418; Expected: 1.787532584558941846619251440
+Independent Financial Formulas,AAPL,2023,debt_to_assets_ratio,PASS,Actual: 31.50690759338936; Expected: 31.50690759338935796677661714
+Independent Financial Formulas,AAPL,2023,liabilities_to_assets_ratio,PASS,Actual: 82.37407929480435; Expected: 82.37407929480434394171017888
+Independent Financial Formulas,AAPL,2023,equity_to_assets_ratio,PASS,Actual: 17.625920705195654; Expected: 17.62592070519565605828982112
+Independent Financial Formulas,AAPL,2023,asset_turnover_ratio,PASS,Actual: 1.0868122800699807; Expected: 1.086812280069980633398455776
+Independent Financial Formulas,AAPL,2023,equity_multiplier,PASS,Actual: 6.251998794518605; Expected: 6.251998794518605187115531210
+Independent Financial Formulas,AAPL,2023,operating_expense_ratio,PASS,Actual: 14.30971731218284; Expected: 14.30971731218284044509959951
+Independent Financial Formulas,AAPL,2023,cost_of_revenue_ratio,PASS,Actual: 55.86887042279244; Expected: 55.86887042279243904666240526
+Independent Financial Formulas,AAPL,2023,free_cash_flow,PASS,Actual: 99584000000; Expected: 99584000000
+Independent Financial Formulas,AAPL,2023,free_cash_flow_margin,PASS,Actual: 25.981710737440807; Expected: 25.98171073744080775402115919
+Independent Financial Formulas,AAPL,2023,operating_cash_flow_margin,PASS,Actual: 28.840940814276582; Expected: 28.84094081427658269955777033
+Independent Financial Formulas,AAPL,2023,free_cash_flow_growth,PASS,Actual: -10.641314393905404; Expected: -10.64131439390540455658946726
+Independent Financial Formulas,AAPL,2023,capital_expenditure_to_revenue,PASS,Actual: 2.859230076835775; Expected: 2.859230076835774945536611138
+Independent Financial Formulas,AAPL,2023,cash_conversion_ratio,PASS,Actual: 1.1396773029537606; Expected: 1.139677302953760503118717460
+Independent Financial Formulas,AAPL,2024,revenue_growth_yoy,PASS,Actual: 2.021994077514121; Expected: 2.021994077514121345734897000
+Independent Financial Formulas,AAPL,2024,net_income_growth_yoy,PASS,Actual: -3.3599670086086912; Expected: -3.359967008608691169647920000
+Independent Financial Formulas,AAPL,2024,operating_income_growth_yoy,PASS,Actual: 7.799581805933456; Expected: 7.799581805933456400206472400
+Independent Financial Formulas,AAPL,2024,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,AAPL,2024,total_assets_growth_yoy,PASS,Actual: 3.5160515396374756; Expected: 3.516051539637475431316881400
+Independent Financial Formulas,AAPL,2024,gross_profit_margin,PASS,Actual: 46.206349815233935; Expected: 46.20634981523393046658227524
+Independent Financial Formulas,AAPL,2024,operating_profit_margin,PASS,Actual: 31.510222870075566; Expected: 31.51022287007556868311020753
+Independent Financial Formulas,AAPL,2024,net_profit_margin,PASS,Actual: 23.971255769943866; Expected: 23.97125576994386691728361911
+Independent Financial Formulas,AAPL,2024,return_on_assets,PASS,Actual: 26.12620773367635; Expected: 26.12620773367634618841829916
+Independent Financial Formulas,AAPL,2024,return_on_equity,PASS,Actual: 157.41250755692886; Expected: 157.4125075569288641096258481
+Independent Financial Formulas,AAPL,2024,current_ratio,PASS,Actual: 0.8673125765340832; Expected: 0.8673125765340831783754365277
+Independent Financial Formulas,AAPL,2024,cash_ratio,PASS,Actual: 0.16975259648963673; Expected: 0.1697525964896367182185133113
+Independent Financial Formulas,AAPL,2024,working_capital,PASS,Actual: -23405000000; Expected: -23405000000
+Independent Financial Formulas,AAPL,2024,working_capital_to_revenue,PASS,Actual: -5.985397726546217; Expected: -5.985397726546217090541767361
+Independent Financial Formulas,AAPL,2024,operating_cash_flow_ratio,PASS,Actual: 0.6704045534944896; Expected: 0.6704045534944895460111569686
+Independent Financial Formulas,AAPL,2024,total_debt,PASS,Actual: 106629000000; Expected: 106629000000
+Independent Financial Formulas,AAPL,2024,debt_to_equity_ratio,PASS,Actual: 1.872326602282704; Expected: 1.872326602282704126426690079
+Independent Financial Formulas,AAPL,2024,debt_to_assets_ratio,PASS,Actual: 29.21502548084827; Expected: 29.21502548084826565839224067
+Independent Financial Formulas,AAPL,2024,liabilities_to_assets_ratio,PASS,Actual: 84.39640528248124; Expected: 84.39640528248123184832045592
+Independent Financial Formulas,AAPL,2024,equity_to_assets_ratio,PASS,Actual: 15.603594717518767; Expected: 15.60359471751876815167954408
+Independent Financial Formulas,AAPL,2024,asset_turnover_ratio,PASS,Actual: 1.0898973330564703; Expected: 1.089897333056470302955977385
+Independent Financial Formulas,AAPL,2024,equity_multiplier,PASS,Actual: 6.025080607241217; Expected: 6.025080607241217169342379257
+Independent Financial Formulas,AAPL,2024,operating_expense_ratio,PASS,Actual: 14.696126945158362; Expected: 14.69612694515836178347206772
+Independent Financial Formulas,AAPL,2024,cost_of_revenue_ratio,PASS,Actual: 53.79365018476607; Expected: 53.79365018476606953341772476
+Independent Financial Formulas,AAPL,2024,free_cash_flow,PASS,Actual: 108807000000; Expected: 108807000000
+Independent Financial Formulas,AAPL,2024,free_cash_flow_margin,PASS,Actual: 27.825386474356517; Expected: 27.82538647435651540143465419
+Independent Financial Formulas,AAPL,2024,operating_cash_flow_margin,PASS,Actual: 30.24128274962599; Expected: 30.24128274962599255821090184
+Independent Financial Formulas,AAPL,2024,free_cash_flow_growth,PASS,Actual: 9.2615279562982; Expected: 9.261527956298200514138817500
+Independent Financial Formulas,AAPL,2024,capital_expenditure_to_revenue,PASS,Actual: 2.415896275269477; Expected: 2.415896275269477156776247650
+Independent Financial Formulas,AAPL,2024,cash_conversion_ratio,PASS,Actual: 1.2615643936161134; Expected: 1.261564393616113339592045745
+Independent Financial Formulas,AAPL,2025,revenue_growth_yoy,PASS,Actual: 6.425511782832739; Expected: 6.425511782832738757400232700
+Independent Financial Formulas,AAPL,2025,net_income_growth_yoy,PASS,Actual: 19.495177946573357; Expected: 19.49517794657335495433984810
+Independent Financial Formulas,AAPL,2025,operating_income_growth_yoy,PASS,Actual: 7.981106349824699; Expected: 7.981106349824698091156992600
+Independent Financial Formulas,AAPL,2025,revenue_cagr,PASS,Actual: 3.275991627577457; Expected: 3.275991627577469818286831047914121150500
+Independent Financial Formulas,AAPL,2025,total_assets_growth_yoy,PASS,Actual: -1.5724149268453065; Expected: -1.572414926845306592142035180
+Independent Financial Formulas,AAPL,2025,gross_profit_margin,PASS,Actual: 46.90516410716045; Expected: 46.90516410716044992202536999
+Independent Financial Formulas,AAPL,2025,operating_profit_margin,PASS,Actual: 31.970799762591884; Expected: 31.97079976259188150739737746
+Independent Financial Formulas,AAPL,2025,net_profit_margin,PASS,Actual: 26.91506412181824; Expected: 26.91506412181823861438241450
+Independent Financial Formulas,AAPL,2025,return_on_assets,PASS,Actual: 30.93254683307996; Expected: 30.93254683307995763724056607
+Independent Financial Formulas,AAPL,2025,return_on_equity,PASS,Actual: 171.42244974480232; Expected: 171.4224497448023078747809585
+Independent Financial Formulas,AAPL,2025,current_ratio,PASS,Actual: 0.8932929222186667; Expected: 0.8932929222186667954670321377
+Independent Financial Formulas,AAPL,2025,cash_ratio,PASS,Actual: 0.21695214060169896; Expected: 0.2169521406016989573207913977
+Independent Financial Formulas,AAPL,2025,working_capital,PASS,Actual: -17674000000; Expected: -17674000000
+Independent Financial Formulas,AAPL,2025,working_capital_to_revenue,PASS,Actual: -4.246914054897023; Expected: -4.246914054897023027145744075
+Independent Financial Formulas,AAPL,2025,operating_cash_flow_ratio,PASS,Actual: 0.6730744848488508; Expected: 0.6730744848488507586140275673
+Independent Financial Formulas,AAPL,2025,total_debt,PASS,Actual: 98657000000; Expected: 98657000000
+Independent Financial Formulas,AAPL,2025,debt_to_equity_ratio,PASS,Actual: 1.3380304612588665; Expected: 1.338030461258866450571657196
+Independent Financial Formulas,AAPL,2025,debt_to_assets_ratio,PASS,Actual: 27.46262258483859; Expected: 27.46262258483859024999930409
+Independent Financial Formulas,AAPL,2025,liabilities_to_assets_ratio,PASS,Actual: 79.47533828265705; Expected: 79.47533828265704638390384171
+Independent Financial Formulas,AAPL,2025,equity_to_assets_ratio,PASS,Actual: 20.524661717342955; Expected: 20.52466171734295361609615829
+Independent Financial Formulas,AAPL,2025,asset_turnover_ratio,PASS,Actual: 1.149265210481331; Expected: 1.149265210481330974937208394
+Independent Financial Formulas,AAPL,2025,equity_multiplier,PASS,Actual: 5.54181492619545; Expected: 5.541814926195450058538601042
+Independent Financial Formulas,AAPL,2025,operating_expense_ratio,PASS,Actual: 14.934364344568568; Expected: 14.93436434456856841462799253
+Independent Financial Formulas,AAPL,2025,cost_of_revenue_ratio,PASS,Actual: 53.094835892839555; Expected: 53.09483589283955007797463001
+Independent Financial Formulas,AAPL,2025,free_cash_flow,PASS,Actual: 98767000000; Expected: 98767000000
+Independent Financial Formulas,AAPL,2025,free_cash_flow_margin,PASS,Actual: 23.732882225869314; Expected: 23.73288222586931500068483111
+Independent Financial Formulas,AAPL,2025,operating_cash_flow_margin,PASS,Actual: 26.788190147563085; Expected: 26.78819014756308255699116448
+Independent Financial Formulas,AAPL,2025,free_cash_flow_growth,PASS,Actual: -9.227347505215656; Expected: -9.227347505215657080886340030
+Independent Financial Formulas,AAPL,2025,capital_expenditure_to_revenue,PASS,Actual: 3.0553079216937675; Expected: 3.055307921693767556306333366
+Independent Financial Formulas,AAPL,2025,cash_conversion_ratio,PASS,Actual: 0.995286135166503; Expected: 0.9952861351665029908043924650
+Independent Financial Formulas,GOOGL,2021,revenue_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,net_income_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,operating_income_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,total_assets_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,gross_profit_margin,PASS,Actual: 56.93980290098084; Expected: 56.93980290098083737972418558
+Independent Financial Formulas,GOOGL,2021,operating_profit_margin,PASS,Actual: 30.55228868524319; Expected: 30.55228868524319100129251621
+Independent Financial Formulas,GOOGL,2021,net_profit_margin,PASS,Actual: 29.511677282377917; Expected: 29.51167728237791932059447983
+Independent Financial Formulas,GOOGL,2021,return_on_assets,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,return_on_equity,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,current_ratio,PASS,Actual: 2.928113424845146; Expected: 2.928113424845145827497120802
+Independent Financial Formulas,GOOGL,2021,cash_ratio,PASS,Actual: 0.32597192392691504; Expected: 0.3259719239269150558720079684
+Independent Financial Formulas,GOOGL,2021,working_capital,PASS,Actual: 123889000000; Expected: 123889000000
+Independent Financial Formulas,GOOGL,2021,working_capital_to_revenue,PASS,Actual: 48.08664904497413; Expected: 48.08664904497413026855614683
+Independent Financial Formulas,GOOGL,2021,operating_cash_flow_ratio,PASS,Actual: 1.4264014691692346; Expected: 1.426401469169234600180533508
+Independent Financial Formulas,GOOGL,2021,total_debt,PASS,Actual: 12844000000; Expected: 12844000000
+Independent Financial Formulas,GOOGL,2021,debt_to_equity_ratio,PASS,Actual: 0.05104218411588213; Expected: 0.05104218411588213086414846901
+Independent Financial Formulas,GOOGL,2021,debt_to_assets_ratio,PASS,Actual: 3.575047040092633; Expected: 3.575047040092632797799971052
+Independent Financial Formulas,GOOGL,2021,liabilities_to_assets_ratio,PASS,Actual: 29.95897213222441; Expected: 29.95897213222441185967021833
+Independent Financial Formulas,GOOGL,2021,equity_to_assets_ratio,PASS,Actual: 70.04102786777558; Expected: 70.04102786777558814032978167
+Independent Financial Formulas,GOOGL,2021,asset_turnover_ratio,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,equity_multiplier,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,operating_expense_ratio,PASS,Actual: 26.387514215737646; Expected: 26.38751421573764637843166936
+Independent Financial Formulas,GOOGL,2021,cost_of_revenue_ratio,PASS,Actual: 43.06019709901916; Expected: 43.06019709901916262027581442
+Independent Financial Formulas,GOOGL,2021,free_cash_flow,PASS,Actual: 67012000000; Expected: 67012000000
+Independent Financial Formulas,GOOGL,2021,free_cash_flow_margin,PASS,Actual: 26.010239212535467; Expected: 26.01023921253546656730205677
+Independent Financial Formulas,GOOGL,2021,operating_cash_flow_margin,PASS,Actual: 35.574082915109244; Expected: 35.57408291510924284943544600
+Independent Financial Formulas,GOOGL,2021,free_cash_flow_growth,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2021,capital_expenditure_to_revenue,PASS,Actual: 9.563843702573777; Expected: 9.563843702573776282133389226
+Independent Financial Formulas,GOOGL,2021,cash_conversion_ratio,PASS,Actual: 1.2054239606486656; Expected: 1.205423960648665710941301803
+Independent Financial Formulas,GOOGL,2022,revenue_growth_yoy,PASS,Actual: 9.780815643715771; Expected: 9.780815643715770638534061500
+Independent Financial Formulas,GOOGL,2022,net_income_growth_yoy,PASS,Actual: -21.12372259413676; Expected: -21.12372259413675640840161509
+Independent Financial Formulas,GOOGL,2022,operating_income_growth_yoy,PASS,Actual: -4.919074116421475; Expected: -4.919074116421475214066112760
+Independent Financial Formulas,GOOGL,2022,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2022,total_assets_growth_yoy,PASS,Actual: 1.6689490853624593; Expected: 1.668949085362459222641593500
+Independent Financial Formulas,GOOGL,2022,gross_profit_margin,PASS,Actual: 55.37944250378312; Expected: 55.37944250378311106082676887
+Independent Financial Formulas,GOOGL,2022,operating_profit_margin,PASS,Actual: 26.46127084246701; Expected: 26.46127084246701268579671612
+Independent Financial Formulas,GOOGL,2022,net_profit_margin,PASS,Actual: 21.203807153261963; Expected: 21.20380715326196099506427753
+Independent Financial Formulas,GOOGL,2022,return_on_assets,PASS,Actual: 16.554686335455163; Expected: 16.55468633545516278093997229
+Independent Financial Formulas,GOOGL,2022,return_on_equity,PASS,Actual: 23.621299817440264; Expected: 23.62129981744026436697854775
+Independent Financial Formulas,GOOGL,2022,current_ratio,PASS,Actual: 2.377994227994228; Expected: 2.377994227994227994227994228
+Independent Financial Formulas,GOOGL,2022,cash_ratio,PASS,Actual: 0.3157142857142857; Expected: 0.3157142857142857142857142857
+Independent Financial Formulas,GOOGL,2022,working_capital,PASS,Actual: 95495000000; Expected: 95495000000
+Independent Financial Formulas,GOOGL,2022,working_capital_to_revenue,PASS,Actual: 33.76338231342545; Expected: 33.76338231342544796277701566
+Independent Financial Formulas,GOOGL,2022,operating_cash_flow_ratio,PASS,Actual: 1.3202741702741703; Expected: 1.320274170274170274170274170
+Independent Financial Formulas,GOOGL,2022,total_debt,PASS,Actual: 12857000000; Expected: 12857000000
+Independent Financial Formulas,GOOGL,2022,debt_to_equity_ratio,PASS,Actual: 0.050194421887688176; Expected: 0.05019442188768817540133674808
+Independent Financial Formulas,GOOGL,2022,debt_to_assets_ratio,PASS,Actual: 3.5199198388015245; Expected: 3.519919838801524376889044636
+Independent Financial Formulas,GOOGL,2022,liabilities_to_assets_ratio,PASS,Actual: 29.874282710587412; Expected: 29.87428271058741074948530378
+Independent Financial Formulas,GOOGL,2022,equity_to_assets_ratio,PASS,Actual: 70.12571728941259; Expected: 70.12571728941258925051469622
+Independent Financial Formulas,GOOGL,2022,asset_turnover_ratio,PASS,Actual: 0.7807412233000061; Expected: 0.7807412233000060728856696461
+Independent Financial Formulas,GOOGL,2022,equity_multiplier,PASS,Actual: 1.4268648368680075; Expected: 1.426864836868007538712707694
+Independent Financial Formulas,GOOGL,2022,operating_expense_ratio,PASS,Actual: 28.9181716613161; Expected: 28.91817166131609837503005275
+Independent Financial Formulas,GOOGL,2022,cost_of_revenue_ratio,PASS,Actual: 44.62055749621689; Expected: 44.62055749621688893917323113
+Independent Financial Formulas,GOOGL,2022,free_cash_flow,PASS,Actual: 60010000000; Expected: 60010000000
+Independent Financial Formulas,GOOGL,2022,free_cash_flow_margin,PASS,Actual: 21.217242500954615; Expected: 21.21724250095461680974133420
+Independent Financial Formulas,GOOGL,2022,operating_cash_flow_margin,PASS,Actual: 32.34913518788273; Expected: 32.34913518788273062834999788
+Independent Financial Formulas,GOOGL,2022,free_cash_flow_growth,PASS,Actual: -10.448874828388945; Expected: -10.44887482838894526353488927
+Independent Financial Formulas,GOOGL,2022,capital_expenditure_to_revenue,PASS,Actual: 11.131892686928113; Expected: 11.13189268692811381860866368
+Independent Financial Formulas,GOOGL,2022,cash_conversion_ratio,PASS,Actual: 1.5256286266924566; Expected: 1.525628626692456479690522244
+Independent Financial Formulas,GOOGL,2023,revenue_growth_yoy,PASS,Actual: 8.682770227269513; Expected: 8.682770227269513074714675600
+Independent Financial Formulas,GOOGL,2023,net_income_growth_yoy,PASS,Actual: 23.049089575135064; Expected: 23.04908957513506302941372640
+Independent Financial Formulas,GOOGL,2023,operating_income_growth_yoy,PASS,Actual: 12.627936185564256; Expected: 12.62793618556425536463483070
+Independent Financial Formulas,GOOGL,2023,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2023,total_assets_growth_yoy,PASS,Actual: 10.164702790310571; Expected: 10.16470279031056988917604800
+Independent Financial Formulas,GOOGL,2023,gross_profit_margin,PASS,Actual: 56.625047984020505; Expected: 56.62504798402050788239197902
+Independent Financial Formulas,GOOGL,2023,operating_profit_margin,PASS,Actual: 27.421810445226647; Expected: 27.42181044522664723449384178
+Independent Financial Formulas,GOOGL,2023,net_profit_margin,PASS,Actual: 24.006649446638516; Expected: 24.00664944663851604130204233
+Independent Financial Formulas,GOOGL,2023,return_on_assets,PASS,Actual: 19.226059589190992; Expected: 19.22605958919099179840970435
+Independent Financial Formulas,GOOGL,2023,return_on_equity,PASS,Actual: 27.355645635125843; Expected: 27.35564563512584264248234088
+Independent Financial Formulas,GOOGL,2023,current_ratio,PASS,Actual: 2.096584936563424; Expected: 2.096584936563424352800254235
+Independent Financial Formulas,GOOGL,2023,cash_ratio,PASS,Actual: 0.29393502334563765; Expected: 0.2939350233456376659251472853
+Independent Financial Formulas,GOOGL,2023,working_capital,PASS,Actual: 89716000000; Expected: 89716000000
+Independent Financial Formulas,GOOGL,2023,working_capital_to_revenue,PASS,Actual: 29.18599582295035; Expected: 29.18599582295035036467855586
+Independent Financial Formulas,GOOGL,2023,operating_cash_flow_ratio,PASS,Actual: 1.2436257853179162; Expected: 1.243625785317916249052729362
+Independent Financial Formulas,GOOGL,2023,total_debt,PASS,Actual: 12870000000; Expected: 12870000000
+Independent Financial Formulas,GOOGL,2023,debt_to_equity_ratio,PASS,Actual: 0.045416209387428144; Expected: 0.04541620938742814393444821246
+Independent Financial Formulas,GOOGL,2023,debt_to_assets_ratio,PASS,Actual: 3.19837372512376; Expected: 3.198373725123759915704089545
+Independent Financial Formulas,GOOGL,2023,liabilities_to_assets_ratio,PASS,Actual: 29.576383228294794; Expected: 29.57638322829479711326268912
+Independent Financial Formulas,GOOGL,2023,equity_to_assets_ratio,PASS,Actual: 70.4236167717052; Expected: 70.42361677170520288673731088
+Independent Financial Formulas,GOOGL,2023,asset_turnover_ratio,PASS,Actual: 0.8008639286347009; Expected: 0.8008639286347009598049126171
+Independent Financial Formulas,GOOGL,2023,equity_multiplier,PASS,Actual: 1.4228420289774486; Expected: 1.422842028977448598113518793
+Independent Financial Formulas,GOOGL,2023,operating_expense_ratio,PASS,Actual: 29.203237538793857; Expected: 29.20323753879386064789813724
+Independent Financial Formulas,GOOGL,2023,cost_of_revenue_ratio,PASS,Actual: 43.37495201597949; Expected: 43.37495201597949211760802098
+Independent Financial Formulas,GOOGL,2023,free_cash_flow,PASS,Actual: 69495000000; Expected: 69495000000
+Independent Financial Formulas,GOOGL,2023,free_cash_flow_margin,PASS,Actual: 22.60779325556127; Expected: 22.60779325556126664801525079
+Independent Financial Formulas,GOOGL,2023,operating_cash_flow_margin,PASS,Actual: 33.09954000403391; Expected: 33.09954000403391087659485872
+Independent Financial Formulas,GOOGL,2023,free_cash_flow_growth,PASS,Actual: 15.805699050158307; Expected: 15.80569905015830694884185970
+Independent Financial Formulas,GOOGL,2023,capital_expenditure_to_revenue,PASS,Actual: 10.491746748472645; Expected: 10.49174674847264422857960793
+Independent Financial Formulas,GOOGL,2023,cash_conversion_ratio,PASS,Actual: 1.3787654990175486; Expected: 1.378765499017548614404769971
+Independent Financial Formulas,GOOGL,2024,revenue_growth_yoy,PASS,Actual: 13.866243322901553; Expected: 13.86624332290155305568748900
+Independent Financial Formulas,GOOGL,2024,net_income_growth_yoy,PASS,Actual: 35.67043837658378; Expected: 35.67043837658377938884748290
+Independent Financial Formulas,GOOGL,2024,operating_income_growth_yoy,PASS,Actual: 33.3325424412466; Expected: 33.33254244124660410710260640
+Independent Financial Formulas,GOOGL,2024,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,GOOGL,2024,total_assets_growth_yoy,PASS,Actual: 11.894868685262132; Expected: 11.89486868526213244796119210
+Independent Financial Formulas,GOOGL,2024,gross_profit_margin,PASS,Actual: 58.20043540617911; Expected: 58.20043540617911078858801547
+Independent Financial Formulas,GOOGL,2024,operating_profit_margin,PASS,Actual: 32.1097772114577; Expected: 32.10977721145769646132484615
+Independent Financial Formulas,GOOGL,2024,net_profit_margin,PASS,Actual: 28.603671811164; Expected: 28.60367181116399728013987852
+Independent Financial Formulas,GOOGL,2024,return_on_assets,PASS,Actual: 23.484016851033488; Expected: 23.48401685103348626865951717
+Independent Financial Formulas,GOOGL,2024,return_on_equity,PASS,Actual: 32.90849238162386; Expected: 32.90849238162386209186096772
+Independent Financial Formulas,GOOGL,2024,current_ratio,PASS,Actual: 1.8369313974102914; Expected: 1.836931397410291510513677880
+Independent Financial Formulas,GOOGL,2024,cash_ratio,PASS,Actual: 0.2633019905298355; Expected: 0.2633019905298355063845066314
+Independent Financial Formulas,GOOGL,2024,working_capital,PASS,Actual: 74589000000; Expected: 74589000000
+Independent Financial Formulas,GOOGL,2024,working_capital_to_revenue,PASS,Actual: 21.310046911873105; Expected: 21.31004691187310366895416807
+Independent Financial Formulas,GOOGL,2024,operating_cash_flow_ratio,PASS,Actual: 1.405926707210341; Expected: 1.405926707210340881039473979
+Independent Financial Formulas,GOOGL,2024,total_debt,PASS,Actual: 14182000000; Expected: 14182000000
+Independent Financial Formulas,GOOGL,2024,debt_to_equity_ratio,PASS,Actual: 0.0436256475249474; Expected: 0.04362564752494739821092394581
+Independent Financial Formulas,GOOGL,2024,debt_to_assets_ratio,PASS,Actual: 3.1497636899896944; Expected: 3.149763689989694751430297431
+Independent Financial Formulas,GOOGL,2024,liabilities_to_assets_ratio,PASS,Actual: 27.800184783767456; Expected: 27.80018478376745673572367720
+Independent Financial Formulas,GOOGL,2024,equity_to_assets_ratio,PASS,Actual: 72.19981521623254; Expected: 72.19981521623254326427632280
+Independent Financial Formulas,GOOGL,2024,asset_turnover_ratio,PASS,Actual: 0.8210140644204877; Expected: 0.8210140644204877041874255261
+Independent Financial Formulas,GOOGL,2024,equity_multiplier,PASS,Actual: 1.4013144595480744; Expected: 1.401314459548074410440733455
+Independent Financial Formulas,GOOGL,2024,operating_expense_ratio,PASS,Actual: 26.090658194721417; Expected: 26.09065819472141432726316932
+Independent Financial Formulas,GOOGL,2024,cost_of_revenue_ratio,PASS,Actual: 41.79956459382089; Expected: 41.79956459382088921141198453
+Independent Financial Formulas,GOOGL,2024,free_cash_flow,PASS,Actual: 72764000000; Expected: 72764000000
+Independent Financial Formulas,GOOGL,2024,free_cash_flow_margin,PASS,Actual: 20.788645155392008; Expected: 20.78864515539200841099600592
+Independent Financial Formulas,GOOGL,2024,operating_cash_flow_margin,PASS,Actual: 35.79787325223274; Expected: 35.79787325223274231610945723
+Independent Financial Formulas,GOOGL,2024,free_cash_flow_growth,PASS,Actual: 4.7039355349305705; Expected: 4.703935534930570544643499500
+Independent Financial Formulas,GOOGL,2024,capital_expenditure_to_revenue,PASS,Actual: 15.009228096840735; Expected: 15.00922809684073390511345131
+Independent Financial Formulas,GOOGL,2024,cash_conversion_ratio,PASS,Actual: 1.2515132144069998; Expected: 1.251513214406999740306438403
+Independent Financial Formulas,GOOGL,2025,revenue_growth_yoy,PASS,Actual: 15.090081081544376; Expected: 15.09008108154437771771737450
+Independent Financial Formulas,GOOGL,2025,net_income_growth_yoy,PASS,Actual: 32.01422321660441; Expected: 32.01422321660440679997602830
+Independent Financial Formulas,GOOGL,2025,operating_income_growth_yoy,PASS,Actual: 14.813595515615269; Expected: 14.81359551561526826230091650
+Independent Financial Formulas,GOOGL,2025,revenue_cagr,PASS,Actual: 11.822709300933298; Expected: 11.82270930093330003916652945086542045160
+Independent Financial Formulas,GOOGL,2025,total_assets_growth_yoy,PASS,Actual: 32.209454177179204; Expected: 32.20945417717920471909313810
+Independent Financial Formulas,GOOGL,2025,gross_profit_margin,PASS,Actual: 59.65231508603998; Expected: 59.65231508603997656614602468
+Independent Financial Formulas,GOOGL,2025,operating_profit_margin,PASS,Actual: 32.032638592380025; Expected: 32.03263859238002561836578657
+Independent Financial Formulas,GOOGL,2025,net_profit_margin,PASS,Actual: 32.80987796522654; Expected: 32.80987796522654380442661530
+Independent Financial Formulas,GOOGL,2025,return_on_assets,PASS,Actual: 25.2827016164899; Expected: 25.28270161648989944879999464
+Independent Financial Formulas,GOOGL,2025,return_on_equity,PASS,Actual: 35.70478247421149; Expected: 35.70478247421148674476496895
+Independent Financial Formulas,GOOGL,2025,current_ratio,PASS,Actual: 2.005333592875566; Expected: 2.005333592875565720959657404
+Independent Financial Formulas,GOOGL,2025,cash_ratio,PASS,Actual: 0.2988758577059711; Expected: 0.2988758577059710934838678281
+Independent Financial Formulas,GOOGL,2025,working_capital,PASS,Actual: 103293000000; Expected: 103293000000
+Independent Financial Formulas,GOOGL,2025,working_capital_to_revenue,PASS,Actual: 25.641452104578537; Expected: 25.64145210457853816441430259
+Independent Financial Formulas,GOOGL,2025,operating_cash_flow_ratio,PASS,Actual: 1.603124239622366; Expected: 1.603124239622366051876003698
+Independent Financial Formulas,GOOGL,2025,total_debt,PASS,Actual: 48543000000; Expected: 48543000000
+Independent Financial Formulas,GOOGL,2025,debt_to_equity_ratio,PASS,Actual: 0.11689643962289141; Expected: 0.1168964396228914066921122657
+Independent Financial Formulas,GOOGL,2025,debt_to_assets_ratio,PASS,Actual: 8.154636213821707; Expected: 8.154636213821707731306727411
+Independent Financial Formulas,GOOGL,2025,liabilities_to_assets_ratio,PASS,Actual: 30.24050826416432; Expected: 30.24050826416431903588389349
+Independent Financial Formulas,GOOGL,2025,equity_to_assets_ratio,PASS,Actual: 69.75949173583568; Expected: 69.75949173583568096411610651
+Independent Financial Formulas,GOOGL,2025,asset_turnover_ratio,PASS,Actual: 0.7705820071408281; Expected: 0.7705820071408281103394714869
+Independent Financial Formulas,GOOGL,2025,equity_multiplier,PASS,Actual: 1.4122218035007814; Expected: 1.412221803500781388237169227
+Independent Financial Formulas,GOOGL,2025,operating_expense_ratio,PASS,Actual: 27.619676493659952; Expected: 27.61967649365995094778023811
+Independent Financial Formulas,GOOGL,2025,cost_of_revenue_ratio,PASS,Actual: 40.34768491396002; Expected: 40.34768491396002343385397532
+Independent Financial Formulas,GOOGL,2025,free_cash_flow,PASS,Actual: 73266000000; Expected: 73266000000
+Independent Financial Formulas,GOOGL,2025,free_cash_flow_margin,PASS,Actual: 18.187550268595658; Expected: 18.18755026859565679333525306
+Independent Financial Formulas,GOOGL,2025,operating_cash_flow_margin,PASS,Actual: 40.888351587246426; Expected: 40.88835158724642286190906473
+Independent Financial Formulas,GOOGL,2025,free_cash_flow_growth,PASS,Actual: 0.6899015996921555; Expected: 0.689901599692155461491946600
+Independent Financial Formulas,GOOGL,2025,capital_expenditure_to_revenue,PASS,Actual: 22.700801318650765; Expected: 22.70080131865076606857381168
+Independent Financial Formulas,GOOGL,2025,cash_conversion_ratio,PASS,Actual: 1.2462207762729818; Expected: 1.246220776272981765907543315
+Independent Financial Formulas,MSFT,2021,revenue_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,net_income_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,operating_income_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,total_assets_growth_yoy,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,gross_profit_margin,PASS,Actual: 68.9258007710247; Expected: 68.92580077102470134691352149
+Independent Financial Formulas,MSFT,2021,operating_profit_margin,PASS,Actual: 41.5948788729713; Expected: 41.59487887297130074722764266
+Independent Financial Formulas,MSFT,2021,net_profit_margin,PASS,Actual: 36.451739564989765; Expected: 36.45173956498976726476607491
+Independent Financial Formulas,MSFT,2021,return_on_assets,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,return_on_equity,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,current_ratio,PASS,Actual: 2.0799936835218875; Expected: 2.079993683521887724601554305
+Independent Financial Formulas,MSFT,2021,cash_ratio,PASS,Actual: 0.1604385440517951; Expected: 0.1604385440517951205206582673
+Independent Financial Formulas,MSFT,2021,working_capital,PASS,Actual: 95749000000; Expected: 95749000000
+Independent Financial Formulas,MSFT,2021,working_capital_to_revenue,PASS,Actual: 56.963614297272855; Expected: 56.96361429727285707486554662
+Independent Financial Formulas,MSFT,2021,operating_cash_flow_ratio,PASS,Actual: 0.8655830898857394; Expected: 0.8655830898857394227190182388
+Independent Financial Formulas,MSFT,2021,total_debt,PASS,Actual: 58146000000; Expected: 58146000000
+Independent Financial Formulas,MSFT,2021,debt_to_equity_ratio,PASS,Actual: 0.4095134800123954; Expected: 0.4095134800123954136969321351
+Independent Financial Formulas,MSFT,2021,debt_to_assets_ratio,PASS,Actual: 17.42050877976146; Expected: 17.42050877976145892941137699
+Independent Financial Formulas,MSFT,2021,liabilities_to_assets_ratio,PASS,Actual: 57.46047534446445; Expected: 57.46047534446445102897426141
+Independent Financial Formulas,MSFT,2021,equity_to_assets_ratio,PASS,Actual: 42.53952465553555; Expected: 42.53952465553554897102573859
+Independent Financial Formulas,MSFT,2021,asset_turnover_ratio,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,equity_multiplier,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,operating_expense_ratio,PASS,Actual: 27.3309218980534; Expected: 27.33092189805340059968587883
+Independent Financial Formulas,MSFT,2021,cost_of_revenue_ratio,PASS,Actual: 31.074199228975296; Expected: 31.07419922897529865308647851
+Independent Financial Formulas,MSFT,2021,free_cash_flow,PASS,Actual: 56118000000; Expected: 56118000000
+Independent Financial Formulas,MSFT,2021,free_cash_flow_margin,PASS,Actual: 33.386083480081865; Expected: 33.38608348008186188187140069
+Independent Financial Formulas,MSFT,2021,operating_cash_flow_margin,PASS,Actual: 45.65465708438437; Expected: 45.65465708438437009185664652
+Independent Financial Formulas,MSFT,2021,free_cash_flow_growth,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2021,capital_expenditure_to_revenue,PASS,Actual: 12.268573604302508; Expected: 12.26857360430250820998524582
+Independent Financial Formulas,MSFT,2021,cash_conversion_ratio,PASS,Actual: 1.2524685413980512; Expected: 1.252468541398051280377340014
+Independent Financial Formulas,MSFT,2022,revenue_growth_yoy,PASS,Actual: 17.956070629670172; Expected: 17.95607062967017276664604250
+Independent Financial Formulas,MSFT,2022,net_income_growth_yoy,PASS,Actual: 18.715216007572913; Expected: 18.71521600757291377650111800
+Independent Financial Formulas,MSFT,2022,operating_income_growth_yoy,PASS,Actual: 19.261685451112765; Expected: 19.26168545111276388809428460
+Independent Financial Formulas,MSFT,2022,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2022,total_assets_growth_yoy,PASS,Actual: 9.3058580677634; Expected: 9.305858067763400333753771200
+Independent Financial Formulas,MSFT,2022,gross_profit_margin,PASS,Actual: 68.4016744842891; Expected: 68.40167448428910072123871488
+Independent Financial Formulas,MSFT,2022,operating_profit_margin,PASS,Actual: 42.05527815604983; Expected: 42.05527815604983103848287689
+Independent Financial Formulas,MSFT,2022,net_profit_margin,PASS,Actual: 36.68633681343622; Expected: 36.68633681343622333182024512
+Independent Financial Formulas,MSFT,2022,return_on_assets,PASS,Actual: 20.82336724308958; Expected: 20.82336724308958101626208277
+Independent Financial Formulas,MSFT,2022,return_on_equity,PASS,Actual: 47.15133050270639; Expected: 47.15133050270638187534437494
+Independent Financial Formulas,MSFT,2022,current_ratio,PASS,Actual: 1.7846069708251824; Expected: 1.784606970825182474075008940
+Independent Financial Formulas,MSFT,2022,cash_ratio,PASS,Actual: 0.14651563913253823; Expected: 0.1465156391325382301592309796
+Independent Financial Formulas,MSFT,2022,working_capital,PASS,Actual: 74602000000; Expected: 74602000000
+Independent Financial Formulas,MSFT,2022,working_capital_to_revenue,PASS,Actual: 37.626468956473495; Expected: 37.62646895647349573813486660
+Independent Financial Formulas,MSFT,2022,operating_cash_flow_ratio,PASS,Actual: 0.9364022633095643; Expected: 0.9364022633095643760122841337
+Independent Financial Formulas,MSFT,2022,total_debt,PASS,Actual: 49781000000; Expected: 49781000000
+Independent Financial Formulas,MSFT,2022,debt_to_equity_ratio,PASS,Actual: 0.2989095843691081; Expected: 0.2989095843691080928534543839
+Independent Financial Formulas,MSFT,2022,debt_to_assets_ratio,PASS,Actual: 13.644611336476265; Expected: 13.64461133647626356759127289
+Independent Financial Formulas,MSFT,2022,liabilities_to_assets_ratio,PASS,Actual: 54.35204473193729; Expected: 54.35204473193728757811643460
+Independent Financial Formulas,MSFT,2022,equity_to_assets_ratio,PASS,Actual: 45.64795526806271; Expected: 45.64795526806271242188356540
+Independent Financial Formulas,MSFT,2022,asset_turnover_ratio,PASS,Actual: 0.5676055188879776; Expected: 0.5676055188879775671718060917
+Independent Financial Formulas,MSFT,2022,equity_multiplier,PASS,Actual: 2.2643470651152238; Expected: 2.264347065115223803195799436
+Independent Financial Formulas,MSFT,2022,operating_expense_ratio,PASS,Actual: 26.34639632823927; Expected: 26.34639632823926968275583800
+Independent Financial Formulas,MSFT,2022,cost_of_revenue_ratio,PASS,Actual: 31.5983255157109; Expected: 31.59832551571089927876128512
+Independent Financial Formulas,MSFT,2022,free_cash_flow,PASS,Actual: 65149000000; Expected: 65149000000
+Independent Financial Formulas,MSFT,2022,free_cash_flow_margin,PASS,Actual: 32.85872799717557; Expected: 32.85872799717556866898673526
+Independent Financial Formulas,MSFT,2022,operating_cash_flow_margin,PASS,Actual: 44.905936349422504; Expected: 44.90593634942250466535532355
+Independent Financial Formulas,MSFT,2022,free_cash_flow_growth,PASS,Actual: 16.092875726148474; Expected: 16.09287572614847286075768920
+Independent Financial Formulas,MSFT,2022,capital_expenditure_to_revenue,PASS,Actual: 12.047208352246935; Expected: 12.04720835224693599636858829
+Independent Financial Formulas,MSFT,2022,cash_conversion_ratio,PASS,Actual: 1.224050702521378; Expected: 1.224050702521378096730732217
+Independent Financial Formulas,MSFT,2023,revenue_growth_yoy,PASS,Actual: 6.882029555656429; Expected: 6.882029555656428103091743600
+Independent Financial Formulas,MSFT,2023,net_income_growth_yoy,PASS,Actual: -0.5182985509637328; Expected: -0.5182985509637328494047128000
+Independent Financial Formulas,MSFT,2023,operating_income_growth_yoy,PASS,Actual: 6.164326061667246; Expected: 6.164326061667246321192569200
+Independent Financial Formulas,MSFT,2023,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2023,total_assets_growth_yoy,PASS,Actual: 12.919636004824032; Expected: 12.91963600482403245258195370
+Independent Financial Formulas,MSFT,2023,gross_profit_margin,PASS,Actual: 68.92008588349103; Expected: 68.92008588349102234386428521
+Independent Financial Formulas,MSFT,2023,operating_profit_margin,PASS,Actual: 41.7728806361041; Expected: 41.77288063610409834131609372
+Independent Financial Formulas,MSFT,2023,net_profit_margin,PASS,Actual: 34.14623787839464; Expected: 34.14623787839463936012080315
+Independent Financial Formulas,MSFT,2023,return_on_assets,PASS,Actual: 18.63015179913905; Expected: 18.63015179913904965912133633
+Independent Financial Formulas,MSFT,2023,return_on_equity,PASS,Actual: 38.82392391989591; Expected: 38.82392391989591297466232077
+Independent Financial Formulas,MSFT,2023,current_ratio,PASS,Actual: 1.76916725076573; Expected: 1.769167250765729867785576434
+Independent Financial Formulas,MSFT,2023,cash_ratio,PASS,Actual: 0.3332149132492871; Expected: 0.3332149132492870790886134288
+Independent Financial Formulas,MSFT,2023,working_capital,PASS,Actual: 80108000000; Expected: 80108000000
+Independent Financial Formulas,MSFT,2023,working_capital_to_revenue,PASS,Actual: 37.80194889460397; Expected: 37.80194889460396857230493358
+Independent Financial Formulas,MSFT,2023,operating_cash_flow_ratio,PASS,Actual: 0.84092982169776; Expected: 0.8409298216977599400858385582
+Independent Financial Formulas,MSFT,2023,total_debt,PASS,Actual: 47237000000; Expected: 47237000000
+Independent Financial Formulas,MSFT,2023,debt_to_equity_ratio,PASS,Actual: 0.2290578645446919; Expected: 0.2290578645446919111835246311
+Independent Financial Formulas,MSFT,2023,debt_to_assets_ratio,PASS,Actual: 11.465959182088277; Expected: 11.46595918208827698700895198
+Independent Financial Formulas,MSFT,2023,liabilities_to_assets_ratio,PASS,Actual: 49.9429578422044; Expected: 49.94295784220440025632561120
+Independent Financial Formulas,MSFT,2023,equity_to_assets_ratio,PASS,Actual: 50.05704215779559; Expected: 50.05704215779559974367438880
+Independent Financial Formulas,MSFT,2023,asset_turnover_ratio,PASS,Actual: 0.5455989577969558; Expected: 0.5455989577969557784597639595
+Independent Financial Formulas,MSFT,2023,equity_multiplier,PASS,Actual: 2.083929553472027; Expected: 2.083929553472026611940498706
+Independent Financial Formulas,MSFT,2023,operating_expense_ratio,PASS,Actual: 27.147205247386925; Expected: 27.14720524738692400254819149
+Independent Financial Formulas,MSFT,2023,cost_of_revenue_ratio,PASS,Actual: 31.079914116508977; Expected: 31.07991411650897765613571479
+Independent Financial Formulas,MSFT,2023,free_cash_flow,PASS,Actual: 59475000000; Expected: 59475000000
+Independent Financial Formulas,MSFT,2023,free_cash_flow_margin,PASS,Actual: 28.06549795908737; Expected: 28.06549795908736993605926905
+Independent Financial Formulas,MSFT,2023,operating_cash_flow_margin,PASS,Actual: 41.32883467427978; Expected: 41.32883467427978198806125097
+Independent Financial Formulas,MSFT,2023,free_cash_flow_growth,PASS,Actual: -8.709266450751354; Expected: -8.709266450751354587177086370
+Independent Financial Formulas,MSFT,2023,capital_expenditure_to_revenue,PASS,Actual: 13.26333671519241; Expected: 13.26333671519241205200198193
+Independent Financial Formulas,MSFT,2023,cash_conversion_ratio,PASS,Actual: 1.2103481156976825; Expected: 1.210348115697682453255206534
+Independent Financial Formulas,MSFT,2024,revenue_growth_yoy,PASS,Actual: 15.66996201307128; Expected: 15.66996201307127857867541230
+Independent Financial Formulas,MSFT,2024,net_income_growth_yoy,PASS,Actual: 21.80041735188845; Expected: 21.80041735188844819723331630
+Independent Financial Formulas,MSFT,2024,operating_income_growth_yoy,PASS,Actual: 23.6209798583419; Expected: 23.62097985834189984523796080
+Independent Financial Formulas,MSFT,2024,revenue_cagr,PASS,Actual: NULL; Expected: None
+Independent Financial Formulas,MSFT,2024,total_assets_growth_yoy,PASS,Actual: 24.31864963007554; Expected: 24.31864963007553838087655590
+Independent Financial Formulas,MSFT,2024,gross_profit_margin,PASS,Actual: 69.76444382797138; Expected: 69.76444382797137751813382724
+Independent Financial Formulas,MSFT,2024,operating_profit_margin,PASS,Actual: 44.64429957327371; Expected: 44.64429957327371676144940071
+Independent Financial Formulas,MSFT,2024,net_profit_margin,PASS,Actual: 35.955972944084984; Expected: 35.95597294408498625174402950
+Independent Financial Formulas,MSFT,2024,return_on_assets,PASS,Actual: 19.074186891798746; Expected: 19.07418689179874456115367926
+Independent Financial Formulas,MSFT,2024,return_on_equity,PASS,Actual: 37.13334737729092; Expected: 37.13334737729092058141984411
+Independent Financial Formulas,MSFT,2024,current_ratio,PASS,Actual: 1.2749549031815206; Expected: 1.274954903181520680682598215
+Independent Financial Formulas,MSFT,2024,cash_ratio,PASS,Actual: 0.14618552751305014; Expected: 0.1461855275130501412767587759
+Independent Financial Formulas,MSFT,2024,working_capital,PASS,Actual: 34448000000; Expected: 34448000000
+Independent Financial Formulas,MSFT,2024,working_capital_to_revenue,PASS,Actual: 14.053410138624848; Expected: 14.05341013862484803485611247
+Independent Financial Formulas,MSFT,2024,operating_cash_flow_ratio,PASS,Actual: 0.9462190508117427; Expected: 0.9462190508117427326277477132
+Independent Financial Formulas,MSFT,2024,total_debt,PASS,Actual: 51630000000; Expected: 51630000000
+Independent Financial Formulas,MSFT,2024,debt_to_equity_ratio,PASS,Actual: 0.19230697601656752; Expected: 0.1923069760165675271997228813
+Independent Financial Formulas,MSFT,2024,debt_to_assets_ratio,PASS,Actual: 10.080775065750553; Expected: 10.08077506575055207033698256
+Independent Financial Formulas,MSFT,2024,liabilities_to_assets_ratio,PASS,Actual: 47.5797744077569; Expected: 47.57977440775690551640786234
+Independent Financial Formulas,MSFT,2024,equity_to_assets_ratio,PASS,Actual: 52.4202255922431; Expected: 52.42022559224309448359213766
+Independent Financial Formulas,MSFT,2024,asset_turnover_ratio,PASS,Actual: 0.5304872968243954; Expected: 0.5304872968243954643186793329
+Independent Financial Formulas,MSFT,2024,equity_multiplier,PASS,Actual: 1.946785338108279; Expected: 1.946785338108278912997682747
+Independent Financial Formulas,MSFT,2024,operating_expense_ratio,PASS,Actual: 25.120144254697664; Expected: 25.12014425469766075668442653
+Independent Financial Formulas,MSFT,2024,cost_of_revenue_ratio,PASS,Actual: 30.235556172028623; Expected: 30.23555617202862248186617276
+Independent Financial Formulas,MSFT,2024,free_cash_flow,PASS,Actual: 74071000000; Expected: 74071000000
+Independent Financial Formulas,MSFT,2024,free_cash_flow_margin,PASS,Actual: 30.218013886962407; Expected: 30.21801388696241055474416821
+Independent Financial Formulas,MSFT,2024,operating_cash_flow_margin,PASS,Actual: 48.36285604719283; Expected: 48.36285604719282642928827278
+Independent Financial Formulas,MSFT,2024,free_cash_flow_growth,PASS,Actual: 24.541403951240017; Expected: 24.54140395124001681378730560
+Independent Financial Formulas,MSFT,2024,capital_expenditure_to_revenue,PASS,Actual: 18.144842160230414; Expected: 18.14484216023041587454410457
+Independent Financial Formulas,MSFT,2024,cash_conversion_ratio,PASS,Actual: 1.345057638195516; Expected: 1.345057638195516020695289099
+Independent Financial Formulas,MSFT,2025,revenue_growth_yoy,PASS,Actual: 14.93215623240672; Expected: 14.93215623240671991906071260
+Independent Financial Formulas,MSFT,2025,net_income_growth_yoy,PASS,Actual: 15.539620586366523; Expected: 15.53962058636652446219478990
+Independent Financial Formulas,MSFT,2025,operating_income_growth_yoy,PASS,Actual: 17.449032741494797; Expected: 17.44903274149479590251569450
+Independent Financial Formulas,MSFT,2025,revenue_cagr,PASS,Actual: 13.781533854254713; Expected: 13.78153385425470604231391500390994626940
+Independent Financial Formulas,MSFT,2025,total_assets_growth_yoy,PASS,Actual: 20.860546349502012; Expected: 20.86054634950201400725940760
+Independent Financial Formulas,MSFT,2025,gross_profit_margin,PASS,Actual: 68.8237423861652; Expected: 68.82374238616518294501000980
+Independent Financial Formulas,MSFT,2025,operating_profit_margin,PASS,Actual: 45.62195624085985; Expected: 45.62195624085984864619272763
+Independent Financial Formulas,MSFT,2025,net_profit_margin,PASS,Actual: 36.146015248967075; Expected: 36.14601524896707415768624611
+Independent Financial Formulas,MSFT,2025,return_on_assets,PASS,Actual: 18.004784443662558; Expected: 18.00478444366255704290970556
+Independent Financial Formulas,MSFT,2025,return_on_equity,PASS,Actual: 33.280824111537434; Expected: 33.28082411153743079567812065
+Independent Financial Formulas,MSFT,2025,current_ratio,PASS,Actual: 1.3534464445042416; Expected: 1.353446444504241668909062584
+Independent Financial Formulas,MSFT,2025,cash_ratio,PASS,Actual: 0.2141511705306689; Expected: 0.2141511705306688949000835588
+Independent Financial Formulas,MSFT,2025,working_capital,PASS,Actual: 49913000000; Expected: 49913000000
+Independent Financial Formulas,MSFT,2025,working_capital_to_revenue,PASS,Actual: 17.716985418352714; Expected: 17.71698541835271400377674604
+Independent Financial Formulas,MSFT,2025,operating_cash_flow_ratio,PASS,Actual: 0.964197198657395; Expected: 0.9641971986573949496523106120
+Independent Financial Formulas,MSFT,2025,total_debt,PASS,Actual: 43151000000; Expected: 43151000000
+Independent Financial Formulas,MSFT,2025,debt_to_equity_ratio,PASS,Actual: 0.12562922332951942; Expected: 0.1256292233295194174898610978
+Independent Financial Formulas,MSFT,2025,debt_to_assets_ratio,PASS,Actual: 6.971048605580264; Expected: 6.971048605580263746702358470
+Independent Financial Formulas,MSFT,2025,liabilities_to_assets_ratio,PASS,Actual: 44.5109312878936; Expected: 44.51093128789359663846540324
+Independent Financial Formulas,MSFT,2025,equity_to_assets_ratio,PASS,Actual: 55.4890687121064; Expected: 55.48906871210640336153459676
+Independent Financial Formulas,MSFT,2025,asset_turnover_ratio,PASS,Actual: 0.49811256703260176; Expected: 0.4981125670326017578321837820
+Independent Financial Formulas,MSFT,2025,equity_multiplier,PASS,Actual: 1.848443352136428; Expected: 1.848443352136428109210466112
+Independent Financial Formulas,MSFT,2025,operating_expense_ratio,PASS,Actual: 23.201786145305334; Expected: 23.20178614530533429881728216
+Independent Financial Formulas,MSFT,2025,cost_of_revenue_ratio,PASS,Actual: 31.176257613834817; Expected: 31.17625761383481705498999020
+Independent Financial Formulas,MSFT,2025,free_cash_flow,PASS,Actual: 71611000000; Expected: 71611000000
+Independent Financial Formulas,MSFT,2025,free_cash_flow_margin,PASS,Actual: 25.418849654271558; Expected: 25.41884965427155655890162003
+Independent Financial Formulas,MSFT,2025,operating_cash_flow_margin,PASS,Actual: 48.33170052959635; Expected: 48.33170052959634251962914058
+Independent Financial Formulas,MSFT,2025,free_cash_flow_growth,PASS,Actual: -3.3211378272198298; Expected: -3.321137827219829622929351570
+Independent Financial Formulas,MSFT,2025,capital_expenditure_to_revenue,PASS,Actual: 22.912850875324786; Expected: 22.91285087532478596072752055
+Independent Financial Formulas,MSFT,2025,cash_conversion_ratio,PASS,Actual: 1.3371238903291696; Expected: 1.337123890329169612695419907
+SQL Cross-Validation,ALL,ALL,revenue_growth_yoy: Required SQL Columns,PASS,03_revenue_growth_yoy.csv
+SQL Cross-Validation,ALL,ALL,revenue_growth_yoy: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,revenue_growth_yoy,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,AAPL,2022,revenue_growth_yoy,PASS,Python: 7.7937876041846055; SQL: 7.79
+SQL Cross-Validation,AAPL,2023,revenue_growth_yoy,PASS,Python: -2.8004605303199366; SQL: -2.8
+SQL Cross-Validation,AAPL,2024,revenue_growth_yoy,PASS,Python: 2.021994077514121; SQL: 2.02
+SQL Cross-Validation,AAPL,2025,revenue_growth_yoy,PASS,Python: 6.425511782832739; SQL: 6.43
+SQL Cross-Validation,GOOGL,2021,revenue_growth_yoy,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,GOOGL,2022,revenue_growth_yoy,PASS,Python: 9.780815643715771; SQL: 9.78
+SQL Cross-Validation,GOOGL,2023,revenue_growth_yoy,PASS,Python: 8.682770227269513; SQL: 8.68
+SQL Cross-Validation,GOOGL,2024,revenue_growth_yoy,PASS,Python: 13.866243322901553; SQL: 13.87
+SQL Cross-Validation,GOOGL,2025,revenue_growth_yoy,PASS,Python: 15.090081081544376; SQL: 15.09
+SQL Cross-Validation,MSFT,2021,revenue_growth_yoy,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,MSFT,2022,revenue_growth_yoy,PASS,Python: 17.956070629670172; SQL: 17.96
+SQL Cross-Validation,MSFT,2023,revenue_growth_yoy,PASS,Python: 6.882029555656429; SQL: 6.88
+SQL Cross-Validation,MSFT,2024,revenue_growth_yoy,PASS,Python: 15.66996201307128; SQL: 15.67
+SQL Cross-Validation,MSFT,2025,revenue_growth_yoy,PASS,Python: 14.93215623240672; SQL: 14.93
+SQL Cross-Validation,ALL,ALL,revenue_cagr: Required SQL Columns,PASS,04_revenue_cagr.csv
+SQL Cross-Validation,ALL,ALL,revenue_cagr: SQL Coverage,PASS,SQL records: 3
+SQL Cross-Validation,AAPL,2025,revenue_cagr,PASS,Python: 3.275991627577457; SQL: 3.28
+SQL Cross-Validation,GOOGL,2025,revenue_cagr,PASS,Python: 11.822709300933298; SQL: 11.82
+SQL Cross-Validation,MSFT,2025,revenue_cagr,PASS,Python: 13.781533854254713; SQL: 13.78
+SQL Cross-Validation,ALL,ALL,gross_profit_margin: Required SQL Columns,PASS,05_gross_profit_margin.csv
+SQL Cross-Validation,ALL,ALL,gross_profit_margin: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,gross_profit_margin,PASS,Python: 41.77935962516778; SQL: 41.78
+SQL Cross-Validation,AAPL,2022,gross_profit_margin,PASS,Python: 43.30963056136009; SQL: 43.31
+SQL Cross-Validation,AAPL,2023,gross_profit_margin,PASS,Python: 44.13112957720756; SQL: 44.13
+SQL Cross-Validation,AAPL,2024,gross_profit_margin,PASS,Python: 46.206349815233935; SQL: 46.21
+SQL Cross-Validation,AAPL,2025,gross_profit_margin,PASS,Python: 46.90516410716045; SQL: 46.91
+SQL Cross-Validation,GOOGL,2021,gross_profit_margin,PASS,Python: 56.93980290098084; SQL: 56.94
+SQL Cross-Validation,GOOGL,2022,gross_profit_margin,PASS,Python: 55.37944250378312; SQL: 55.38
+SQL Cross-Validation,GOOGL,2023,gross_profit_margin,PASS,Python: 56.625047984020505; SQL: 56.63
+SQL Cross-Validation,GOOGL,2024,gross_profit_margin,PASS,Python: 58.20043540617911; SQL: 58.2
+SQL Cross-Validation,GOOGL,2025,gross_profit_margin,PASS,Python: 59.65231508603998; SQL: 59.65
+SQL Cross-Validation,MSFT,2021,gross_profit_margin,PASS,Python: 68.9258007710247; SQL: 68.93
+SQL Cross-Validation,MSFT,2022,gross_profit_margin,PASS,Python: 68.4016744842891; SQL: 68.4
+SQL Cross-Validation,MSFT,2023,gross_profit_margin,PASS,Python: 68.92008588349103; SQL: 68.92
+SQL Cross-Validation,MSFT,2024,gross_profit_margin,PASS,Python: 69.76444382797138; SQL: 69.76
+SQL Cross-Validation,MSFT,2025,gross_profit_margin,PASS,Python: 68.8237423861652; SQL: 68.82
+SQL Cross-Validation,ALL,ALL,operating_profit_margin: Required SQL Columns,PASS,06_operating_profit_margin.csv
+SQL Cross-Validation,ALL,ALL,operating_profit_margin: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,operating_profit_margin,PASS,Python: 29.782377527561593; SQL: 29.78
+SQL Cross-Validation,AAPL,2022,operating_profit_margin,PASS,Python: 30.288744395528592; SQL: 30.29
+SQL Cross-Validation,AAPL,2023,operating_profit_margin,PASS,Python: 29.821412265024723; SQL: 29.82
+SQL Cross-Validation,AAPL,2024,operating_profit_margin,PASS,Python: 31.510222870075566; SQL: 31.51
+SQL Cross-Validation,AAPL,2025,operating_profit_margin,PASS,Python: 31.970799762591884; SQL: 31.97
+SQL Cross-Validation,GOOGL,2021,operating_profit_margin,PASS,Python: 30.55228868524319; SQL: 30.55
+SQL Cross-Validation,GOOGL,2022,operating_profit_margin,PASS,Python: 26.46127084246701; SQL: 26.46
+SQL Cross-Validation,GOOGL,2023,operating_profit_margin,PASS,Python: 27.421810445226647; SQL: 27.42
+SQL Cross-Validation,GOOGL,2024,operating_profit_margin,PASS,Python: 32.1097772114577; SQL: 32.11
+SQL Cross-Validation,GOOGL,2025,operating_profit_margin,PASS,Python: 32.032638592380025; SQL: 32.03
+SQL Cross-Validation,MSFT,2021,operating_profit_margin,PASS,Python: 41.5948788729713; SQL: 41.59
+SQL Cross-Validation,MSFT,2022,operating_profit_margin,PASS,Python: 42.05527815604983; SQL: 42.06
+SQL Cross-Validation,MSFT,2023,operating_profit_margin,PASS,Python: 41.7728806361041; SQL: 41.77
+SQL Cross-Validation,MSFT,2024,operating_profit_margin,PASS,Python: 44.64429957327371; SQL: 44.64
+SQL Cross-Validation,MSFT,2025,operating_profit_margin,PASS,Python: 45.62195624085985; SQL: 45.62
+SQL Cross-Validation,ALL,ALL,net_profit_margin: Required SQL Columns,PASS,07_net_profit_margin.csv
+SQL Cross-Validation,ALL,ALL,net_profit_margin: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,net_profit_margin,PASS,Python: 25.88179335569424; SQL: 25.88
+SQL Cross-Validation,AAPL,2022,net_profit_margin,PASS,Python: 25.309640705199733; SQL: 25.31
+SQL Cross-Validation,AAPL,2023,net_profit_margin,PASS,Python: 25.30623426432028; SQL: 25.31
+SQL Cross-Validation,AAPL,2024,net_profit_margin,PASS,Python: 23.971255769943866; SQL: 23.97
+SQL Cross-Validation,AAPL,2025,net_profit_margin,PASS,Python: 26.91506412181824; SQL: 26.92
+SQL Cross-Validation,GOOGL,2021,net_profit_margin,PASS,Python: 29.511677282377917; SQL: 29.51
+SQL Cross-Validation,GOOGL,2022,net_profit_margin,PASS,Python: 21.203807153261963; SQL: 21.2
+SQL Cross-Validation,GOOGL,2023,net_profit_margin,PASS,Python: 24.006649446638516; SQL: 24.01
+SQL Cross-Validation,GOOGL,2024,net_profit_margin,PASS,Python: 28.603671811164; SQL: 28.6
+SQL Cross-Validation,GOOGL,2025,net_profit_margin,PASS,Python: 32.80987796522654; SQL: 32.81
+SQL Cross-Validation,MSFT,2021,net_profit_margin,PASS,Python: 36.451739564989765; SQL: 36.45
+SQL Cross-Validation,MSFT,2022,net_profit_margin,PASS,Python: 36.68633681343622; SQL: 36.69
+SQL Cross-Validation,MSFT,2023,net_profit_margin,PASS,Python: 34.14623787839464; SQL: 34.15
+SQL Cross-Validation,MSFT,2024,net_profit_margin,PASS,Python: 35.955972944084984; SQL: 35.96
+SQL Cross-Validation,MSFT,2025,net_profit_margin,PASS,Python: 36.146015248967075; SQL: 36.15
+SQL Cross-Validation,ALL,ALL,current_ratio: Required SQL Columns,PASS,08_current_ratio.csv
+SQL Cross-Validation,ALL,ALL,current_ratio: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,current_ratio,PASS,Python: 1.0745531195957954; SQL: 1.07
+SQL Cross-Validation,AAPL,2022,current_ratio,PASS,Python: 0.8793560286267226; SQL: 0.88
+SQL Cross-Validation,AAPL,2023,current_ratio,PASS,Python: 0.9880116717592975; SQL: 0.99
+SQL Cross-Validation,AAPL,2024,current_ratio,PASS,Python: 0.8673125765340832; SQL: 0.87
+SQL Cross-Validation,AAPL,2025,current_ratio,PASS,Python: 0.8932929222186667; SQL: 0.89
+SQL Cross-Validation,GOOGL,2021,current_ratio,PASS,Python: 2.928113424845146; SQL: 2.93
+SQL Cross-Validation,GOOGL,2022,current_ratio,PASS,Python: 2.377994227994228; SQL: 2.38
+SQL Cross-Validation,GOOGL,2023,current_ratio,PASS,Python: 2.096584936563424; SQL: 2.1
+SQL Cross-Validation,GOOGL,2024,current_ratio,PASS,Python: 1.8369313974102914; SQL: 1.84
+SQL Cross-Validation,GOOGL,2025,current_ratio,PASS,Python: 2.005333592875566; SQL: 2.01
+SQL Cross-Validation,MSFT,2021,current_ratio,PASS,Python: 2.0799936835218875; SQL: 2.08
+SQL Cross-Validation,MSFT,2022,current_ratio,PASS,Python: 1.7846069708251824; SQL: 1.78
+SQL Cross-Validation,MSFT,2023,current_ratio,PASS,Python: 1.76916725076573; SQL: 1.77
+SQL Cross-Validation,MSFT,2024,current_ratio,PASS,Python: 1.2749549031815206; SQL: 1.27
+SQL Cross-Validation,MSFT,2025,current_ratio,PASS,Python: 1.3534464445042416; SQL: 1.35
+SQL Cross-Validation,ALL,ALL,working_capital: Required SQL Columns,PASS,09_working_capital.csv
+SQL Cross-Validation,ALL,ALL,working_capital: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,working_capital,PASS,Python: 9.355; SQL: 9.36
+SQL Cross-Validation,AAPL,2022,working_capital,PASS,Python: -18.577; SQL: -18.58
+SQL Cross-Validation,AAPL,2023,working_capital,PASS,Python: -1.742; SQL: -1.74
+SQL Cross-Validation,AAPL,2024,working_capital,PASS,Python: -23.405; SQL: -23.41
+SQL Cross-Validation,AAPL,2025,working_capital,PASS,Python: -17.674; SQL: -17.67
+SQL Cross-Validation,GOOGL,2021,working_capital,PASS,Python: 123.889; SQL: 123.89
+SQL Cross-Validation,GOOGL,2022,working_capital,PASS,Python: 95.495; SQL: 95.5
+SQL Cross-Validation,GOOGL,2023,working_capital,PASS,Python: 89.716; SQL: 89.72
+SQL Cross-Validation,GOOGL,2024,working_capital,PASS,Python: 74.589; SQL: 74.59
+SQL Cross-Validation,GOOGL,2025,working_capital,PASS,Python: 103.293; SQL: 103.29
+SQL Cross-Validation,MSFT,2021,working_capital,PASS,Python: 95.749; SQL: 95.75
+SQL Cross-Validation,MSFT,2022,working_capital,PASS,Python: 74.602; SQL: 74.6
+SQL Cross-Validation,MSFT,2023,working_capital,PASS,Python: 80.108; SQL: 80.11
+SQL Cross-Validation,MSFT,2024,working_capital,PASS,Python: 34.448; SQL: 34.45
+SQL Cross-Validation,MSFT,2025,working_capital,PASS,Python: 49.913; SQL: 49.91
+SQL Cross-Validation,ALL,ALL,total_debt: Required SQL Columns,PASS,10_debt_to_equity_ratio.csv
+SQL Cross-Validation,ALL,ALL,total_debt: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,total_debt,PASS,Python: 124.719; SQL: 124.72
+SQL Cross-Validation,AAPL,2022,total_debt,PASS,Python: 120.069; SQL: 120.07
+SQL Cross-Validation,AAPL,2023,total_debt,PASS,Python: 111.088; SQL: 111.09
+SQL Cross-Validation,AAPL,2024,total_debt,PASS,Python: 106.629; SQL: 106.63
+SQL Cross-Validation,AAPL,2025,total_debt,PASS,Python: 98.657; SQL: 98.66
+SQL Cross-Validation,GOOGL,2021,total_debt,PASS,Python: 12.844; SQL: 12.84
+SQL Cross-Validation,GOOGL,2022,total_debt,PASS,Python: 12.857; SQL: 12.86
+SQL Cross-Validation,GOOGL,2023,total_debt,PASS,Python: 12.87; SQL: 12.87
+SQL Cross-Validation,GOOGL,2024,total_debt,PASS,Python: 14.182; SQL: 14.18
+SQL Cross-Validation,GOOGL,2025,total_debt,PASS,Python: 48.543; SQL: 48.54
+SQL Cross-Validation,MSFT,2021,total_debt,PASS,Python: 58.146; SQL: 58.15
+SQL Cross-Validation,MSFT,2022,total_debt,PASS,Python: 49.781; SQL: 49.78
+SQL Cross-Validation,MSFT,2023,total_debt,PASS,Python: 47.237; SQL: 47.24
+SQL Cross-Validation,MSFT,2024,total_debt,PASS,Python: 51.63; SQL: 51.63
+SQL Cross-Validation,MSFT,2025,total_debt,PASS,Python: 43.151; SQL: 43.15
+SQL Cross-Validation,ALL,ALL,debt_to_equity_ratio: Required SQL Columns,PASS,10_debt_to_equity_ratio.csv
+SQL Cross-Validation,ALL,ALL,debt_to_equity_ratio: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,debt_to_equity_ratio,PASS,Python: 1.9768426058012363; SQL: 1.98
+SQL Cross-Validation,AAPL,2022,debt_to_equity_ratio,PASS,Python: 2.3695334701610355; SQL: 2.37
+SQL Cross-Validation,AAPL,2023,debt_to_equity_ratio,PASS,Python: 1.7875325845589418; SQL: 1.79
+SQL Cross-Validation,AAPL,2024,debt_to_equity_ratio,PASS,Python: 1.872326602282704; SQL: 1.87
+SQL Cross-Validation,AAPL,2025,debt_to_equity_ratio,PASS,Python: 1.3380304612588665; SQL: 1.34
+SQL Cross-Validation,GOOGL,2021,debt_to_equity_ratio,PASS,Python: 0.05104218411588213; SQL: 0.05
+SQL Cross-Validation,GOOGL,2022,debt_to_equity_ratio,PASS,Python: 0.050194421887688176; SQL: 0.05
+SQL Cross-Validation,GOOGL,2023,debt_to_equity_ratio,PASS,Python: 0.045416209387428144; SQL: 0.05
+SQL Cross-Validation,GOOGL,2024,debt_to_equity_ratio,PASS,Python: 0.0436256475249474; SQL: 0.04
+SQL Cross-Validation,GOOGL,2025,debt_to_equity_ratio,PASS,Python: 0.11689643962289141; SQL: 0.12
+SQL Cross-Validation,MSFT,2021,debt_to_equity_ratio,PASS,Python: 0.4095134800123954; SQL: 0.41
+SQL Cross-Validation,MSFT,2022,debt_to_equity_ratio,PASS,Python: 0.2989095843691081; SQL: 0.3
+SQL Cross-Validation,MSFT,2023,debt_to_equity_ratio,PASS,Python: 0.2290578645446919; SQL: 0.23
+SQL Cross-Validation,MSFT,2024,debt_to_equity_ratio,PASS,Python: 0.19230697601656752; SQL: 0.19
+SQL Cross-Validation,MSFT,2025,debt_to_equity_ratio,PASS,Python: 0.12562922332951942; SQL: 0.13
+SQL Cross-Validation,ALL,ALL,debt_to_assets_ratio: Required SQL Columns,PASS,11_debt_to_assets_ratio.csv
+SQL Cross-Validation,ALL,ALL,debt_to_assets_ratio: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,debt_to_assets_ratio,PASS,Python: 35.532276169366554; SQL: 35.53
+SQL Cross-Validation,AAPL,2022,debt_to_assets_ratio,PASS,Python: 34.03750478377344; SQL: 34.04
+SQL Cross-Validation,AAPL,2023,debt_to_assets_ratio,PASS,Python: 31.50690759338936; SQL: 31.51
+SQL Cross-Validation,AAPL,2024,debt_to_assets_ratio,PASS,Python: 29.21502548084827; SQL: 29.22
+SQL Cross-Validation,AAPL,2025,debt_to_assets_ratio,PASS,Python: 27.46262258483859; SQL: 27.46
+SQL Cross-Validation,GOOGL,2021,debt_to_assets_ratio,PASS,Python: 3.575047040092633; SQL: 3.58
+SQL Cross-Validation,GOOGL,2022,debt_to_assets_ratio,PASS,Python: 3.5199198388015245; SQL: 3.52
+SQL Cross-Validation,GOOGL,2023,debt_to_assets_ratio,PASS,Python: 3.19837372512376; SQL: 3.2
+SQL Cross-Validation,GOOGL,2024,debt_to_assets_ratio,PASS,Python: 3.1497636899896944; SQL: 3.15
+SQL Cross-Validation,GOOGL,2025,debt_to_assets_ratio,PASS,Python: 8.154636213821707; SQL: 8.15
+SQL Cross-Validation,MSFT,2021,debt_to_assets_ratio,PASS,Python: 17.42050877976146; SQL: 17.42
+SQL Cross-Validation,MSFT,2022,debt_to_assets_ratio,PASS,Python: 13.644611336476265; SQL: 13.64
+SQL Cross-Validation,MSFT,2023,debt_to_assets_ratio,PASS,Python: 11.465959182088277; SQL: 11.47
+SQL Cross-Validation,MSFT,2024,debt_to_assets_ratio,PASS,Python: 10.080775065750553; SQL: 10.08
+SQL Cross-Validation,MSFT,2025,debt_to_assets_ratio,PASS,Python: 6.971048605580264; SQL: 6.97
+SQL Cross-Validation,ALL,ALL,return_on_assets: Required SQL Columns,PASS,12_return_on_assets.csv
+SQL Cross-Validation,ALL,ALL,return_on_assets: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,return_on_assets,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,AAPL,2022,return_on_assets,PASS,Python: 28.362915040276686; SQL: 28.36
+SQL Cross-Validation,AAPL,2023,return_on_assets,PASS,Python: 27.503126160791; SQL: 27.5
+SQL Cross-Validation,AAPL,2024,return_on_assets,PASS,Python: 26.12620773367635; SQL: 26.13
+SQL Cross-Validation,AAPL,2025,return_on_assets,PASS,Python: 30.93254683307996; SQL: 30.93
+SQL Cross-Validation,GOOGL,2021,return_on_assets,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,GOOGL,2022,return_on_assets,PASS,Python: 16.554686335455163; SQL: 16.55
+SQL Cross-Validation,GOOGL,2023,return_on_assets,PASS,Python: 19.226059589190992; SQL: 19.23
+SQL Cross-Validation,GOOGL,2024,return_on_assets,PASS,Python: 23.484016851033488; SQL: 23.48
+SQL Cross-Validation,GOOGL,2025,return_on_assets,PASS,Python: 25.2827016164899; SQL: 25.28
+SQL Cross-Validation,MSFT,2021,return_on_assets,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,MSFT,2022,return_on_assets,PASS,Python: 20.82336724308958; SQL: 20.82
+SQL Cross-Validation,MSFT,2023,return_on_assets,PASS,Python: 18.63015179913905; SQL: 18.63
+SQL Cross-Validation,MSFT,2024,return_on_assets,PASS,Python: 19.074186891798746; SQL: 19.07
+SQL Cross-Validation,MSFT,2025,return_on_assets,PASS,Python: 18.004784443662558; SQL: 18.0
+SQL Cross-Validation,ALL,ALL,return_on_equity: Required SQL Columns,PASS,13_return_on_equity.csv
+SQL Cross-Validation,ALL,ALL,return_on_equity: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,return_on_equity,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,AAPL,2022,return_on_equity,PASS,Python: 175.45929220653645; SQL: 175.46
+SQL Cross-Validation,AAPL,2023,return_on_equity,PASS,Python: 171.94951160275843; SQL: 171.95
+SQL Cross-Validation,AAPL,2024,return_on_equity,PASS,Python: 157.41250755692886; SQL: 157.41
+SQL Cross-Validation,AAPL,2025,return_on_equity,PASS,Python: 171.42244974480232; SQL: 171.42
+SQL Cross-Validation,GOOGL,2021,return_on_equity,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,GOOGL,2022,return_on_equity,PASS,Python: 23.621299817440264; SQL: 23.62
+SQL Cross-Validation,GOOGL,2023,return_on_equity,PASS,Python: 27.355645635125843; SQL: 27.36
+SQL Cross-Validation,GOOGL,2024,return_on_equity,PASS,Python: 32.90849238162386; SQL: 32.91
+SQL Cross-Validation,GOOGL,2025,return_on_equity,PASS,Python: 35.70478247421149; SQL: 35.7
+SQL Cross-Validation,MSFT,2021,return_on_equity,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,MSFT,2022,return_on_equity,PASS,Python: 47.15133050270639; SQL: 47.15
+SQL Cross-Validation,MSFT,2023,return_on_equity,PASS,Python: 38.82392391989591; SQL: 38.82
+SQL Cross-Validation,MSFT,2024,return_on_equity,PASS,Python: 37.13334737729092; SQL: 37.13
+SQL Cross-Validation,MSFT,2025,return_on_equity,PASS,Python: 33.280824111537434; SQL: 33.28
+SQL Cross-Validation,ALL,ALL,free_cash_flow: Required SQL Columns,PASS,14_free_cash_flow.csv
+SQL Cross-Validation,ALL,ALL,free_cash_flow: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,free_cash_flow,PASS,Python: 92.953; SQL: 92.95
+SQL Cross-Validation,AAPL,2022,free_cash_flow,PASS,Python: 111.443; SQL: 111.44
+SQL Cross-Validation,AAPL,2023,free_cash_flow,PASS,Python: 99.584; SQL: 99.58
+SQL Cross-Validation,AAPL,2024,free_cash_flow,PASS,Python: 108.807; SQL: 108.81
+SQL Cross-Validation,AAPL,2025,free_cash_flow,PASS,Python: 98.767; SQL: 98.77
+SQL Cross-Validation,GOOGL,2021,free_cash_flow,PASS,Python: 67.012; SQL: 67.01
+SQL Cross-Validation,GOOGL,2022,free_cash_flow,PASS,Python: 60.01; SQL: 60.01
+SQL Cross-Validation,GOOGL,2023,free_cash_flow,PASS,Python: 69.495; SQL: 69.5
+SQL Cross-Validation,GOOGL,2024,free_cash_flow,PASS,Python: 72.764; SQL: 72.76
+SQL Cross-Validation,GOOGL,2025,free_cash_flow,PASS,Python: 73.266; SQL: 73.27
+SQL Cross-Validation,MSFT,2021,free_cash_flow,PASS,Python: 56.118; SQL: 56.12
+SQL Cross-Validation,MSFT,2022,free_cash_flow,PASS,Python: 65.149; SQL: 65.15
+SQL Cross-Validation,MSFT,2023,free_cash_flow,PASS,Python: 59.475; SQL: 59.48
+SQL Cross-Validation,MSFT,2024,free_cash_flow,PASS,Python: 74.071; SQL: 74.07
+SQL Cross-Validation,MSFT,2025,free_cash_flow,PASS,Python: 71.611; SQL: 71.61
+SQL Cross-Validation,ALL,ALL,free_cash_flow_growth: Required SQL Columns,PASS,15_free_cash_flow_growth.csv
+SQL Cross-Validation,ALL,ALL,free_cash_flow_growth: SQL Coverage,PASS,SQL records: 15
+SQL Cross-Validation,AAPL,2021,free_cash_flow_growth,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,AAPL,2022,free_cash_flow_growth,PASS,Python: 19.89177326175594; SQL: 19.89
+SQL Cross-Validation,AAPL,2023,free_cash_flow_growth,PASS,Python: -10.641314393905404; SQL: -10.64
+SQL Cross-Validation,AAPL,2024,free_cash_flow_growth,PASS,Python: 9.2615279562982; SQL: 9.26
+SQL Cross-Validation,AAPL,2025,free_cash_flow_growth,PASS,Python: -9.227347505215656; SQL: -9.23
+SQL Cross-Validation,GOOGL,2021,free_cash_flow_growth,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,GOOGL,2022,free_cash_flow_growth,PASS,Python: -10.448874828388945; SQL: -10.45
+SQL Cross-Validation,GOOGL,2023,free_cash_flow_growth,PASS,Python: 15.805699050158307; SQL: 15.81
+SQL Cross-Validation,GOOGL,2024,free_cash_flow_growth,PASS,Python: 4.7039355349305705; SQL: 4.7
+SQL Cross-Validation,GOOGL,2025,free_cash_flow_growth,PASS,Python: 0.6899015996921555; SQL: 0.69
+SQL Cross-Validation,MSFT,2021,free_cash_flow_growth,PASS,Python: None; SQL: NULL
+SQL Cross-Validation,MSFT,2022,free_cash_flow_growth,PASS,Python: 16.092875726148474; SQL: 16.09
+SQL Cross-Validation,MSFT,2023,free_cash_flow_growth,PASS,Python: -8.709266450751354; SQL: -8.71
+SQL Cross-Validation,MSFT,2024,free_cash_flow_growth,PASS,Python: 24.541403951240017; SQL: 24.54
+SQL Cross-Validation,MSFT,2025,free_cash_flow_growth,PASS,Python: -3.3211378272198298; SQL: -3.32
+Historical NULL Validation,AAPL,2021,revenue_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,net_income_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,operating_income_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,total_assets_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,return_on_assets,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,return_on_equity,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,asset_turnover_ratio,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,equity_multiplier,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,free_cash_flow_growth,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2021,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2021,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2022,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2022,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2023,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2023,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,AAPL,2024,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2024,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,revenue_cagr,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,AAPL,2025,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,revenue_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,net_income_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,operating_income_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,total_assets_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,return_on_assets,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,return_on_equity,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,asset_turnover_ratio,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,equity_multiplier,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,free_cash_flow_growth,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2021,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2021,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2022,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2022,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2023,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2023,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,GOOGL,2024,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2024,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,revenue_cagr,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,GOOGL,2025,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,revenue_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,net_income_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,operating_income_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,total_assets_growth_yoy,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,return_on_assets,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,return_on_equity,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,asset_turnover_ratio,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,equity_multiplier,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,free_cash_flow_growth,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2021,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2021,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2022,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2022,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2023,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2023,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,revenue_cagr,PASS,Actual NULL: True; Expected NULL: True
+Historical NULL Validation,MSFT,2024,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2024,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,revenue_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,net_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,operating_income_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,revenue_cagr,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,total_assets_growth_yoy,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,gross_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,operating_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,net_profit_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,return_on_assets,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,return_on_equity,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,current_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,cash_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,working_capital,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,working_capital_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,operating_cash_flow_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,total_debt,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,debt_to_equity_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,debt_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,liabilities_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,equity_to_assets_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,asset_turnover_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,equity_multiplier,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,operating_expense_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,cost_of_revenue_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,free_cash_flow,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,free_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,operating_cash_flow_margin,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,free_cash_flow_growth,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,capital_expenditure_to_revenue,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,MSFT,2025,cash_conversion_ratio,PASS,Actual NULL: False; Expected NULL: False
+Historical NULL Validation,ALL,ALL,Total Expected NULL Count,PASS,Actual: 39; Expected: 39
+Financial Relationships,AAPL,2021,Gross Margin and Cost Ratio,PASS,Actual: 100.00000000000000; Expected: 100
+Financial Relationships,AAPL,2021,Operating Margin Reconciliation,PASS,Actual: 29.78237752756160; Expected: 29.782377527561593
+Financial Relationships,AAPL,2021,Free Cash Flow Margin Reconciliation,PASS,Actual: 25.409699385211731; Expected: 25.40969938521173
+Financial Relationships,AAPL,2021,Asset Financing Composition,PASS,Combined percentage: 100.000000000000005
+Financial Relationships,AAPL,2022,Gross Margin and Cost Ratio,PASS,Actual: 100.00000000000000; Expected: 100
+Financial Relationships,AAPL,2022,Operating Margin Reconciliation,PASS,Actual: 30.288744395528598; Expected: 30.288744395528592
+Financial Relationships,AAPL,2022,Free Cash Flow Margin Reconciliation,PASS,Actual: 28.261498042238949; Expected: 28.261498042238948
+Financial Relationships,AAPL,2022,Asset Financing Composition,PASS,Combined percentage: 100.000000000000001
+Financial Relationships,AAPL,2022,DuPont Return on Assets,PASS,
+Financial Relationships,AAPL,2022,DuPont Return on Equity,PASS,
+Financial Relationships,AAPL,2023,Gross Margin and Cost Ratio,PASS,Actual: 100.00000000000000; Expected: 100
+Financial Relationships,AAPL,2023,Operating Margin Reconciliation,PASS,Actual: 29.82141226502472; Expected: 29.821412265024723
+Financial Relationships,AAPL,2023,Free Cash Flow Margin Reconciliation,PASS,Actual: 25.981710737440807; Expected: 25.981710737440807
+Financial Relationships,AAPL,2023,Asset Financing Composition,PASS,Combined percentage: 100.000000000000004
+Financial Relationships,AAPL,2023,DuPont Return on Assets,PASS,
+Financial Relationships,AAPL,2023,DuPont Return on Equity,PASS,
+Financial Relationships,AAPL,2024,Gross Margin and Cost Ratio,PASS,Actual: 100.000000000000005; Expected: 100
+Financial Relationships,AAPL,2024,Operating Margin Reconciliation,PASS,Actual: 31.510222870075573; Expected: 31.510222870075566
+Financial Relationships,AAPL,2024,Free Cash Flow Margin Reconciliation,PASS,Actual: 27.825386474356513; Expected: 27.825386474356517
+Financial Relationships,AAPL,2024,Asset Financing Composition,PASS,Combined percentage: 100.000000000000007
+Financial Relationships,AAPL,2024,DuPont Return on Assets,PASS,
+Financial Relationships,AAPL,2024,DuPont Return on Equity,PASS,
+Financial Relationships,AAPL,2025,Gross Margin and Cost Ratio,PASS,Actual: 100.000000000000005; Expected: 100
+Financial Relationships,AAPL,2025,Operating Margin Reconciliation,PASS,Actual: 31.970799762591882; Expected: 31.970799762591884
+Financial Relationships,AAPL,2025,Free Cash Flow Margin Reconciliation,PASS,Actual: 23.7328822258693175; Expected: 23.732882225869314
+Financial Relationships,AAPL,2025,Asset Financing Composition,PASS,Combined percentage: 100.000000000000005
+Financial Relationships,AAPL,2025,DuPont Return on Assets,PASS,
+Financial Relationships,AAPL,2025,DuPont Return on Equity,PASS,
+Financial Relationships,GOOGL,2021,Gross Margin and Cost Ratio,PASS,Actual: 100.00000000000000; Expected: 100
+Financial Relationships,GOOGL,2021,Operating Margin Reconciliation,PASS,Actual: 30.552288685243194; Expected: 30.55228868524319
+Financial Relationships,GOOGL,2021,Free Cash Flow Margin Reconciliation,PASS,Actual: 26.010239212535467; Expected: 26.010239212535467
+Financial Relationships,GOOGL,2021,Asset Financing Composition,PASS,Combined percentage: 99.99999999999999
+Financial Relationships,GOOGL,2022,Gross Margin and Cost Ratio,PASS,Actual: 100.00000000000001; Expected: 100
+Financial Relationships,GOOGL,2022,Operating Margin Reconciliation,PASS,Actual: 26.46127084246702; Expected: 26.46127084246701
+Financial Relationships,GOOGL,2022,Free Cash Flow Margin Reconciliation,PASS,Actual: 21.217242500954617; Expected: 21.217242500954615
+Financial Relationships,GOOGL,2022,Asset Financing Composition,PASS,Combined percentage: 100.000000000000002
+Financial Relationships,GOOGL,2022,DuPont Return on Assets,PASS,
+Financial Relationships,GOOGL,2022,DuPont Return on Equity,PASS,
+Financial Relationships,GOOGL,2023,Gross Margin and Cost Ratio,PASS,Actual: 99.999999999999995; Expected: 100
+Financial Relationships,GOOGL,2023,Operating Margin Reconciliation,PASS,Actual: 27.421810445226648; Expected: 27.421810445226647
+Financial Relationships,GOOGL,2023,Free Cash Flow Margin Reconciliation,PASS,Actual: 22.607793255561265; Expected: 22.60779325556127
+Financial Relationships,GOOGL,2023,Asset Financing Composition,PASS,Combined percentage: 99.999999999999994
+Financial Relationships,GOOGL,2023,DuPont Return on Assets,PASS,
+Financial Relationships,GOOGL,2023,DuPont Return on Equity,PASS,
+Financial Relationships,GOOGL,2024,Gross Margin and Cost Ratio,PASS,Actual: 100.00000000000000; Expected: 100
+Financial Relationships,GOOGL,2024,Operating Margin Reconciliation,PASS,Actual: 32.109777211457693; Expected: 32.1097772114577
+Financial Relationships,GOOGL,2024,Free Cash Flow Margin Reconciliation,PASS,Actual: 20.788645155392005; Expected: 20.788645155392008
+Financial Relationships,GOOGL,2024,Asset Financing Composition,PASS,Combined percentage: 99.999999999999996
+Financial Relationships,GOOGL,2024,DuPont Return on Assets,PASS,
+Financial Relationships,GOOGL,2024,DuPont Return on Equity,PASS,
+Financial Relationships,GOOGL,2025,Gross Margin and Cost Ratio,PASS,Actual: 100.00000000000000; Expected: 100
+Financial Relationships,GOOGL,2025,Operating Margin Reconciliation,PASS,Actual: 32.032638592380028; Expected: 32.032638592380025
+Financial Relationships,GOOGL,2025,Free Cash Flow Margin Reconciliation,PASS,Actual: 18.187550268595661; Expected: 18.187550268595658
+Financial Relationships,GOOGL,2025,Asset Financing Composition,PASS,Combined percentage: 100.00000000000000
+Financial Relationships,GOOGL,2025,DuPont Return on Assets,PASS,
+Financial Relationships,GOOGL,2025,DuPont Return on Equity,PASS,
+Financial Relationships,MSFT,2021,Gross Margin and Cost Ratio,PASS,Actual: 99.999999999999996; Expected: 100
+Financial Relationships,MSFT,2021,Operating Margin Reconciliation,PASS,Actual: 41.5948788729713; Expected: 41.5948788729713
+Financial Relationships,MSFT,2021,Free Cash Flow Margin Reconciliation,PASS,Actual: 33.386083480081862; Expected: 33.386083480081865
+Financial Relationships,MSFT,2021,Asset Financing Composition,PASS,Combined percentage: 100.00000000000000
+Financial Relationships,MSFT,2022,Gross Margin and Cost Ratio,PASS,Actual: 100.0000000000000; Expected: 100
+Financial Relationships,MSFT,2022,Operating Margin Reconciliation,PASS,Actual: 42.05527815604983; Expected: 42.05527815604983
+Financial Relationships,MSFT,2022,Free Cash Flow Margin Reconciliation,PASS,Actual: 32.858727997175569; Expected: 32.85872799717557
+Financial Relationships,MSFT,2022,Asset Financing Composition,PASS,Combined percentage: 100.00000000000000
+Financial Relationships,MSFT,2022,DuPont Return on Assets,PASS,
+Financial Relationships,MSFT,2022,DuPont Return on Equity,PASS,
+Financial Relationships,MSFT,2023,Gross Margin and Cost Ratio,PASS,Actual: 100.000000000000007; Expected: 100
+Financial Relationships,MSFT,2023,Operating Margin Reconciliation,PASS,Actual: 41.772880636104105; Expected: 41.7728806361041
+Financial Relationships,MSFT,2023,Free Cash Flow Margin Reconciliation,PASS,Actual: 28.06549795908737; Expected: 28.06549795908737
+Financial Relationships,MSFT,2023,Asset Financing Composition,PASS,Combined percentage: 99.99999999999999
+Financial Relationships,MSFT,2023,DuPont Return on Assets,PASS,
+Financial Relationships,MSFT,2023,DuPont Return on Equity,PASS,
+Financial Relationships,MSFT,2024,Gross Margin and Cost Ratio,PASS,Actual: 100.000000000000003; Expected: 100
+Financial Relationships,MSFT,2024,Operating Margin Reconciliation,PASS,Actual: 44.644299573273716; Expected: 44.64429957327371
+Financial Relationships,MSFT,2024,Free Cash Flow Margin Reconciliation,PASS,Actual: 30.218013886962416; Expected: 30.218013886962407
+Financial Relationships,MSFT,2024,Asset Financing Composition,PASS,Combined percentage: 100.0000000000000
+Financial Relationships,MSFT,2024,DuPont Return on Assets,PASS,
+Financial Relationships,MSFT,2024,DuPont Return on Equity,PASS,
+Financial Relationships,MSFT,2025,Gross Margin and Cost Ratio,PASS,Actual: 100.000000000000017; Expected: 100
+Financial Relationships,MSFT,2025,Operating Margin Reconciliation,PASS,Actual: 45.621956240859866; Expected: 45.62195624085985
+Financial Relationships,MSFT,2025,Free Cash Flow Margin Reconciliation,PASS,Actual: 25.418849654271564; Expected: 25.418849654271558
+Financial Relationships,MSFT,2025,Asset Financing Composition,PASS,Combined percentage: 100.0000000000000
+Financial Relationships,MSFT,2025,DuPont Return on Assets,PASS,
+Financial Relationships,MSFT,2025,DuPont Return on Equity,PASS,
+KPI Data Dictionary,ALL,ALL,Dictionary Coverage,PASS,Dictionary rows: 30
+KPI Data Dictionary,ALL,ALL,revenue_growth_yoy,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,net_income_growth_yoy,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,operating_income_growth_yoy,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,revenue_cagr,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,total_assets_growth_yoy,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,gross_profit_margin,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,operating_profit_margin,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,net_profit_margin,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,return_on_assets,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,return_on_equity,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,current_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,cash_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,working_capital,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,working_capital_to_revenue,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,operating_cash_flow_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,total_debt,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,debt_to_equity_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,debt_to_assets_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,liabilities_to_assets_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,equity_to_assets_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,asset_turnover_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,equity_multiplier,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,operating_expense_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,cost_of_revenue_ratio,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,free_cash_flow,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,free_cash_flow_margin,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,operating_cash_flow_margin,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,free_cash_flow_growth,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,capital_expenditure_to_revenue,PASS,Dictionary metadata compared with configuration.
+KPI Data Dictionary,ALL,ALL,cash_conversion_ratio,PASS,Dictionary metadata compared with configuration.
+Calculation Summary,ALL,ALL,Summary Coverage,PASS,Summary rows: 30
+Calculation Summary,ALL,ALL,revenue_growth_yoy,PASS,Calculated: 12; Total: 15
+Calculation Summary,ALL,ALL,net_income_growth_yoy,PASS,Calculated: 12; Total: 15
+Calculation Summary,ALL,ALL,operating_income_growth_yoy,PASS,Calculated: 12; Total: 15
+Calculation Summary,ALL,ALL,revenue_cagr,PASS,Calculated: 3; Total: 15
+Calculation Summary,ALL,ALL,total_assets_growth_yoy,PASS,Calculated: 12; Total: 15
+Calculation Summary,ALL,ALL,gross_profit_margin,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,operating_profit_margin,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,net_profit_margin,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,return_on_assets,PASS,Calculated: 12; Total: 15
+Calculation Summary,ALL,ALL,return_on_equity,PASS,Calculated: 12; Total: 15
+Calculation Summary,ALL,ALL,current_ratio,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,cash_ratio,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,working_capital,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,working_capital_to_revenue,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,operating_cash_flow_ratio,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,total_debt,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,debt_to_equity_ratio,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,debt_to_assets_ratio,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,liabilities_to_assets_ratio,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,equity_to_assets_ratio,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,asset_turnover_ratio,PASS,Calculated: 12; Total: 15
+Calculation Summary,ALL,ALL,equity_multiplier,PASS,Calculated: 12; Total: 15
+Calculation Summary,ALL,ALL,operating_expense_ratio,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,cost_of_revenue_ratio,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,free_cash_flow,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,free_cash_flow_margin,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,operating_cash_flow_margin,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,free_cash_flow_growth,PASS,Calculated: 12; Total: 15
+Calculation Summary,ALL,ALL,capital_expenditure_to_revenue,PASS,Calculated: 15; Total: 15
+Calculation Summary,ALL,ALL,cash_conversion_ratio,PASS,Calculated: 15; Total: 15
+Warning Propagation,ALL,ALL,Original Source Warning Coverage,PASS,Original warnings: 5
+Warning Propagation,ALL,ALL,Quality Report Status Counts,PASS,"{'EXPECTED_NULL': 39, 'WARNING': 50}"
+Warning Propagation,ALL,ALL,Quality Report Record Count,PASS,Actual rows: 89
+Warning Propagation,ALL,ALL,Expected NULL Quality Coverage,PASS,
+Warning Propagation,ALL,ALL,Debt KPI Warning Coverage,PASS,Debt KPI warnings: 45
+Warning Propagation,AAPL,2021,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,AAPL,2022,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,AAPL,2023,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,AAPL,2024,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,AAPL,2025,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,GOOGL,2021,Company-Year Warning Status,PASS,Provisional - Source Verification Required
+Warning Propagation,GOOGL,2022,Company-Year Warning Status,PASS,Provisional - Source Verification Required
+Warning Propagation,GOOGL,2023,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,GOOGL,2024,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,GOOGL,2025,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,MSFT,2021,Company-Year Warning Status,PASS,Provisional - Source Verification Required
+Warning Propagation,MSFT,2022,Company-Year Warning Status,PASS,Provisional - Source Verification Required
+Warning Propagation,MSFT,2023,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,MSFT,2024,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,MSFT,2025,Company-Year Warning Status,PASS,Debt Definition Review Required
+Warning Propagation,ALL,ALL,Original Warning Content Reconciliation,PASS,
+Financial Source Warnings,MSFT,2021,Debt Source Verification,WARNING,Metric: short_term_debt | Review status: Pending final verification
+Financial Source Warnings,MSFT,2022,Debt Source Verification,WARNING,Metric: short_term_debt | Review status: Pending final verification
+Financial Source Warnings,GOOGL,2021,Debt Source Verification,WARNING,Metric: long_term_debt | Review status: Pending final verification
+Financial Source Warnings,GOOGL,2022,Debt Source Verification,WARNING,Metric: long_term_debt | Review status: Pending final verification
+Financial Source Warnings,ALL,ALL,Cross-Company Debt Definition Review,WARNING,Verify reported and calculated debt components against original annual reports for all years.

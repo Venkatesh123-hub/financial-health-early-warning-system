@@ -1,0 +1,31 @@
+kpi_key,kpi_name,category,unit,total_positions,calculated_values,null_values,expected_null_values,unexpected_null_values,unexpected_populated_values,availability_pct,calculation_status
+revenue_growth_yoy,Revenue Growth YoY,Growth,Percentage,15,12,3,3,0,0,80.0,PASS
+net_income_growth_yoy,Net Income Growth YoY,Growth,Percentage,15,12,3,3,0,0,80.0,PASS
+operating_income_growth_yoy,Operating Income Growth YoY,Growth,Percentage,15,12,3,3,0,0,80.0,PASS
+revenue_cagr,Revenue CAGR,Growth,Percentage,15,3,12,12,0,0,20.0,PASS
+total_assets_growth_yoy,Total Assets Growth YoY,Growth,Percentage,15,12,3,3,0,0,80.0,PASS
+gross_profit_margin,Gross Profit Margin,Profitability,Percentage,15,15,0,0,0,0,100.0,PASS
+operating_profit_margin,Operating Profit Margin,Profitability,Percentage,15,15,0,0,0,0,100.0,PASS
+net_profit_margin,Net Profit Margin,Profitability,Percentage,15,15,0,0,0,0,100.0,PASS
+return_on_assets,Return on Assets,Profitability,Percentage,15,12,3,3,0,0,80.0,PASS
+return_on_equity,Return on Equity,Profitability,Percentage,15,12,3,3,0,0,80.0,PASS
+current_ratio,Current Ratio,Liquidity,Ratio,15,15,0,0,0,0,100.0,PASS
+cash_ratio,Cash Ratio,Liquidity,Ratio,15,15,0,0,0,0,100.0,PASS
+working_capital,Working Capital,Liquidity,USD,15,15,0,0,0,0,100.0,PASS
+working_capital_to_revenue,Working Capital to Revenue,Liquidity,Percentage,15,15,0,0,0,0,100.0,PASS
+operating_cash_flow_ratio,Operating Cash Flow Ratio,Liquidity,Ratio,15,15,0,0,0,0,100.0,PASS
+total_debt,Total Debt,Solvency,USD,15,15,0,0,0,0,100.0,PASS
+debt_to_equity_ratio,Debt-to-Equity Ratio,Solvency,Ratio,15,15,0,0,0,0,100.0,PASS
+debt_to_assets_ratio,Debt-to-Assets Ratio,Solvency,Percentage,15,15,0,0,0,0,100.0,PASS
+liabilities_to_assets_ratio,Liabilities-to-Assets Ratio,Solvency,Percentage,15,15,0,0,0,0,100.0,PASS
+equity_to_assets_ratio,Equity-to-Assets Ratio,Solvency,Percentage,15,15,0,0,0,0,100.0,PASS
+asset_turnover_ratio,Asset Turnover Ratio,Efficiency,Ratio,15,12,3,3,0,0,80.0,PASS
+equity_multiplier,Equity Multiplier,Efficiency,Ratio,15,12,3,3,0,0,80.0,PASS
+operating_expense_ratio,Operating Expense Ratio,Efficiency,Percentage,15,15,0,0,0,0,100.0,PASS
+cost_of_revenue_ratio,Cost of Revenue Ratio,Efficiency,Percentage,15,15,0,0,0,0,100.0,PASS
+free_cash_flow,Free Cash Flow,Cash Flow,USD,15,15,0,0,0,0,100.0,PASS
+free_cash_flow_margin,Free Cash Flow Margin,Cash Flow,Percentage,15,15,0,0,0,0,100.0,PASS
+operating_cash_flow_margin,Operating Cash Flow Margin,Cash Flow,Percentage,15,15,0,0,0,0,100.0,PASS
+free_cash_flow_growth,Free Cash Flow Growth,Cash Flow,Percentage,15,12,3,3,0,0,80.0,PASS
+capital_expenditure_to_revenue,Capital Expenditure to Revenue,Cash Flow,Percentage,15,15,0,0,0,0,100.0,PASS
+cash_conversion_ratio,Cash Conversion Ratio,Cash Flow,Ratio,15,15,0,0,0,0,100.0,PASS

@@ -1,0 +1,90 @@
+ticker,fiscal_year,kpi_key,issue_type,status,details
+AAPL,2021,revenue_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,net_income_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,operating_income_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+AAPL,2021,total_assets_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,return_on_assets,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,return_on_equity,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,asset_turnover_ratio,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,equity_multiplier,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,free_cash_flow_growth,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2021,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2021,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2022,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+AAPL,2022,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2022,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2022,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2023,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+AAPL,2023,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2023,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2023,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2024,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+AAPL,2024,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2024,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2024,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2025,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2025,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+AAPL,2025,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2021,revenue_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,net_income_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,operating_income_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+GOOGL,2021,total_assets_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,return_on_assets,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,return_on_equity,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,asset_turnover_ratio,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,equity_multiplier,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,free_cash_flow_growth,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,total_debt,Debt Source Warning,WARNING,Debt Source Verification: Metric: long_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2021,debt_to_equity_ratio,Debt Source Warning,WARNING,Debt Source Verification: Metric: long_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2021,debt_to_assets_ratio,Debt Source Warning,WARNING,Debt Source Verification: Metric: long_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2022,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+GOOGL,2022,total_debt,Debt Source Warning,WARNING,Debt Source Verification: Metric: long_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2022,debt_to_equity_ratio,Debt Source Warning,WARNING,Debt Source Verification: Metric: long_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2022,debt_to_assets_ratio,Debt Source Warning,WARNING,Debt Source Verification: Metric: long_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2023,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+GOOGL,2023,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2023,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2023,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2024,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+GOOGL,2024,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2024,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2024,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2025,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2025,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+GOOGL,2025,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2021,revenue_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,net_income_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,operating_income_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+MSFT,2021,total_assets_growth_yoy,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,return_on_assets,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,return_on_equity,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,asset_turnover_ratio,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,equity_multiplier,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,free_cash_flow_growth,Expected Historical NULL,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,total_debt,Debt Source Warning,WARNING,Debt Source Verification: Metric: short_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2021,debt_to_equity_ratio,Debt Source Warning,WARNING,Debt Source Verification: Metric: short_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2021,debt_to_assets_ratio,Debt Source Warning,WARNING,Debt Source Verification: Metric: short_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2022,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+MSFT,2022,total_debt,Debt Source Warning,WARNING,Debt Source Verification: Metric: short_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2022,debt_to_equity_ratio,Debt Source Warning,WARNING,Debt Source Verification: Metric: short_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2022,debt_to_assets_ratio,Debt Source Warning,WARNING,Debt Source Verification: Metric: short_term_debt | Review status: Pending final verification | Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2023,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+MSFT,2023,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2023,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2023,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2024,revenue_cagr,Expected Historical NULL,EXPECTED_NULL,Full-period KPI is reported only in the final fiscal year.
+MSFT,2024,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2024,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2024,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2025,total_debt,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2025,debt_to_equity_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2025,debt_to_assets_ratio,Debt Source Warning,WARNING,Cross-Company Debt Definition Review: Verify reported and calculated debt components against original annual reports for all years.
+MSFT,2021,SOURCE_DATA,Debt Source Verification,WARNING,Metric: short_term_debt | Review status: Pending final verification
+MSFT,2022,SOURCE_DATA,Debt Source Verification,WARNING,Metric: short_term_debt | Review status: Pending final verification
+GOOGL,2021,SOURCE_DATA,Debt Source Verification,WARNING,Metric: long_term_debt | Review status: Pending final verification
+GOOGL,2022,SOURCE_DATA,Debt Source Verification,WARNING,Metric: long_term_debt | Review status: Pending final verification
+ALL,ALL,SOURCE_DATA,Cross-Company Debt Definition Review,WARNING,Verify reported and calculated debt components against original annual reports for all years.
