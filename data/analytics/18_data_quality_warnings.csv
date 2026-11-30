@@ -1,0 +1,6 @@
+ticker,fiscal_year,warning_type,status,details,recommended_action
+ALL,ALL,Cross-Company Debt Definition Review,WARNING,Verify reported and calculated debt components against original annual reports for all years.,Verify Consistent Debt Definitions
+GOOGL,2021,Debt Source Verification,WARNING,Metric: long_term_debt | Review status: Pending final verification,Review Original Financial Statements
+GOOGL,2022,Debt Source Verification,WARNING,Metric: long_term_debt | Review status: Pending final verification,Review Original Financial Statements
+MSFT,2021,Debt Source Verification,WARNING,Metric: short_term_debt | Review status: Pending final verification,Review Original Financial Statements
+MSFT,2022,Debt Source Verification,WARNING,Metric: short_term_debt | Review status: Pending final verification,Review Original Financial Statements

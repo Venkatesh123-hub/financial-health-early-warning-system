@@ -1,0 +1,16 @@
+ticker,fiscal_year,debt_to_assets_pct,data_quality_status
+AAPL,2021,35.53,Debt Definition Review Required
+AAPL,2022,34.04,Debt Definition Review Required
+AAPL,2023,31.51,Debt Definition Review Required
+AAPL,2024,29.22,Debt Definition Review Required
+AAPL,2025,27.46,Debt Definition Review Required
+GOOGL,2021,3.58,Provisional - Source Verification Required
+GOOGL,2022,3.52,Provisional - Source Verification Required
+GOOGL,2023,3.2,Debt Definition Review Required
+GOOGL,2024,3.15,Debt Definition Review Required
+GOOGL,2025,8.15,Debt Definition Review Required
+MSFT,2021,17.42,Provisional - Source Verification Required
+MSFT,2022,13.64,Provisional - Source Verification Required
+MSFT,2023,11.47,Debt Definition Review Required
+MSFT,2024,10.08,Debt Definition Review Required
+MSFT,2025,6.97,Debt Definition Review Required

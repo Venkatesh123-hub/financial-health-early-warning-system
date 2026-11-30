@@ -1,0 +1,16 @@
+ticker,fiscal_year,operating_cash_flow_billions,capital_expenditure_billions,free_cash_flow_billions,cash_flow_status
+AAPL,2021,104.04,11.09,92.95,Positive Free Cash Flow
+AAPL,2022,122.15,10.71,111.44,Positive Free Cash Flow
+AAPL,2023,110.54,10.96,99.58,Positive Free Cash Flow
+AAPL,2024,118.25,9.45,108.81,Positive Free Cash Flow
+AAPL,2025,111.48,12.71,98.77,Positive Free Cash Flow
+GOOGL,2021,91.65,24.64,67.01,Positive Free Cash Flow
+GOOGL,2022,91.5,31.48,60.01,Positive Free Cash Flow
+GOOGL,2023,101.75,32.25,69.5,Positive Free Cash Flow
+GOOGL,2024,125.3,52.53,72.76,Positive Free Cash Flow
+GOOGL,2025,164.71,91.45,73.27,Positive Free Cash Flow
+MSFT,2021,76.74,20.62,56.12,Positive Free Cash Flow
+MSFT,2022,89.03,23.89,65.15,Positive Free Cash Flow
+MSFT,2023,87.58,28.11,59.48,Positive Free Cash Flow
+MSFT,2024,118.55,44.48,74.07,Positive Free Cash Flow
+MSFT,2025,136.16,64.55,71.61,Positive Free Cash Flow

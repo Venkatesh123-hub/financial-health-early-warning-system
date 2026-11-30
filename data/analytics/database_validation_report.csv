@@ -1,0 +1,1218 @@
+category,ticker,fiscal_year,check_name,status,details
+Project Files,ALL,ALL,financial_health.db,PASS,database/financial_health.db
+Project Files,ALL,ALL,annual_financial_data.csv,PASS,data/processed/annual_financial_data.csv
+Project Files,ALL,ALL,financial_data_quality_notes.csv,PASS,data/processed/financial_data_quality_notes.csv
+Project Files,ALL,ALL,financial_validation_report.csv,PASS,data/processed/financial_validation_report.csv
+Project Files,ALL,ALL,analytical_query_summary.csv,PASS,data/analytics/analytical_query_summary.csv
+Database Structure,ALL,ALL,Database integrity,PASS,"[('ok',)]"
+Database Structure,ALL,ALL,Foreign key enforcement,PASS,
+Database Structure,ALL,ALL,Foreign key violations,PASS,[]
+Database Structure,ALL,ALL,Expected database tables,PASS,"['balance_sheets', 'cash_flow_statements', 'companies', 'data_quality_notes', 'income_statements', 'validation_results']"
+Database Record Counts,ALL,ALL,companies,PASS,Expected: 3; Actual: 3
+Database Record Counts,ALL,ALL,income_statements,PASS,Expected: 15; Actual: 15
+Database Record Counts,ALL,ALL,balance_sheets,PASS,Expected: 15; Actual: 15
+Database Record Counts,ALL,ALL,cash_flow_statements,PASS,Expected: 15; Actual: 15
+Database Record Counts,ALL,ALL,data_quality_notes,PASS,Expected: 6; Actual: 6
+Database Record Counts,ALL,ALL,validation_results,PASS,Expected: 209; Actual: 209
+Database Record Counts,ALL,ALL,Total database records,PASS,Actual: 263
+Database Structure,ALL,ALL,Company metadata,PASS,
+Source Reconciliation,ALL,ALL,Source company-year coverage,PASS,
+Source Reconciliation,ALL,ALL,income_statements: company-year coverage,PASS,
+Source Reconciliation,ALL,ALL,income_statements: duplicate detection,PASS,
+Source Reconciliation,AAPL,2021,income_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2021,revenue,PASS,Source: 365817000000; DB: 365817000000
+Source Reconciliation,AAPL,2021,cost_of_revenue,PASS,Source: 212981000000; DB: 212981000000
+Source Reconciliation,AAPL,2021,gross_profit,PASS,Source: 152836000000.0; DB: 152836000000
+Source Reconciliation,AAPL,2021,operating_expenses,PASS,Source: 43887000000.0; DB: 43887000000
+Source Reconciliation,AAPL,2021,operating_income,PASS,Source: 108949000000; DB: 108949000000
+Source Reconciliation,AAPL,2021,net_income,PASS,Source: 94680000000; DB: 94680000000
+Source Reconciliation,AAPL,2022,income_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2022,revenue,PASS,Source: 394328000000; DB: 394328000000
+Source Reconciliation,AAPL,2022,cost_of_revenue,PASS,Source: 223546000000; DB: 223546000000
+Source Reconciliation,AAPL,2022,gross_profit,PASS,Source: 170782000000.0; DB: 170782000000
+Source Reconciliation,AAPL,2022,operating_expenses,PASS,Source: 51345000000.0; DB: 51345000000
+Source Reconciliation,AAPL,2022,operating_income,PASS,Source: 119437000000; DB: 119437000000
+Source Reconciliation,AAPL,2022,net_income,PASS,Source: 99803000000; DB: 99803000000
+Source Reconciliation,AAPL,2023,income_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2023,revenue,PASS,Source: 383285000000; DB: 383285000000
+Source Reconciliation,AAPL,2023,cost_of_revenue,PASS,Source: 214137000000; DB: 214137000000
+Source Reconciliation,AAPL,2023,gross_profit,PASS,Source: 169148000000.0; DB: 169148000000
+Source Reconciliation,AAPL,2023,operating_expenses,PASS,Source: 54847000000.0; DB: 54847000000
+Source Reconciliation,AAPL,2023,operating_income,PASS,Source: 114301000000; DB: 114301000000
+Source Reconciliation,AAPL,2023,net_income,PASS,Source: 96995000000; DB: 96995000000
+Source Reconciliation,AAPL,2024,income_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2024,revenue,PASS,Source: 391035000000; DB: 391035000000
+Source Reconciliation,AAPL,2024,cost_of_revenue,PASS,Source: 210352000000; DB: 210352000000
+Source Reconciliation,AAPL,2024,gross_profit,PASS,Source: 180683000000.0; DB: 180683000000
+Source Reconciliation,AAPL,2024,operating_expenses,PASS,Source: 57467000000.0; DB: 57467000000
+Source Reconciliation,AAPL,2024,operating_income,PASS,Source: 123216000000; DB: 123216000000
+Source Reconciliation,AAPL,2024,net_income,PASS,Source: 93736000000; DB: 93736000000
+Source Reconciliation,AAPL,2025,income_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2025,revenue,PASS,Source: 416161000000; DB: 416161000000
+Source Reconciliation,AAPL,2025,cost_of_revenue,PASS,Source: 220960000000; DB: 220960000000
+Source Reconciliation,AAPL,2025,gross_profit,PASS,Source: 195201000000.0; DB: 195201000000
+Source Reconciliation,AAPL,2025,operating_expenses,PASS,Source: 62151000000.0; DB: 62151000000
+Source Reconciliation,AAPL,2025,operating_income,PASS,Source: 133050000000; DB: 133050000000
+Source Reconciliation,AAPL,2025,net_income,PASS,Source: 112010000000; DB: 112010000000
+Source Reconciliation,GOOGL,2021,income_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2021,revenue,PASS,Source: 257637000000; DB: 257637000000
+Source Reconciliation,GOOGL,2021,cost_of_revenue,PASS,Source: 110939000000; DB: 110939000000
+Source Reconciliation,GOOGL,2021,gross_profit,PASS,Source: 146698000000.0; DB: 146698000000
+Source Reconciliation,GOOGL,2021,operating_expenses,PASS,Source: 67984000000.0; DB: 67984000000
+Source Reconciliation,GOOGL,2021,operating_income,PASS,Source: 78714000000; DB: 78714000000
+Source Reconciliation,GOOGL,2021,net_income,PASS,Source: 76033000000; DB: 76033000000
+Source Reconciliation,GOOGL,2022,income_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2022,revenue,PASS,Source: 282836000000; DB: 282836000000
+Source Reconciliation,GOOGL,2022,cost_of_revenue,PASS,Source: 126203000000; DB: 126203000000
+Source Reconciliation,GOOGL,2022,gross_profit,PASS,Source: 156633000000.0; DB: 156633000000
+Source Reconciliation,GOOGL,2022,operating_expenses,PASS,Source: 81791000000.0; DB: 81791000000
+Source Reconciliation,GOOGL,2022,operating_income,PASS,Source: 74842000000; DB: 74842000000
+Source Reconciliation,GOOGL,2022,net_income,PASS,Source: 59972000000; DB: 59972000000
+Source Reconciliation,GOOGL,2023,income_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2023,revenue,PASS,Source: 307394000000; DB: 307394000000
+Source Reconciliation,GOOGL,2023,cost_of_revenue,PASS,Source: 133332000000; DB: 133332000000
+Source Reconciliation,GOOGL,2023,gross_profit,PASS,Source: 174062000000.0; DB: 174062000000
+Source Reconciliation,GOOGL,2023,operating_expenses,PASS,Source: 89769000000.0; DB: 89769000000
+Source Reconciliation,GOOGL,2023,operating_income,PASS,Source: 84293000000; DB: 84293000000
+Source Reconciliation,GOOGL,2023,net_income,PASS,Source: 73795000000; DB: 73795000000
+Source Reconciliation,GOOGL,2024,income_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2024,revenue,PASS,Source: 350018000000; DB: 350018000000
+Source Reconciliation,GOOGL,2024,cost_of_revenue,PASS,Source: 146306000000; DB: 146306000000
+Source Reconciliation,GOOGL,2024,gross_profit,PASS,Source: 203712000000.0; DB: 203712000000
+Source Reconciliation,GOOGL,2024,operating_expenses,PASS,Source: 91322000000.0; DB: 91322000000
+Source Reconciliation,GOOGL,2024,operating_income,PASS,Source: 112390000000; DB: 112390000000
+Source Reconciliation,GOOGL,2024,net_income,PASS,Source: 100118000000; DB: 100118000000
+Source Reconciliation,GOOGL,2025,income_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2025,revenue,PASS,Source: 402836000000; DB: 402836000000
+Source Reconciliation,GOOGL,2025,cost_of_revenue,PASS,Source: 162535000000; DB: 162535000000
+Source Reconciliation,GOOGL,2025,gross_profit,PASS,Source: 240301000000.0; DB: 240301000000
+Source Reconciliation,GOOGL,2025,operating_expenses,PASS,Source: 111262000000.0; DB: 111262000000
+Source Reconciliation,GOOGL,2025,operating_income,PASS,Source: 129039000000; DB: 129039000000
+Source Reconciliation,GOOGL,2025,net_income,PASS,Source: 132170000000; DB: 132170000000
+Source Reconciliation,MSFT,2021,income_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2021,revenue,PASS,Source: 168088000000; DB: 168088000000
+Source Reconciliation,MSFT,2021,cost_of_revenue,PASS,Source: 52232000000; DB: 52232000000
+Source Reconciliation,MSFT,2021,gross_profit,PASS,Source: 115856000000.0; DB: 115856000000
+Source Reconciliation,MSFT,2021,operating_expenses,PASS,Source: 45940000000.0; DB: 45940000000
+Source Reconciliation,MSFT,2021,operating_income,PASS,Source: 69916000000; DB: 69916000000
+Source Reconciliation,MSFT,2021,net_income,PASS,Source: 61271000000; DB: 61271000000
+Source Reconciliation,MSFT,2022,income_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2022,revenue,PASS,Source: 198270000000; DB: 198270000000
+Source Reconciliation,MSFT,2022,cost_of_revenue,PASS,Source: 62650000000; DB: 62650000000
+Source Reconciliation,MSFT,2022,gross_profit,PASS,Source: 135620000000.0; DB: 135620000000
+Source Reconciliation,MSFT,2022,operating_expenses,PASS,Source: 52237000000.0; DB: 52237000000
+Source Reconciliation,MSFT,2022,operating_income,PASS,Source: 83383000000; DB: 83383000000
+Source Reconciliation,MSFT,2022,net_income,PASS,Source: 72738000000; DB: 72738000000
+Source Reconciliation,MSFT,2023,income_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2023,revenue,PASS,Source: 211915000000; DB: 211915000000
+Source Reconciliation,MSFT,2023,cost_of_revenue,PASS,Source: 65863000000; DB: 65863000000
+Source Reconciliation,MSFT,2023,gross_profit,PASS,Source: 146052000000.0; DB: 146052000000
+Source Reconciliation,MSFT,2023,operating_expenses,PASS,Source: 57529000000.0; DB: 57529000000
+Source Reconciliation,MSFT,2023,operating_income,PASS,Source: 88523000000; DB: 88523000000
+Source Reconciliation,MSFT,2023,net_income,PASS,Source: 72361000000; DB: 72361000000
+Source Reconciliation,MSFT,2024,income_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2024,revenue,PASS,Source: 245122000000; DB: 245122000000
+Source Reconciliation,MSFT,2024,cost_of_revenue,PASS,Source: 74114000000; DB: 74114000000
+Source Reconciliation,MSFT,2024,gross_profit,PASS,Source: 171008000000.0; DB: 171008000000
+Source Reconciliation,MSFT,2024,operating_expenses,PASS,Source: 61575000000.0; DB: 61575000000
+Source Reconciliation,MSFT,2024,operating_income,PASS,Source: 109433000000; DB: 109433000000
+Source Reconciliation,MSFT,2024,net_income,PASS,Source: 88136000000; DB: 88136000000
+Source Reconciliation,MSFT,2025,income_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2025,revenue,PASS,Source: 281724000000; DB: 281724000000
+Source Reconciliation,MSFT,2025,cost_of_revenue,PASS,Source: 87831000000; DB: 87831000000
+Source Reconciliation,MSFT,2025,gross_profit,PASS,Source: 193893000000.0; DB: 193893000000
+Source Reconciliation,MSFT,2025,operating_expenses,PASS,Source: 65365000000.0; DB: 65365000000
+Source Reconciliation,MSFT,2025,operating_income,PASS,Source: 128528000000; DB: 128528000000
+Source Reconciliation,MSFT,2025,net_income,PASS,Source: 101832000000; DB: 101832000000
+Source Reconciliation,ALL,ALL,balance_sheets: company-year coverage,PASS,
+Source Reconciliation,ALL,ALL,balance_sheets: duplicate detection,PASS,
+Source Reconciliation,AAPL,2021,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2021,total_assets,PASS,Source: 351002000000; DB: 351002000000
+Source Reconciliation,AAPL,2021,total_liabilities,PASS,Source: 287912000000; DB: 287912000000
+Source Reconciliation,AAPL,2021,shareholders_equity,PASS,Source: 63090000000; DB: 63090000000
+Source Reconciliation,AAPL,2021,current_assets,PASS,Source: 134836000000; DB: 134836000000
+Source Reconciliation,AAPL,2021,current_liabilities,PASS,Source: 125481000000; DB: 125481000000
+Source Reconciliation,AAPL,2021,cash_and_equivalents,PASS,Source: 34940000000; DB: 34940000000
+Source Reconciliation,AAPL,2021,short_term_debt,PASS,Source: 15613000000.0; DB: 15613000000
+Source Reconciliation,AAPL,2021,long_term_debt,PASS,Source: 109106000000.0; DB: 109106000000
+Source Reconciliation,AAPL,2021,retained_earnings,PASS,Source: 5562000000; DB: 5562000000
+Source Reconciliation,AAPL,2022,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2022,total_assets,PASS,Source: 352755000000; DB: 352755000000
+Source Reconciliation,AAPL,2022,total_liabilities,PASS,Source: 302083000000; DB: 302083000000
+Source Reconciliation,AAPL,2022,shareholders_equity,PASS,Source: 50672000000; DB: 50672000000
+Source Reconciliation,AAPL,2022,current_assets,PASS,Source: 135405000000; DB: 135405000000
+Source Reconciliation,AAPL,2022,current_liabilities,PASS,Source: 153982000000; DB: 153982000000
+Source Reconciliation,AAPL,2022,cash_and_equivalents,PASS,Source: 23646000000; DB: 23646000000
+Source Reconciliation,AAPL,2022,short_term_debt,PASS,Source: 21110000000.0; DB: 21110000000
+Source Reconciliation,AAPL,2022,long_term_debt,PASS,Source: 98959000000.0; DB: 98959000000
+Source Reconciliation,AAPL,2022,retained_earnings,PASS,Source: -3068000000; DB: -3068000000
+Source Reconciliation,AAPL,2023,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2023,total_assets,PASS,Source: 352583000000; DB: 352583000000
+Source Reconciliation,AAPL,2023,total_liabilities,PASS,Source: 290437000000; DB: 290437000000
+Source Reconciliation,AAPL,2023,shareholders_equity,PASS,Source: 62146000000; DB: 62146000000
+Source Reconciliation,AAPL,2023,current_assets,PASS,Source: 143566000000; DB: 143566000000
+Source Reconciliation,AAPL,2023,current_liabilities,PASS,Source: 145308000000; DB: 145308000000
+Source Reconciliation,AAPL,2023,cash_and_equivalents,PASS,Source: 29965000000; DB: 29965000000
+Source Reconciliation,AAPL,2023,short_term_debt,PASS,Source: 15807000000.0; DB: 15807000000
+Source Reconciliation,AAPL,2023,long_term_debt,PASS,Source: 95281000000.0; DB: 95281000000
+Source Reconciliation,AAPL,2023,retained_earnings,PASS,Source: -214000000; DB: -214000000
+Source Reconciliation,AAPL,2024,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2024,total_assets,PASS,Source: 364980000000; DB: 364980000000
+Source Reconciliation,AAPL,2024,total_liabilities,PASS,Source: 308030000000; DB: 308030000000
+Source Reconciliation,AAPL,2024,shareholders_equity,PASS,Source: 56950000000; DB: 56950000000
+Source Reconciliation,AAPL,2024,current_assets,PASS,Source: 152987000000; DB: 152987000000
+Source Reconciliation,AAPL,2024,current_liabilities,PASS,Source: 176392000000; DB: 176392000000
+Source Reconciliation,AAPL,2024,cash_and_equivalents,PASS,Source: 29943000000; DB: 29943000000
+Source Reconciliation,AAPL,2024,short_term_debt,PASS,Source: 20879000000.0; DB: 20879000000
+Source Reconciliation,AAPL,2024,long_term_debt,PASS,Source: 85750000000.0; DB: 85750000000
+Source Reconciliation,AAPL,2024,retained_earnings,PASS,Source: -19154000000; DB: -19154000000
+Source Reconciliation,AAPL,2025,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2025,total_assets,PASS,Source: 359241000000; DB: 359241000000
+Source Reconciliation,AAPL,2025,total_liabilities,PASS,Source: 285508000000; DB: 285508000000
+Source Reconciliation,AAPL,2025,shareholders_equity,PASS,Source: 73733000000; DB: 73733000000
+Source Reconciliation,AAPL,2025,current_assets,PASS,Source: 147957000000; DB: 147957000000
+Source Reconciliation,AAPL,2025,current_liabilities,PASS,Source: 165631000000; DB: 165631000000
+Source Reconciliation,AAPL,2025,cash_and_equivalents,PASS,Source: 35934000000; DB: 35934000000
+Source Reconciliation,AAPL,2025,short_term_debt,PASS,Source: 20329000000.0; DB: 20329000000
+Source Reconciliation,AAPL,2025,long_term_debt,PASS,Source: 78328000000.0; DB: 78328000000
+Source Reconciliation,AAPL,2025,retained_earnings,PASS,Source: -14264000000; DB: -14264000000
+Source Reconciliation,GOOGL,2021,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2021,total_assets,PASS,Source: 359268000000; DB: 359268000000
+Source Reconciliation,GOOGL,2021,total_liabilities,PASS,Source: 107633000000; DB: 107633000000
+Source Reconciliation,GOOGL,2021,shareholders_equity,PASS,Source: 251635000000; DB: 251635000000
+Source Reconciliation,GOOGL,2021,current_assets,PASS,Source: 188143000000; DB: 188143000000
+Source Reconciliation,GOOGL,2021,current_liabilities,PASS,Source: 64254000000; DB: 64254000000
+Source Reconciliation,GOOGL,2021,cash_and_equivalents,PASS,Source: 20945000000; DB: 20945000000
+Source Reconciliation,GOOGL,2021,short_term_debt,PASS,Source: 0.0; DB: 0
+Source Reconciliation,GOOGL,2021,long_term_debt,PASS,Source: 12844000000.0; DB: 12844000000
+Source Reconciliation,GOOGL,2021,retained_earnings,PASS,Source: 191484000000; DB: 191484000000
+Source Reconciliation,GOOGL,2022,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2022,total_assets,PASS,Source: 365264000000; DB: 365264000000
+Source Reconciliation,GOOGL,2022,total_liabilities,PASS,Source: 109120000000; DB: 109120000000
+Source Reconciliation,GOOGL,2022,shareholders_equity,PASS,Source: 256144000000; DB: 256144000000
+Source Reconciliation,GOOGL,2022,current_assets,PASS,Source: 164795000000; DB: 164795000000
+Source Reconciliation,GOOGL,2022,current_liabilities,PASS,Source: 69300000000; DB: 69300000000
+Source Reconciliation,GOOGL,2022,cash_and_equivalents,PASS,Source: 21879000000; DB: 21879000000
+Source Reconciliation,GOOGL,2022,short_term_debt,PASS,Source: 0.0; DB: 0
+Source Reconciliation,GOOGL,2022,long_term_debt,PASS,Source: 12857000000.0; DB: 12857000000
+Source Reconciliation,GOOGL,2022,retained_earnings,PASS,Source: 195563000000; DB: 195563000000
+Source Reconciliation,GOOGL,2023,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2023,total_assets,PASS,Source: 402392000000; DB: 402392000000
+Source Reconciliation,GOOGL,2023,total_liabilities,PASS,Source: 119013000000; DB: 119013000000
+Source Reconciliation,GOOGL,2023,shareholders_equity,PASS,Source: 283379000000; DB: 283379000000
+Source Reconciliation,GOOGL,2023,current_assets,PASS,Source: 171530000000; DB: 171530000000
+Source Reconciliation,GOOGL,2023,current_liabilities,PASS,Source: 81814000000; DB: 81814000000
+Source Reconciliation,GOOGL,2023,cash_and_equivalents,PASS,Source: 24048000000; DB: 24048000000
+Source Reconciliation,GOOGL,2023,short_term_debt,PASS,Source: 1000000000.0; DB: 1000000000
+Source Reconciliation,GOOGL,2023,long_term_debt,PASS,Source: 11870000000.0; DB: 11870000000
+Source Reconciliation,GOOGL,2023,retained_earnings,PASS,Source: 211247000000; DB: 211247000000
+Source Reconciliation,GOOGL,2024,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2024,total_assets,PASS,Source: 450256000000; DB: 450256000000
+Source Reconciliation,GOOGL,2024,total_liabilities,PASS,Source: 125172000000; DB: 125172000000
+Source Reconciliation,GOOGL,2024,shareholders_equity,PASS,Source: 325084000000; DB: 325084000000
+Source Reconciliation,GOOGL,2024,current_assets,PASS,Source: 163711000000; DB: 163711000000
+Source Reconciliation,GOOGL,2024,current_liabilities,PASS,Source: 89122000000; DB: 89122000000
+Source Reconciliation,GOOGL,2024,cash_and_equivalents,PASS,Source: 23466000000; DB: 23466000000
+Source Reconciliation,GOOGL,2024,short_term_debt,PASS,Source: 3299000000.0; DB: 3299000000
+Source Reconciliation,GOOGL,2024,long_term_debt,PASS,Source: 10883000000.0; DB: 10883000000
+Source Reconciliation,GOOGL,2024,retained_earnings,PASS,Source: 245084000000; DB: 245084000000
+Source Reconciliation,GOOGL,2025,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2025,total_assets,PASS,Source: 595281000000; DB: 595281000000
+Source Reconciliation,GOOGL,2025,total_liabilities,PASS,Source: 180016000000; DB: 180016000000
+Source Reconciliation,GOOGL,2025,shareholders_equity,PASS,Source: 415265000000; DB: 415265000000
+Source Reconciliation,GOOGL,2025,current_assets,PASS,Source: 206038000000; DB: 206038000000
+Source Reconciliation,GOOGL,2025,current_liabilities,PASS,Source: 102745000000; DB: 102745000000
+Source Reconciliation,GOOGL,2025,cash_and_equivalents,PASS,Source: 30708000000; DB: 30708000000
+Source Reconciliation,GOOGL,2025,short_term_debt,PASS,Source: 1996000000.0; DB: 1996000000
+Source Reconciliation,GOOGL,2025,long_term_debt,PASS,Source: 46547000000.0; DB: 46547000000
+Source Reconciliation,GOOGL,2025,retained_earnings,PASS,Source: 324055000000; DB: 324055000000
+Source Reconciliation,MSFT,2021,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2021,total_assets,PASS,Source: 333779000000; DB: 333779000000
+Source Reconciliation,MSFT,2021,total_liabilities,PASS,Source: 191791000000; DB: 191791000000
+Source Reconciliation,MSFT,2021,shareholders_equity,PASS,Source: 141988000000; DB: 141988000000
+Source Reconciliation,MSFT,2021,current_assets,PASS,Source: 184406000000; DB: 184406000000
+Source Reconciliation,MSFT,2021,current_liabilities,PASS,Source: 88657000000; DB: 88657000000
+Source Reconciliation,MSFT,2021,cash_and_equivalents,PASS,Source: 14224000000; DB: 14224000000
+Source Reconciliation,MSFT,2021,short_term_debt,PASS,Source: 8072000000.0; DB: 8072000000
+Source Reconciliation,MSFT,2021,long_term_debt,PASS,Source: 50074000000.0; DB: 50074000000
+Source Reconciliation,MSFT,2021,retained_earnings,PASS,Source: 57055000000; DB: 57055000000
+Source Reconciliation,MSFT,2022,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2022,total_assets,PASS,Source: 364840000000; DB: 364840000000
+Source Reconciliation,MSFT,2022,total_liabilities,PASS,Source: 198298000000; DB: 198298000000
+Source Reconciliation,MSFT,2022,shareholders_equity,PASS,Source: 166542000000; DB: 166542000000
+Source Reconciliation,MSFT,2022,current_assets,PASS,Source: 169684000000; DB: 169684000000
+Source Reconciliation,MSFT,2022,current_liabilities,PASS,Source: 95082000000; DB: 95082000000
+Source Reconciliation,MSFT,2022,cash_and_equivalents,PASS,Source: 13931000000; DB: 13931000000
+Source Reconciliation,MSFT,2022,short_term_debt,PASS,Source: 2749000000.0; DB: 2749000000
+Source Reconciliation,MSFT,2022,long_term_debt,PASS,Source: 47032000000.0; DB: 47032000000
+Source Reconciliation,MSFT,2022,retained_earnings,PASS,Source: 84281000000; DB: 84281000000
+Source Reconciliation,MSFT,2023,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2023,total_assets,PASS,Source: 411976000000; DB: 411976000000
+Source Reconciliation,MSFT,2023,total_liabilities,PASS,Source: 205753000000; DB: 205753000000
+Source Reconciliation,MSFT,2023,shareholders_equity,PASS,Source: 206223000000; DB: 206223000000
+Source Reconciliation,MSFT,2023,current_assets,PASS,Source: 184257000000; DB: 184257000000
+Source Reconciliation,MSFT,2023,current_liabilities,PASS,Source: 104149000000; DB: 104149000000
+Source Reconciliation,MSFT,2023,cash_and_equivalents,PASS,Source: 34704000000; DB: 34704000000
+Source Reconciliation,MSFT,2023,short_term_debt,PASS,Source: 5247000000.0; DB: 5247000000
+Source Reconciliation,MSFT,2023,long_term_debt,PASS,Source: 41990000000.0; DB: 41990000000
+Source Reconciliation,MSFT,2023,retained_earnings,PASS,Source: 118848000000; DB: 118848000000
+Source Reconciliation,MSFT,2024,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2024,total_assets,PASS,Source: 512163000000; DB: 512163000000
+Source Reconciliation,MSFT,2024,total_liabilities,PASS,Source: 243686000000; DB: 243686000000
+Source Reconciliation,MSFT,2024,shareholders_equity,PASS,Source: 268477000000; DB: 268477000000
+Source Reconciliation,MSFT,2024,current_assets,PASS,Source: 159734000000; DB: 159734000000
+Source Reconciliation,MSFT,2024,current_liabilities,PASS,Source: 125286000000; DB: 125286000000
+Source Reconciliation,MSFT,2024,cash_and_equivalents,PASS,Source: 18315000000; DB: 18315000000
+Source Reconciliation,MSFT,2024,short_term_debt,PASS,Source: 8942000000.0; DB: 8942000000
+Source Reconciliation,MSFT,2024,long_term_debt,PASS,Source: 42688000000.0; DB: 42688000000
+Source Reconciliation,MSFT,2024,retained_earnings,PASS,Source: 173144000000; DB: 173144000000
+Source Reconciliation,MSFT,2025,balance_sheets: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2025,total_assets,PASS,Source: 619003000000; DB: 619003000000
+Source Reconciliation,MSFT,2025,total_liabilities,PASS,Source: 275524000000; DB: 275524000000
+Source Reconciliation,MSFT,2025,shareholders_equity,PASS,Source: 343479000000; DB: 343479000000
+Source Reconciliation,MSFT,2025,current_assets,PASS,Source: 191131000000; DB: 191131000000
+Source Reconciliation,MSFT,2025,current_liabilities,PASS,Source: 141218000000; DB: 141218000000
+Source Reconciliation,MSFT,2025,cash_and_equivalents,PASS,Source: 30242000000; DB: 30242000000
+Source Reconciliation,MSFT,2025,short_term_debt,PASS,Source: 2999000000.0; DB: 2999000000
+Source Reconciliation,MSFT,2025,long_term_debt,PASS,Source: 40152000000.0; DB: 40152000000
+Source Reconciliation,MSFT,2025,retained_earnings,PASS,Source: 237731000000; DB: 237731000000
+Source Reconciliation,ALL,ALL,cash_flow_statements: company-year coverage,PASS,
+Source Reconciliation,ALL,ALL,cash_flow_statements: duplicate detection,PASS,
+Source Reconciliation,AAPL,2021,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2021,operating_cash_flow,PASS,Source: 104038000000; DB: 104038000000
+Source Reconciliation,AAPL,2021,investing_cash_flow,PASS,Source: -14545000000; DB: -14545000000
+Source Reconciliation,AAPL,2021,financing_cash_flow,PASS,Source: -93353000000; DB: -93353000000
+Source Reconciliation,AAPL,2021,capital_expenditure,PASS,Source: 11085000000; DB: 11085000000
+Source Reconciliation,AAPL,2021,free_cash_flow,PASS,Source: 92953000000.0; DB: 92953000000
+Source Reconciliation,AAPL,2022,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2022,operating_cash_flow,PASS,Source: 122151000000; DB: 122151000000
+Source Reconciliation,AAPL,2022,investing_cash_flow,PASS,Source: -22354000000; DB: -22354000000
+Source Reconciliation,AAPL,2022,financing_cash_flow,PASS,Source: -110749000000; DB: -110749000000
+Source Reconciliation,AAPL,2022,capital_expenditure,PASS,Source: 10708000000; DB: 10708000000
+Source Reconciliation,AAPL,2022,free_cash_flow,PASS,Source: 111443000000.0; DB: 111443000000
+Source Reconciliation,AAPL,2023,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2023,operating_cash_flow,PASS,Source: 110543000000; DB: 110543000000
+Source Reconciliation,AAPL,2023,investing_cash_flow,PASS,Source: 3705000000; DB: 3705000000
+Source Reconciliation,AAPL,2023,financing_cash_flow,PASS,Source: -108488000000; DB: -108488000000
+Source Reconciliation,AAPL,2023,capital_expenditure,PASS,Source: 10959000000; DB: 10959000000
+Source Reconciliation,AAPL,2023,free_cash_flow,PASS,Source: 99584000000.0; DB: 99584000000
+Source Reconciliation,AAPL,2024,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2024,operating_cash_flow,PASS,Source: 118254000000; DB: 118254000000
+Source Reconciliation,AAPL,2024,investing_cash_flow,PASS,Source: 2935000000; DB: 2935000000
+Source Reconciliation,AAPL,2024,financing_cash_flow,PASS,Source: -121983000000; DB: -121983000000
+Source Reconciliation,AAPL,2024,capital_expenditure,PASS,Source: 9447000000; DB: 9447000000
+Source Reconciliation,AAPL,2024,free_cash_flow,PASS,Source: 108807000000.0; DB: 108807000000
+Source Reconciliation,AAPL,2025,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,AAPL,2025,operating_cash_flow,PASS,Source: 111482000000; DB: 111482000000
+Source Reconciliation,AAPL,2025,investing_cash_flow,PASS,Source: 15195000000; DB: 15195000000
+Source Reconciliation,AAPL,2025,financing_cash_flow,PASS,Source: -120686000000; DB: -120686000000
+Source Reconciliation,AAPL,2025,capital_expenditure,PASS,Source: 12715000000; DB: 12715000000
+Source Reconciliation,AAPL,2025,free_cash_flow,PASS,Source: 98767000000.0; DB: 98767000000
+Source Reconciliation,GOOGL,2021,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2021,operating_cash_flow,PASS,Source: 91652000000; DB: 91652000000
+Source Reconciliation,GOOGL,2021,investing_cash_flow,PASS,Source: -35523000000; DB: -35523000000
+Source Reconciliation,GOOGL,2021,financing_cash_flow,PASS,Source: -61362000000; DB: -61362000000
+Source Reconciliation,GOOGL,2021,capital_expenditure,PASS,Source: 24640000000; DB: 24640000000
+Source Reconciliation,GOOGL,2021,free_cash_flow,PASS,Source: 67012000000.0; DB: 67012000000
+Source Reconciliation,GOOGL,2022,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2022,operating_cash_flow,PASS,Source: 91495000000; DB: 91495000000
+Source Reconciliation,GOOGL,2022,investing_cash_flow,PASS,Source: -20298000000; DB: -20298000000
+Source Reconciliation,GOOGL,2022,financing_cash_flow,PASS,Source: -69757000000; DB: -69757000000
+Source Reconciliation,GOOGL,2022,capital_expenditure,PASS,Source: 31485000000; DB: 31485000000
+Source Reconciliation,GOOGL,2022,free_cash_flow,PASS,Source: 60010000000.0; DB: 60010000000
+Source Reconciliation,GOOGL,2023,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2023,operating_cash_flow,PASS,Source: 101746000000; DB: 101746000000
+Source Reconciliation,GOOGL,2023,investing_cash_flow,PASS,Source: -27063000000; DB: -27063000000
+Source Reconciliation,GOOGL,2023,financing_cash_flow,PASS,Source: -72093000000; DB: -72093000000
+Source Reconciliation,GOOGL,2023,capital_expenditure,PASS,Source: 32251000000; DB: 32251000000
+Source Reconciliation,GOOGL,2023,free_cash_flow,PASS,Source: 69495000000.0; DB: 69495000000
+Source Reconciliation,GOOGL,2024,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2024,operating_cash_flow,PASS,Source: 125299000000; DB: 125299000000
+Source Reconciliation,GOOGL,2024,investing_cash_flow,PASS,Source: -45536000000; DB: -45536000000
+Source Reconciliation,GOOGL,2024,financing_cash_flow,PASS,Source: -79733000000; DB: -79733000000
+Source Reconciliation,GOOGL,2024,capital_expenditure,PASS,Source: 52535000000; DB: 52535000000
+Source Reconciliation,GOOGL,2024,free_cash_flow,PASS,Source: 72764000000.0; DB: 72764000000
+Source Reconciliation,GOOGL,2025,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,GOOGL,2025,operating_cash_flow,PASS,Source: 164713000000; DB: 164713000000
+Source Reconciliation,GOOGL,2025,investing_cash_flow,PASS,Source: -120291000000; DB: -120291000000
+Source Reconciliation,GOOGL,2025,financing_cash_flow,PASS,Source: -37388000000; DB: -37388000000
+Source Reconciliation,GOOGL,2025,capital_expenditure,PASS,Source: 91447000000; DB: 91447000000
+Source Reconciliation,GOOGL,2025,free_cash_flow,PASS,Source: 73266000000.0; DB: 73266000000
+Source Reconciliation,MSFT,2021,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2021,operating_cash_flow,PASS,Source: 76740000000; DB: 76740000000
+Source Reconciliation,MSFT,2021,investing_cash_flow,PASS,Source: -27577000000; DB: -27577000000
+Source Reconciliation,MSFT,2021,financing_cash_flow,PASS,Source: -48486000000; DB: -48486000000
+Source Reconciliation,MSFT,2021,capital_expenditure,PASS,Source: 20622000000; DB: 20622000000
+Source Reconciliation,MSFT,2021,free_cash_flow,PASS,Source: 56118000000.0; DB: 56118000000
+Source Reconciliation,MSFT,2022,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2022,operating_cash_flow,PASS,Source: 89035000000; DB: 89035000000
+Source Reconciliation,MSFT,2022,investing_cash_flow,PASS,Source: -30311000000; DB: -30311000000
+Source Reconciliation,MSFT,2022,financing_cash_flow,PASS,Source: -58876000000; DB: -58876000000
+Source Reconciliation,MSFT,2022,capital_expenditure,PASS,Source: 23886000000; DB: 23886000000
+Source Reconciliation,MSFT,2022,free_cash_flow,PASS,Source: 65149000000.0; DB: 65149000000
+Source Reconciliation,MSFT,2023,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2023,operating_cash_flow,PASS,Source: 87582000000; DB: 87582000000
+Source Reconciliation,MSFT,2023,investing_cash_flow,PASS,Source: -22680000000; DB: -22680000000
+Source Reconciliation,MSFT,2023,financing_cash_flow,PASS,Source: -43935000000; DB: -43935000000
+Source Reconciliation,MSFT,2023,capital_expenditure,PASS,Source: 28107000000; DB: 28107000000
+Source Reconciliation,MSFT,2023,free_cash_flow,PASS,Source: 59475000000.0; DB: 59475000000
+Source Reconciliation,MSFT,2024,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2024,operating_cash_flow,PASS,Source: 118548000000; DB: 118548000000
+Source Reconciliation,MSFT,2024,investing_cash_flow,PASS,Source: -96970000000; DB: -96970000000
+Source Reconciliation,MSFT,2024,financing_cash_flow,PASS,Source: -37757000000; DB: -37757000000
+Source Reconciliation,MSFT,2024,capital_expenditure,PASS,Source: 44477000000; DB: 44477000000
+Source Reconciliation,MSFT,2024,free_cash_flow,PASS,Source: 74071000000.0; DB: 74071000000
+Source Reconciliation,MSFT,2025,cash_flow_statements: fiscal year-end,PASS,
+Source Reconciliation,MSFT,2025,operating_cash_flow,PASS,Source: 136162000000; DB: 136162000000
+Source Reconciliation,MSFT,2025,investing_cash_flow,PASS,Source: -72599000000; DB: -72599000000
+Source Reconciliation,MSFT,2025,financing_cash_flow,PASS,Source: -51699000000; DB: -51699000000
+Source Reconciliation,MSFT,2025,capital_expenditure,PASS,Source: 64551000000; DB: 64551000000
+Source Reconciliation,MSFT,2025,free_cash_flow,PASS,Source: 71611000000.0; DB: 71611000000
+Source Reconciliation,ALL,ALL,Financial values compared,PASS,Compared: 300
+Source Reconciliation,AAPL,2021,Source company and currency,PASS,
+Source Reconciliation,AAPL,2022,Source company and currency,PASS,
+Source Reconciliation,AAPL,2023,Source company and currency,PASS,
+Source Reconciliation,AAPL,2024,Source company and currency,PASS,
+Source Reconciliation,AAPL,2025,Source company and currency,PASS,
+Source Reconciliation,GOOGL,2021,Source company and currency,PASS,
+Source Reconciliation,GOOGL,2022,Source company and currency,PASS,
+Source Reconciliation,GOOGL,2023,Source company and currency,PASS,
+Source Reconciliation,GOOGL,2024,Source company and currency,PASS,
+Source Reconciliation,GOOGL,2025,Source company and currency,PASS,
+Source Reconciliation,MSFT,2021,Source company and currency,PASS,
+Source Reconciliation,MSFT,2022,Source company and currency,PASS,
+Source Reconciliation,MSFT,2023,Source company and currency,PASS,
+Source Reconciliation,MSFT,2024,Source company and currency,PASS,
+Source Reconciliation,MSFT,2025,Source company and currency,PASS,
+Audit Reconciliation,ALL,ALL,Data quality notes match source,PASS,
+Audit Reconciliation,ALL,ALL,Validation records match source,PASS,
+Financial Equations,ALL,ALL,Financial statement relationships,PASS,Joined records: 15
+Financial Equations,AAPL,2021,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2021,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2021,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2021,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2022,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2022,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2022,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2022,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2023,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2023,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2023,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2023,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2024,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2024,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2024,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2024,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2025,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2025,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2025,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,AAPL,2025,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2021,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2021,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2021,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2021,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2022,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2022,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2022,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2022,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2023,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2023,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2023,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2023,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2024,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2024,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2024,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2024,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2025,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2025,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2025,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,GOOGL,2025,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2021,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2021,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2021,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2021,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2022,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2022,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2022,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2022,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2023,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2023,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2023,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2023,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2024,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2024,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2024,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2024,Free cash flow equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2025,Balance sheet equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2025,Gross profit equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2025,Operating income equation,PASS,Difference: 0 USD
+Financial Equations,MSFT,2025,Free cash flow equation,PASS,Difference: 0 USD
+Analytical Reports,ALL,ALL,Execution summary coverage,PASS,
+Analytical Reports,ALL,ALL,01_company_financial_overview.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,company_financial_overview: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,company_financial_overview: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,company_financial_overview: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,company_financial_overview: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,02_annual_revenue_trends.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,annual_revenue_trends: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,annual_revenue_trends: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,annual_revenue_trends: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,annual_revenue_trends: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,03_revenue_growth_yoy.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,revenue_growth_yoy: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,revenue_growth_yoy: NULL count,PASS,Expected: 6; Actual: 6
+Analytical Reports,ALL,ALL,revenue_growth_yoy: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,revenue_growth_yoy: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,04_revenue_cagr.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,revenue_cagr: row count,PASS,Expected: 3; Actual: 3
+Analytical Reports,ALL,ALL,revenue_cagr: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,CAGR company coverage,PASS,
+Analytical Reports,ALL,ALL,revenue_cagr: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,05_gross_profit_margin.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,gross_profit_margin: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,gross_profit_margin: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,gross_profit_margin: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,gross_profit_margin: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,06_operating_profit_margin.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,operating_profit_margin: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,operating_profit_margin: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,operating_profit_margin: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,operating_profit_margin: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,07_net_profit_margin.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,net_profit_margin: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,net_profit_margin: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,net_profit_margin: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,net_profit_margin: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,08_current_ratio.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,current_ratio: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,current_ratio: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,current_ratio: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,current_ratio: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,09_working_capital.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,working_capital: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,working_capital: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,working_capital: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,working_capital: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,10_debt_to_equity_ratio.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,debt_to_equity_ratio: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,debt_to_equity_ratio: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,debt_to_equity_ratio: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,debt_to_equity_ratio: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,11_debt_to_assets_ratio.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,debt_to_assets_ratio: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,debt_to_assets_ratio: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,debt_to_assets_ratio: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,debt_to_assets_ratio: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,12_return_on_assets.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,return_on_assets: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,return_on_assets: NULL count,PASS,Expected: 6; Actual: 6
+Analytical Reports,ALL,ALL,return_on_assets: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,return_on_assets: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,13_return_on_equity.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,return_on_equity: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,return_on_equity: NULL count,PASS,Expected: 6; Actual: 6
+Analytical Reports,ALL,ALL,return_on_equity: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,return_on_equity: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,14_free_cash_flow.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,free_cash_flow: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,free_cash_flow: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,free_cash_flow: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,free_cash_flow: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,15_free_cash_flow_growth.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,free_cash_flow_growth: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,free_cash_flow_growth: NULL count,PASS,Expected: 6; Actual: 6
+Analytical Reports,ALL,ALL,free_cash_flow_growth: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,free_cash_flow_growth: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,16_peer_benchmarking.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,peer_benchmarking: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,peer_benchmarking: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,peer_benchmarking: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,peer_benchmarking: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,17_consolidated_financial_performance.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,consolidated_financial_performance: row count,PASS,Expected: 15; Actual: 15
+Analytical Reports,ALL,ALL,consolidated_financial_performance: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,consolidated_financial_performance: company-year coverage,PASS,
+Analytical Reports,ALL,ALL,consolidated_financial_performance: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,18_data_quality_warnings.csv: file exists,PASS,
+Analytical Reports,ALL,ALL,data_quality_warnings: row count,PASS,Expected: 5; Actual: 5
+Analytical Reports,ALL,ALL,data_quality_warnings: NULL count,PASS,Expected: 0; Actual: 0
+Analytical Reports,ALL,ALL,data_quality_warnings: execution summary agreement,PASS,
+Analytical Reports,ALL,ALL,Total analytical result rows,PASS,Actual: 248
+Analytical Reports,ALL,ALL,Total expected NULL values,PASS,Actual: 24
+Analytical Calculations,AAPL,2021,company_financial_overview: revenue_billions,PASS,Expected: 365.817; Actual: 365.82
+Analytical Calculations,AAPL,2021,company_financial_overview: net_income_billions,PASS,Expected: 94.68; Actual: 94.68
+Analytical Calculations,AAPL,2022,company_financial_overview: revenue_billions,PASS,Expected: 394.328; Actual: 394.33
+Analytical Calculations,AAPL,2022,company_financial_overview: net_income_billions,PASS,Expected: 99.803; Actual: 99.8
+Analytical Calculations,AAPL,2023,company_financial_overview: revenue_billions,PASS,Expected: 383.285; Actual: 383.29
+Analytical Calculations,AAPL,2023,company_financial_overview: net_income_billions,PASS,Expected: 96.995; Actual: 97.0
+Analytical Calculations,AAPL,2024,company_financial_overview: revenue_billions,PASS,Expected: 391.035; Actual: 391.04
+Analytical Calculations,AAPL,2024,company_financial_overview: net_income_billions,PASS,Expected: 93.736; Actual: 93.74
+Analytical Calculations,AAPL,2025,company_financial_overview: revenue_billions,PASS,Expected: 416.161; Actual: 416.16
+Analytical Calculations,AAPL,2025,company_financial_overview: net_income_billions,PASS,Expected: 112.01; Actual: 112.01
+Analytical Calculations,GOOGL,2021,company_financial_overview: revenue_billions,PASS,Expected: 257.637; Actual: 257.64
+Analytical Calculations,GOOGL,2021,company_financial_overview: net_income_billions,PASS,Expected: 76.033; Actual: 76.03
+Analytical Calculations,GOOGL,2022,company_financial_overview: revenue_billions,PASS,Expected: 282.836; Actual: 282.84
+Analytical Calculations,GOOGL,2022,company_financial_overview: net_income_billions,PASS,Expected: 59.972; Actual: 59.97
+Analytical Calculations,GOOGL,2023,company_financial_overview: revenue_billions,PASS,Expected: 307.394; Actual: 307.39
+Analytical Calculations,GOOGL,2023,company_financial_overview: net_income_billions,PASS,Expected: 73.795; Actual: 73.8
+Analytical Calculations,GOOGL,2024,company_financial_overview: revenue_billions,PASS,Expected: 350.018; Actual: 350.02
+Analytical Calculations,GOOGL,2024,company_financial_overview: net_income_billions,PASS,Expected: 100.118; Actual: 100.12
+Analytical Calculations,GOOGL,2025,company_financial_overview: revenue_billions,PASS,Expected: 402.836; Actual: 402.84
+Analytical Calculations,GOOGL,2025,company_financial_overview: net_income_billions,PASS,Expected: 132.17; Actual: 132.17
+Analytical Calculations,MSFT,2021,company_financial_overview: revenue_billions,PASS,Expected: 168.088; Actual: 168.09
+Analytical Calculations,MSFT,2021,company_financial_overview: net_income_billions,PASS,Expected: 61.271; Actual: 61.27
+Analytical Calculations,MSFT,2022,company_financial_overview: revenue_billions,PASS,Expected: 198.27; Actual: 198.27
+Analytical Calculations,MSFT,2022,company_financial_overview: net_income_billions,PASS,Expected: 72.738; Actual: 72.74
+Analytical Calculations,MSFT,2023,company_financial_overview: revenue_billions,PASS,Expected: 211.915; Actual: 211.91
+Analytical Calculations,MSFT,2023,company_financial_overview: net_income_billions,PASS,Expected: 72.361; Actual: 72.36
+Analytical Calculations,MSFT,2024,company_financial_overview: revenue_billions,PASS,Expected: 245.122; Actual: 245.12
+Analytical Calculations,MSFT,2024,company_financial_overview: net_income_billions,PASS,Expected: 88.136; Actual: 88.14
+Analytical Calculations,MSFT,2025,company_financial_overview: revenue_billions,PASS,Expected: 281.724; Actual: 281.72
+Analytical Calculations,MSFT,2025,company_financial_overview: net_income_billions,PASS,Expected: 101.832; Actual: 101.83
+Analytical Calculations,AAPL,2021,annual_revenue_trends: revenue_billions,PASS,Expected: 365.817; Actual: 365.82
+Analytical Calculations,AAPL,2022,annual_revenue_trends: revenue_billions,PASS,Expected: 394.328; Actual: 394.33
+Analytical Calculations,AAPL,2023,annual_revenue_trends: revenue_billions,PASS,Expected: 383.285; Actual: 383.29
+Analytical Calculations,AAPL,2024,annual_revenue_trends: revenue_billions,PASS,Expected: 391.035; Actual: 391.04
+Analytical Calculations,AAPL,2025,annual_revenue_trends: revenue_billions,PASS,Expected: 416.161; Actual: 416.16
+Analytical Calculations,GOOGL,2021,annual_revenue_trends: revenue_billions,PASS,Expected: 257.637; Actual: 257.64
+Analytical Calculations,GOOGL,2022,annual_revenue_trends: revenue_billions,PASS,Expected: 282.836; Actual: 282.84
+Analytical Calculations,GOOGL,2023,annual_revenue_trends: revenue_billions,PASS,Expected: 307.394; Actual: 307.39
+Analytical Calculations,GOOGL,2024,annual_revenue_trends: revenue_billions,PASS,Expected: 350.018; Actual: 350.02
+Analytical Calculations,GOOGL,2025,annual_revenue_trends: revenue_billions,PASS,Expected: 402.836; Actual: 402.84
+Analytical Calculations,MSFT,2021,annual_revenue_trends: revenue_billions,PASS,Expected: 168.088; Actual: 168.09
+Analytical Calculations,MSFT,2022,annual_revenue_trends: revenue_billions,PASS,Expected: 198.27; Actual: 198.27
+Analytical Calculations,MSFT,2023,annual_revenue_trends: revenue_billions,PASS,Expected: 211.915; Actual: 211.91
+Analytical Calculations,MSFT,2024,annual_revenue_trends: revenue_billions,PASS,Expected: 245.122; Actual: 245.12
+Analytical Calculations,MSFT,2025,annual_revenue_trends: revenue_billions,PASS,Expected: 281.724; Actual: 281.72
+Analytical Calculations,AAPL,2021,revenue_growth_yoy: revenue_billions,PASS,Expected: 365.817; Actual: 365.82
+Analytical Calculations,AAPL,2021,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,AAPL,2021,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,AAPL,2022,revenue_growth_yoy: revenue_billions,PASS,Expected: 394.328; Actual: 394.33
+Analytical Calculations,AAPL,2022,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 365.817; Actual: 365.82
+Analytical Calculations,AAPL,2022,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 7.793787604184606; Actual: 7.79
+Analytical Calculations,AAPL,2023,revenue_growth_yoy: revenue_billions,PASS,Expected: 383.285; Actual: 383.29
+Analytical Calculations,AAPL,2023,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 394.328; Actual: 394.33
+Analytical Calculations,AAPL,2023,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: -2.8004605303199366; Actual: -2.8
+Analytical Calculations,AAPL,2024,revenue_growth_yoy: revenue_billions,PASS,Expected: 391.035; Actual: 391.04
+Analytical Calculations,AAPL,2024,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 383.285; Actual: 383.29
+Analytical Calculations,AAPL,2024,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 2.021994077514121; Actual: 2.02
+Analytical Calculations,AAPL,2025,revenue_growth_yoy: revenue_billions,PASS,Expected: 416.161; Actual: 416.16
+Analytical Calculations,AAPL,2025,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 391.035; Actual: 391.04
+Analytical Calculations,AAPL,2025,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 6.425511782832738; Actual: 6.43
+Analytical Calculations,GOOGL,2021,revenue_growth_yoy: revenue_billions,PASS,Expected: 257.637; Actual: 257.64
+Analytical Calculations,GOOGL,2021,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,GOOGL,2021,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,GOOGL,2022,revenue_growth_yoy: revenue_billions,PASS,Expected: 282.836; Actual: 282.84
+Analytical Calculations,GOOGL,2022,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 257.637; Actual: 257.64
+Analytical Calculations,GOOGL,2022,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 9.780815643715771; Actual: 9.78
+Analytical Calculations,GOOGL,2023,revenue_growth_yoy: revenue_billions,PASS,Expected: 307.394; Actual: 307.39
+Analytical Calculations,GOOGL,2023,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 282.836; Actual: 282.84
+Analytical Calculations,GOOGL,2023,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 8.682770227269513; Actual: 8.68
+Analytical Calculations,GOOGL,2024,revenue_growth_yoy: revenue_billions,PASS,Expected: 350.018; Actual: 350.02
+Analytical Calculations,GOOGL,2024,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 307.394; Actual: 307.39
+Analytical Calculations,GOOGL,2024,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 13.866243322901553; Actual: 13.87
+Analytical Calculations,GOOGL,2025,revenue_growth_yoy: revenue_billions,PASS,Expected: 402.836; Actual: 402.84
+Analytical Calculations,GOOGL,2025,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 350.018; Actual: 350.02
+Analytical Calculations,GOOGL,2025,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 15.090081081544378; Actual: 15.09
+Analytical Calculations,MSFT,2021,revenue_growth_yoy: revenue_billions,PASS,Expected: 168.088; Actual: 168.09
+Analytical Calculations,MSFT,2021,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,MSFT,2021,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,MSFT,2022,revenue_growth_yoy: revenue_billions,PASS,Expected: 198.27; Actual: 198.27
+Analytical Calculations,MSFT,2022,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 168.088; Actual: 168.09
+Analytical Calculations,MSFT,2022,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 17.956070629670172; Actual: 17.96
+Analytical Calculations,MSFT,2023,revenue_growth_yoy: revenue_billions,PASS,Expected: 211.915; Actual: 211.91
+Analytical Calculations,MSFT,2023,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 198.27; Actual: 198.27
+Analytical Calculations,MSFT,2023,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 6.882029555656428; Actual: 6.88
+Analytical Calculations,MSFT,2024,revenue_growth_yoy: revenue_billions,PASS,Expected: 245.122; Actual: 245.12
+Analytical Calculations,MSFT,2024,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 211.915; Actual: 211.91
+Analytical Calculations,MSFT,2024,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 15.66996201307128; Actual: 15.67
+Analytical Calculations,MSFT,2025,revenue_growth_yoy: revenue_billions,PASS,Expected: 281.724; Actual: 281.72
+Analytical Calculations,MSFT,2025,revenue_growth_yoy: previous_revenue_billions,PASS,Expected: 245.122; Actual: 245.12
+Analytical Calculations,MSFT,2025,revenue_growth_yoy: revenue_growth_pct,PASS,Expected: 14.93215623240672; Actual: 14.93
+Analytical Calculations,MSFT,2021-2025,revenue_cagr: revenue_cagr_pct,PASS,Expected: 13.781533854254713; Actual: 13.78
+Analytical Calculations,MSFT,2021-2025,revenue_cagr: starting_revenue_billions,PASS,Expected: 168.088; Actual: 168.09
+Analytical Calculations,MSFT,2021-2025,revenue_cagr: ending_revenue_billions,PASS,Expected: 281.724; Actual: 281.72
+Analytical Calculations,GOOGL,2021-2025,revenue_cagr: revenue_cagr_pct,PASS,Expected: 11.822709300933298; Actual: 11.82
+Analytical Calculations,GOOGL,2021-2025,revenue_cagr: starting_revenue_billions,PASS,Expected: 257.637; Actual: 257.64
+Analytical Calculations,GOOGL,2021-2025,revenue_cagr: ending_revenue_billions,PASS,Expected: 402.836; Actual: 402.84
+Analytical Calculations,AAPL,2021-2025,revenue_cagr: revenue_cagr_pct,PASS,Expected: 3.275991627577457; Actual: 3.28
+Analytical Calculations,AAPL,2021-2025,revenue_cagr: starting_revenue_billions,PASS,Expected: 365.817; Actual: 365.82
+Analytical Calculations,AAPL,2021-2025,revenue_cagr: ending_revenue_billions,PASS,Expected: 416.161; Actual: 416.16
+Analytical Calculations,AAPL,2021,gross_profit_margin: gross_profit_billions,PASS,Expected: 152.836; Actual: 152.84
+Analytical Calculations,AAPL,2021,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 41.77935962516778; Actual: 41.78
+Analytical Calculations,AAPL,2022,gross_profit_margin: gross_profit_billions,PASS,Expected: 170.782; Actual: 170.78
+Analytical Calculations,AAPL,2022,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 43.30963056136009; Actual: 43.31
+Analytical Calculations,AAPL,2023,gross_profit_margin: gross_profit_billions,PASS,Expected: 169.148; Actual: 169.15
+Analytical Calculations,AAPL,2023,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 44.13112957720756; Actual: 44.13
+Analytical Calculations,AAPL,2024,gross_profit_margin: gross_profit_billions,PASS,Expected: 180.683; Actual: 180.68
+Analytical Calculations,AAPL,2024,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 46.20634981523393; Actual: 46.21
+Analytical Calculations,AAPL,2025,gross_profit_margin: gross_profit_billions,PASS,Expected: 195.201; Actual: 195.2
+Analytical Calculations,AAPL,2025,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 46.90516410716045; Actual: 46.91
+Analytical Calculations,GOOGL,2021,gross_profit_margin: gross_profit_billions,PASS,Expected: 146.698; Actual: 146.7
+Analytical Calculations,GOOGL,2021,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 56.93980290098084; Actual: 56.94
+Analytical Calculations,GOOGL,2022,gross_profit_margin: gross_profit_billions,PASS,Expected: 156.633; Actual: 156.63
+Analytical Calculations,GOOGL,2022,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 55.37944250378311; Actual: 55.38
+Analytical Calculations,GOOGL,2023,gross_profit_margin: gross_profit_billions,PASS,Expected: 174.062; Actual: 174.06
+Analytical Calculations,GOOGL,2023,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 56.625047984020505; Actual: 56.63
+Analytical Calculations,GOOGL,2024,gross_profit_margin: gross_profit_billions,PASS,Expected: 203.712; Actual: 203.71
+Analytical Calculations,GOOGL,2024,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 58.20043540617911; Actual: 58.2
+Analytical Calculations,GOOGL,2025,gross_profit_margin: gross_profit_billions,PASS,Expected: 240.301; Actual: 240.3
+Analytical Calculations,GOOGL,2025,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 59.65231508603998; Actual: 59.65
+Analytical Calculations,MSFT,2021,gross_profit_margin: gross_profit_billions,PASS,Expected: 115.856; Actual: 115.86
+Analytical Calculations,MSFT,2021,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 68.9258007710247; Actual: 68.93
+Analytical Calculations,MSFT,2022,gross_profit_margin: gross_profit_billions,PASS,Expected: 135.62; Actual: 135.62
+Analytical Calculations,MSFT,2022,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 68.4016744842891; Actual: 68.4
+Analytical Calculations,MSFT,2023,gross_profit_margin: gross_profit_billions,PASS,Expected: 146.052; Actual: 146.05
+Analytical Calculations,MSFT,2023,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 68.92008588349103; Actual: 68.92
+Analytical Calculations,MSFT,2024,gross_profit_margin: gross_profit_billions,PASS,Expected: 171.008; Actual: 171.01
+Analytical Calculations,MSFT,2024,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 69.76444382797138; Actual: 69.76
+Analytical Calculations,MSFT,2025,gross_profit_margin: gross_profit_billions,PASS,Expected: 193.893; Actual: 193.89
+Analytical Calculations,MSFT,2025,gross_profit_margin: gross_profit_margin_pct,PASS,Expected: 68.82374238616518; Actual: 68.82
+Analytical Calculations,AAPL,2021,operating_profit_margin: operating_income_billions,PASS,Expected: 108.949; Actual: 108.95
+Analytical Calculations,AAPL,2021,operating_profit_margin: operating_margin_pct,PASS,Expected: 29.782377527561597; Actual: 29.78
+Analytical Calculations,AAPL,2022,operating_profit_margin: operating_income_billions,PASS,Expected: 119.437; Actual: 119.44
+Analytical Calculations,AAPL,2022,operating_profit_margin: operating_margin_pct,PASS,Expected: 30.288744395528596; Actual: 30.29
+Analytical Calculations,AAPL,2023,operating_profit_margin: operating_income_billions,PASS,Expected: 114.301; Actual: 114.3
+Analytical Calculations,AAPL,2023,operating_profit_margin: operating_margin_pct,PASS,Expected: 29.82141226502472; Actual: 29.82
+Analytical Calculations,AAPL,2024,operating_profit_margin: operating_income_billions,PASS,Expected: 123.216; Actual: 123.22
+Analytical Calculations,AAPL,2024,operating_profit_margin: operating_margin_pct,PASS,Expected: 31.51022287007557; Actual: 31.51
+Analytical Calculations,AAPL,2025,operating_profit_margin: operating_income_billions,PASS,Expected: 133.05; Actual: 133.05
+Analytical Calculations,AAPL,2025,operating_profit_margin: operating_margin_pct,PASS,Expected: 31.97079976259188; Actual: 31.97
+Analytical Calculations,GOOGL,2021,operating_profit_margin: operating_income_billions,PASS,Expected: 78.714; Actual: 78.71
+Analytical Calculations,GOOGL,2021,operating_profit_margin: operating_margin_pct,PASS,Expected: 30.55228868524319; Actual: 30.55
+Analytical Calculations,GOOGL,2022,operating_profit_margin: operating_income_billions,PASS,Expected: 74.842; Actual: 74.84
+Analytical Calculations,GOOGL,2022,operating_profit_margin: operating_margin_pct,PASS,Expected: 26.461270842467012; Actual: 26.46
+Analytical Calculations,GOOGL,2023,operating_profit_margin: operating_income_billions,PASS,Expected: 84.293; Actual: 84.29
+Analytical Calculations,GOOGL,2023,operating_profit_margin: operating_margin_pct,PASS,Expected: 27.421810445226647; Actual: 27.42
+Analytical Calculations,GOOGL,2024,operating_profit_margin: operating_income_billions,PASS,Expected: 112.39; Actual: 112.39
+Analytical Calculations,GOOGL,2024,operating_profit_margin: operating_margin_pct,PASS,Expected: 32.1097772114577; Actual: 32.11
+Analytical Calculations,GOOGL,2025,operating_profit_margin: operating_income_billions,PASS,Expected: 129.039; Actual: 129.04
+Analytical Calculations,GOOGL,2025,operating_profit_margin: operating_margin_pct,PASS,Expected: 32.032638592380025; Actual: 32.03
+Analytical Calculations,MSFT,2021,operating_profit_margin: operating_income_billions,PASS,Expected: 69.916; Actual: 69.92
+Analytical Calculations,MSFT,2021,operating_profit_margin: operating_margin_pct,PASS,Expected: 41.5948788729713; Actual: 41.59
+Analytical Calculations,MSFT,2022,operating_profit_margin: operating_income_billions,PASS,Expected: 83.383; Actual: 83.38
+Analytical Calculations,MSFT,2022,operating_profit_margin: operating_margin_pct,PASS,Expected: 42.05527815604983; Actual: 42.06
+Analytical Calculations,MSFT,2023,operating_profit_margin: operating_income_billions,PASS,Expected: 88.523; Actual: 88.52
+Analytical Calculations,MSFT,2023,operating_profit_margin: operating_margin_pct,PASS,Expected: 41.7728806361041; Actual: 41.77
+Analytical Calculations,MSFT,2024,operating_profit_margin: operating_income_billions,PASS,Expected: 109.433; Actual: 109.43
+Analytical Calculations,MSFT,2024,operating_profit_margin: operating_margin_pct,PASS,Expected: 44.64429957327372; Actual: 44.64
+Analytical Calculations,MSFT,2025,operating_profit_margin: operating_income_billions,PASS,Expected: 128.528; Actual: 128.53
+Analytical Calculations,MSFT,2025,operating_profit_margin: operating_margin_pct,PASS,Expected: 45.62195624085985; Actual: 45.62
+Analytical Calculations,AAPL,2021,net_profit_margin: net_income_billions,PASS,Expected: 94.68; Actual: 94.68
+Analytical Calculations,AAPL,2021,net_profit_margin: net_profit_margin_pct,PASS,Expected: 25.881793355694242; Actual: 25.88
+Analytical Calculations,AAPL,2022,net_profit_margin: net_income_billions,PASS,Expected: 99.803; Actual: 99.8
+Analytical Calculations,AAPL,2022,net_profit_margin: net_profit_margin_pct,PASS,Expected: 25.309640705199733; Actual: 25.31
+Analytical Calculations,AAPL,2023,net_profit_margin: net_income_billions,PASS,Expected: 96.995; Actual: 97.0
+Analytical Calculations,AAPL,2023,net_profit_margin: net_profit_margin_pct,PASS,Expected: 25.306234264320285; Actual: 25.31
+Analytical Calculations,AAPL,2024,net_profit_margin: net_income_billions,PASS,Expected: 93.736; Actual: 93.74
+Analytical Calculations,AAPL,2024,net_profit_margin: net_profit_margin_pct,PASS,Expected: 23.971255769943866; Actual: 23.97
+Analytical Calculations,AAPL,2025,net_profit_margin: net_income_billions,PASS,Expected: 112.01; Actual: 112.01
+Analytical Calculations,AAPL,2025,net_profit_margin: net_profit_margin_pct,PASS,Expected: 26.91506412181824; Actual: 26.92
+Analytical Calculations,GOOGL,2021,net_profit_margin: net_income_billions,PASS,Expected: 76.033; Actual: 76.03
+Analytical Calculations,GOOGL,2021,net_profit_margin: net_profit_margin_pct,PASS,Expected: 29.51167728237792; Actual: 29.51
+Analytical Calculations,GOOGL,2022,net_profit_margin: net_income_billions,PASS,Expected: 59.972; Actual: 59.97
+Analytical Calculations,GOOGL,2022,net_profit_margin: net_profit_margin_pct,PASS,Expected: 21.203807153261963; Actual: 21.2
+Analytical Calculations,GOOGL,2023,net_profit_margin: net_income_billions,PASS,Expected: 73.795; Actual: 73.8
+Analytical Calculations,GOOGL,2023,net_profit_margin: net_profit_margin_pct,PASS,Expected: 24.006649446638516; Actual: 24.01
+Analytical Calculations,GOOGL,2024,net_profit_margin: net_income_billions,PASS,Expected: 100.118; Actual: 100.12
+Analytical Calculations,GOOGL,2024,net_profit_margin: net_profit_margin_pct,PASS,Expected: 28.603671811164; Actual: 28.6
+Analytical Calculations,GOOGL,2025,net_profit_margin: net_income_billions,PASS,Expected: 132.17; Actual: 132.17
+Analytical Calculations,GOOGL,2025,net_profit_margin: net_profit_margin_pct,PASS,Expected: 32.80987796522654; Actual: 32.81
+Analytical Calculations,MSFT,2021,net_profit_margin: net_income_billions,PASS,Expected: 61.271; Actual: 61.27
+Analytical Calculations,MSFT,2021,net_profit_margin: net_profit_margin_pct,PASS,Expected: 36.451739564989765; Actual: 36.45
+Analytical Calculations,MSFT,2022,net_profit_margin: net_income_billions,PASS,Expected: 72.738; Actual: 72.74
+Analytical Calculations,MSFT,2022,net_profit_margin: net_profit_margin_pct,PASS,Expected: 36.68633681343622; Actual: 36.69
+Analytical Calculations,MSFT,2023,net_profit_margin: net_income_billions,PASS,Expected: 72.361; Actual: 72.36
+Analytical Calculations,MSFT,2023,net_profit_margin: net_profit_margin_pct,PASS,Expected: 34.146237878394636; Actual: 34.15
+Analytical Calculations,MSFT,2024,net_profit_margin: net_income_billions,PASS,Expected: 88.136; Actual: 88.14
+Analytical Calculations,MSFT,2024,net_profit_margin: net_profit_margin_pct,PASS,Expected: 35.955972944084984; Actual: 35.96
+Analytical Calculations,MSFT,2025,net_profit_margin: net_income_billions,PASS,Expected: 101.832; Actual: 101.83
+Analytical Calculations,MSFT,2025,net_profit_margin: net_profit_margin_pct,PASS,Expected: 36.146015248967075; Actual: 36.15
+Analytical Calculations,AAPL,2021,current_ratio: current_ratio,PASS,Expected: 1.0745531195957954; Actual: 1.07
+Analytical Calculations,AAPL,2022,current_ratio: current_ratio,PASS,Expected: 0.8793560286267226; Actual: 0.88
+Analytical Calculations,AAPL,2023,current_ratio: current_ratio,PASS,Expected: 0.9880116717592975; Actual: 0.99
+Analytical Calculations,AAPL,2024,current_ratio: current_ratio,PASS,Expected: 0.8673125765340832; Actual: 0.87
+Analytical Calculations,AAPL,2025,current_ratio: current_ratio,PASS,Expected: 0.8932929222186667; Actual: 0.89
+Analytical Calculations,GOOGL,2021,current_ratio: current_ratio,PASS,Expected: 2.928113424845146; Actual: 2.93
+Analytical Calculations,GOOGL,2022,current_ratio: current_ratio,PASS,Expected: 2.377994227994228; Actual: 2.38
+Analytical Calculations,GOOGL,2023,current_ratio: current_ratio,PASS,Expected: 2.096584936563424; Actual: 2.1
+Analytical Calculations,GOOGL,2024,current_ratio: current_ratio,PASS,Expected: 1.8369313974102914; Actual: 1.84
+Analytical Calculations,GOOGL,2025,current_ratio: current_ratio,PASS,Expected: 2.005333592875566; Actual: 2.01
+Analytical Calculations,MSFT,2021,current_ratio: current_ratio,PASS,Expected: 2.0799936835218875; Actual: 2.08
+Analytical Calculations,MSFT,2022,current_ratio: current_ratio,PASS,Expected: 1.7846069708251824; Actual: 1.78
+Analytical Calculations,MSFT,2023,current_ratio: current_ratio,PASS,Expected: 1.76916725076573; Actual: 1.77
+Analytical Calculations,MSFT,2024,current_ratio: current_ratio,PASS,Expected: 1.2749549031815206; Actual: 1.27
+Analytical Calculations,MSFT,2025,current_ratio: current_ratio,PASS,Expected: 1.3534464445042416; Actual: 1.35
+Analytical Calculations,AAPL,2021,working_capital: current_assets_billions,PASS,Expected: 134.836; Actual: 134.84
+Analytical Calculations,AAPL,2021,working_capital: current_liabilities_billions,PASS,Expected: 125.481; Actual: 125.48
+Analytical Calculations,AAPL,2021,working_capital: working_capital_billions,PASS,Expected: 9.355; Actual: 9.36
+Analytical Calculations,AAPL,2022,working_capital: current_assets_billions,PASS,Expected: 135.405; Actual: 135.41
+Analytical Calculations,AAPL,2022,working_capital: current_liabilities_billions,PASS,Expected: 153.982; Actual: 153.98
+Analytical Calculations,AAPL,2022,working_capital: working_capital_billions,PASS,Expected: -18.577; Actual: -18.58
+Analytical Calculations,AAPL,2023,working_capital: current_assets_billions,PASS,Expected: 143.566; Actual: 143.57
+Analytical Calculations,AAPL,2023,working_capital: current_liabilities_billions,PASS,Expected: 145.308; Actual: 145.31
+Analytical Calculations,AAPL,2023,working_capital: working_capital_billions,PASS,Expected: -1.742; Actual: -1.74
+Analytical Calculations,AAPL,2024,working_capital: current_assets_billions,PASS,Expected: 152.987; Actual: 152.99
+Analytical Calculations,AAPL,2024,working_capital: current_liabilities_billions,PASS,Expected: 176.392; Actual: 176.39
+Analytical Calculations,AAPL,2024,working_capital: working_capital_billions,PASS,Expected: -23.405; Actual: -23.41
+Analytical Calculations,AAPL,2025,working_capital: current_assets_billions,PASS,Expected: 147.957; Actual: 147.96
+Analytical Calculations,AAPL,2025,working_capital: current_liabilities_billions,PASS,Expected: 165.631; Actual: 165.63
+Analytical Calculations,AAPL,2025,working_capital: working_capital_billions,PASS,Expected: -17.674; Actual: -17.67
+Analytical Calculations,GOOGL,2021,working_capital: current_assets_billions,PASS,Expected: 188.143; Actual: 188.14
+Analytical Calculations,GOOGL,2021,working_capital: current_liabilities_billions,PASS,Expected: 64.254; Actual: 64.25
+Analytical Calculations,GOOGL,2021,working_capital: working_capital_billions,PASS,Expected: 123.889; Actual: 123.89
+Analytical Calculations,GOOGL,2022,working_capital: current_assets_billions,PASS,Expected: 164.795; Actual: 164.79
+Analytical Calculations,GOOGL,2022,working_capital: current_liabilities_billions,PASS,Expected: 69.3; Actual: 69.3
+Analytical Calculations,GOOGL,2022,working_capital: working_capital_billions,PASS,Expected: 95.495; Actual: 95.5
+Analytical Calculations,GOOGL,2023,working_capital: current_assets_billions,PASS,Expected: 171.53; Actual: 171.53
+Analytical Calculations,GOOGL,2023,working_capital: current_liabilities_billions,PASS,Expected: 81.814; Actual: 81.81
+Analytical Calculations,GOOGL,2023,working_capital: working_capital_billions,PASS,Expected: 89.716; Actual: 89.72
+Analytical Calculations,GOOGL,2024,working_capital: current_assets_billions,PASS,Expected: 163.711; Actual: 163.71
+Analytical Calculations,GOOGL,2024,working_capital: current_liabilities_billions,PASS,Expected: 89.122; Actual: 89.12
+Analytical Calculations,GOOGL,2024,working_capital: working_capital_billions,PASS,Expected: 74.589; Actual: 74.59
+Analytical Calculations,GOOGL,2025,working_capital: current_assets_billions,PASS,Expected: 206.038; Actual: 206.04
+Analytical Calculations,GOOGL,2025,working_capital: current_liabilities_billions,PASS,Expected: 102.745; Actual: 102.75
+Analytical Calculations,GOOGL,2025,working_capital: working_capital_billions,PASS,Expected: 103.293; Actual: 103.29
+Analytical Calculations,MSFT,2021,working_capital: current_assets_billions,PASS,Expected: 184.406; Actual: 184.41
+Analytical Calculations,MSFT,2021,working_capital: current_liabilities_billions,PASS,Expected: 88.657; Actual: 88.66
+Analytical Calculations,MSFT,2021,working_capital: working_capital_billions,PASS,Expected: 95.749; Actual: 95.75
+Analytical Calculations,MSFT,2022,working_capital: current_assets_billions,PASS,Expected: 169.684; Actual: 169.68
+Analytical Calculations,MSFT,2022,working_capital: current_liabilities_billions,PASS,Expected: 95.082; Actual: 95.08
+Analytical Calculations,MSFT,2022,working_capital: working_capital_billions,PASS,Expected: 74.602; Actual: 74.6
+Analytical Calculations,MSFT,2023,working_capital: current_assets_billions,PASS,Expected: 184.257; Actual: 184.26
+Analytical Calculations,MSFT,2023,working_capital: current_liabilities_billions,PASS,Expected: 104.149; Actual: 104.15
+Analytical Calculations,MSFT,2023,working_capital: working_capital_billions,PASS,Expected: 80.108; Actual: 80.11
+Analytical Calculations,MSFT,2024,working_capital: current_assets_billions,PASS,Expected: 159.734; Actual: 159.73
+Analytical Calculations,MSFT,2024,working_capital: current_liabilities_billions,PASS,Expected: 125.286; Actual: 125.29
+Analytical Calculations,MSFT,2024,working_capital: working_capital_billions,PASS,Expected: 34.448; Actual: 34.45
+Analytical Calculations,MSFT,2025,working_capital: current_assets_billions,PASS,Expected: 191.131; Actual: 191.13
+Analytical Calculations,MSFT,2025,working_capital: current_liabilities_billions,PASS,Expected: 141.218; Actual: 141.22
+Analytical Calculations,MSFT,2025,working_capital: working_capital_billions,PASS,Expected: 49.913; Actual: 49.91
+Analytical Calculations,AAPL,2021,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 124.719; Actual: 124.72
+Analytical Calculations,AAPL,2021,debt_to_equity_ratio: equity_billions,PASS,Expected: 63.09; Actual: 63.09
+Analytical Calculations,AAPL,2021,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 1.9768426058012363; Actual: 1.98
+Analytical Calculations,AAPL,2022,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 120.069; Actual: 120.07
+Analytical Calculations,AAPL,2022,debt_to_equity_ratio: equity_billions,PASS,Expected: 50.672; Actual: 50.67
+Analytical Calculations,AAPL,2022,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 2.3695334701610355; Actual: 2.37
+Analytical Calculations,AAPL,2023,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 111.088; Actual: 111.09
+Analytical Calculations,AAPL,2023,debt_to_equity_ratio: equity_billions,PASS,Expected: 62.146; Actual: 62.15
+Analytical Calculations,AAPL,2023,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 1.7875325845589418; Actual: 1.79
+Analytical Calculations,AAPL,2024,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 106.629; Actual: 106.63
+Analytical Calculations,AAPL,2024,debt_to_equity_ratio: equity_billions,PASS,Expected: 56.95; Actual: 56.95
+Analytical Calculations,AAPL,2024,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 1.872326602282704; Actual: 1.87
+Analytical Calculations,AAPL,2025,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 98.657; Actual: 98.66
+Analytical Calculations,AAPL,2025,debt_to_equity_ratio: equity_billions,PASS,Expected: 73.733; Actual: 73.73
+Analytical Calculations,AAPL,2025,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 1.3380304612588665; Actual: 1.34
+Analytical Calculations,GOOGL,2021,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 12.844; Actual: 12.84
+Analytical Calculations,GOOGL,2021,debt_to_equity_ratio: equity_billions,PASS,Expected: 251.635; Actual: 251.63
+Analytical Calculations,GOOGL,2021,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.05104218411588213; Actual: 0.05
+Analytical Calculations,GOOGL,2022,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 12.857; Actual: 12.86
+Analytical Calculations,GOOGL,2022,debt_to_equity_ratio: equity_billions,PASS,Expected: 256.144; Actual: 256.14
+Analytical Calculations,GOOGL,2022,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.050194421887688176; Actual: 0.05
+Analytical Calculations,GOOGL,2023,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 12.87; Actual: 12.87
+Analytical Calculations,GOOGL,2023,debt_to_equity_ratio: equity_billions,PASS,Expected: 283.379; Actual: 283.38
+Analytical Calculations,GOOGL,2023,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.045416209387428144; Actual: 0.05
+Analytical Calculations,GOOGL,2024,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 14.182; Actual: 14.18
+Analytical Calculations,GOOGL,2024,debt_to_equity_ratio: equity_billions,PASS,Expected: 325.084; Actual: 325.08
+Analytical Calculations,GOOGL,2024,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.0436256475249474; Actual: 0.04
+Analytical Calculations,GOOGL,2025,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 48.543; Actual: 48.54
+Analytical Calculations,GOOGL,2025,debt_to_equity_ratio: equity_billions,PASS,Expected: 415.265; Actual: 415.26
+Analytical Calculations,GOOGL,2025,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.11689643962289141; Actual: 0.12
+Analytical Calculations,MSFT,2021,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 58.146; Actual: 58.15
+Analytical Calculations,MSFT,2021,debt_to_equity_ratio: equity_billions,PASS,Expected: 141.988; Actual: 141.99
+Analytical Calculations,MSFT,2021,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.4095134800123954; Actual: 0.41
+Analytical Calculations,MSFT,2022,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 49.781; Actual: 49.78
+Analytical Calculations,MSFT,2022,debt_to_equity_ratio: equity_billions,PASS,Expected: 166.542; Actual: 166.54
+Analytical Calculations,MSFT,2022,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.2989095843691081; Actual: 0.3
+Analytical Calculations,MSFT,2023,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 47.237; Actual: 47.24
+Analytical Calculations,MSFT,2023,debt_to_equity_ratio: equity_billions,PASS,Expected: 206.223; Actual: 206.22
+Analytical Calculations,MSFT,2023,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.2290578645446919; Actual: 0.23
+Analytical Calculations,MSFT,2024,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 51.63; Actual: 51.63
+Analytical Calculations,MSFT,2024,debt_to_equity_ratio: equity_billions,PASS,Expected: 268.477; Actual: 268.48
+Analytical Calculations,MSFT,2024,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.19230697601656752; Actual: 0.19
+Analytical Calculations,MSFT,2025,debt_to_equity_ratio: total_debt_billions,PASS,Expected: 43.151; Actual: 43.15
+Analytical Calculations,MSFT,2025,debt_to_equity_ratio: equity_billions,PASS,Expected: 343.479; Actual: 343.48
+Analytical Calculations,MSFT,2025,debt_to_equity_ratio: debt_to_equity_ratio,PASS,Expected: 0.12562922332951942; Actual: 0.13
+Analytical Calculations,AAPL,2021,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 35.532276169366554; Actual: 35.53
+Analytical Calculations,AAPL,2022,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 34.03750478377344; Actual: 34.04
+Analytical Calculations,AAPL,2023,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 31.506907593389357; Actual: 31.51
+Analytical Calculations,AAPL,2024,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 29.215025480848265; Actual: 29.22
+Analytical Calculations,AAPL,2025,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 27.46262258483859; Actual: 27.46
+Analytical Calculations,GOOGL,2021,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 3.575047040092633; Actual: 3.58
+Analytical Calculations,GOOGL,2022,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 3.5199198388015245; Actual: 3.52
+Analytical Calculations,GOOGL,2023,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 3.19837372512376; Actual: 3.2
+Analytical Calculations,GOOGL,2024,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 3.149763689989695; Actual: 3.15
+Analytical Calculations,GOOGL,2025,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 8.154636213821707; Actual: 8.15
+Analytical Calculations,MSFT,2021,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 17.42050877976146; Actual: 17.42
+Analytical Calculations,MSFT,2022,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 13.644611336476263; Actual: 13.64
+Analytical Calculations,MSFT,2023,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 11.465959182088277; Actual: 11.47
+Analytical Calculations,MSFT,2024,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 10.080775065750553; Actual: 10.08
+Analytical Calculations,MSFT,2025,debt_to_assets_ratio: debt_to_assets_pct,PASS,Expected: 6.971048605580264; Actual: 6.97
+Analytical Calculations,AAPL,2021,return_on_assets: average_assets_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,AAPL,2021,return_on_assets: return_on_assets_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,AAPL,2022,return_on_assets: average_assets_billions,PASS,Expected: 351.8785; Actual: 351.88
+Analytical Calculations,AAPL,2022,return_on_assets: return_on_assets_pct,PASS,Expected: 28.362915040276686; Actual: 28.36
+Analytical Calculations,AAPL,2023,return_on_assets: average_assets_billions,PASS,Expected: 352.669; Actual: 352.67
+Analytical Calculations,AAPL,2023,return_on_assets: return_on_assets_pct,PASS,Expected: 27.503126160791; Actual: 27.5
+Analytical Calculations,AAPL,2024,return_on_assets: average_assets_billions,PASS,Expected: 358.7815; Actual: 358.78
+Analytical Calculations,AAPL,2024,return_on_assets: return_on_assets_pct,PASS,Expected: 26.126207733676345; Actual: 26.13
+Analytical Calculations,AAPL,2025,return_on_assets: average_assets_billions,PASS,Expected: 362.1105; Actual: 362.11
+Analytical Calculations,AAPL,2025,return_on_assets: return_on_assets_pct,PASS,Expected: 30.932546833079957; Actual: 30.93
+Analytical Calculations,GOOGL,2021,return_on_assets: average_assets_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,GOOGL,2021,return_on_assets: return_on_assets_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,GOOGL,2022,return_on_assets: average_assets_billions,PASS,Expected: 362.266; Actual: 362.27
+Analytical Calculations,GOOGL,2022,return_on_assets: return_on_assets_pct,PASS,Expected: 16.554686335455163; Actual: 16.55
+Analytical Calculations,GOOGL,2023,return_on_assets: average_assets_billions,PASS,Expected: 383.828; Actual: 383.83
+Analytical Calculations,GOOGL,2023,return_on_assets: return_on_assets_pct,PASS,Expected: 19.226059589190992; Actual: 19.23
+Analytical Calculations,GOOGL,2024,return_on_assets: average_assets_billions,PASS,Expected: 426.324; Actual: 426.32
+Analytical Calculations,GOOGL,2024,return_on_assets: return_on_assets_pct,PASS,Expected: 23.484016851033488; Actual: 23.48
+Analytical Calculations,GOOGL,2025,return_on_assets: average_assets_billions,PASS,Expected: 522.7685; Actual: 522.77
+Analytical Calculations,GOOGL,2025,return_on_assets: return_on_assets_pct,PASS,Expected: 25.2827016164899; Actual: 25.28
+Analytical Calculations,MSFT,2021,return_on_assets: average_assets_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,MSFT,2021,return_on_assets: return_on_assets_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,MSFT,2022,return_on_assets: average_assets_billions,PASS,Expected: 349.3095; Actual: 349.31
+Analytical Calculations,MSFT,2022,return_on_assets: return_on_assets_pct,PASS,Expected: 20.82336724308958; Actual: 20.82
+Analytical Calculations,MSFT,2023,return_on_assets: average_assets_billions,PASS,Expected: 388.408; Actual: 388.41
+Analytical Calculations,MSFT,2023,return_on_assets: return_on_assets_pct,PASS,Expected: 18.63015179913905; Actual: 18.63
+Analytical Calculations,MSFT,2024,return_on_assets: average_assets_billions,PASS,Expected: 462.0695; Actual: 462.07
+Analytical Calculations,MSFT,2024,return_on_assets: return_on_assets_pct,PASS,Expected: 19.074186891798746; Actual: 19.07
+Analytical Calculations,MSFT,2025,return_on_assets: average_assets_billions,PASS,Expected: 565.583; Actual: 565.58
+Analytical Calculations,MSFT,2025,return_on_assets: return_on_assets_pct,PASS,Expected: 18.004784443662558; Actual: 18.0
+Analytical Calculations,AAPL,2021,return_on_equity: average_equity_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,AAPL,2021,return_on_equity: return_on_equity_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,AAPL,2022,return_on_equity: average_equity_billions,PASS,Expected: 56.881; Actual: 56.88
+Analytical Calculations,AAPL,2022,return_on_equity: return_on_equity_pct,PASS,Expected: 175.45929220653645; Actual: 175.46
+Analytical Calculations,AAPL,2023,return_on_equity: average_equity_billions,PASS,Expected: 56.409; Actual: 56.41
+Analytical Calculations,AAPL,2023,return_on_equity: return_on_equity_pct,PASS,Expected: 171.94951160275843; Actual: 171.95
+Analytical Calculations,AAPL,2024,return_on_equity: average_equity_billions,PASS,Expected: 59.548; Actual: 59.55
+Analytical Calculations,AAPL,2024,return_on_equity: return_on_equity_pct,PASS,Expected: 157.41250755692886; Actual: 157.41
+Analytical Calculations,AAPL,2025,return_on_equity: average_equity_billions,PASS,Expected: 65.3415; Actual: 65.34
+Analytical Calculations,AAPL,2025,return_on_equity: return_on_equity_pct,PASS,Expected: 171.42244974480232; Actual: 171.42
+Analytical Calculations,GOOGL,2021,return_on_equity: average_equity_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,GOOGL,2021,return_on_equity: return_on_equity_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,GOOGL,2022,return_on_equity: average_equity_billions,PASS,Expected: 253.8895; Actual: 253.89
+Analytical Calculations,GOOGL,2022,return_on_equity: return_on_equity_pct,PASS,Expected: 23.621299817440264; Actual: 23.62
+Analytical Calculations,GOOGL,2023,return_on_equity: average_equity_billions,PASS,Expected: 269.7615; Actual: 269.76
+Analytical Calculations,GOOGL,2023,return_on_equity: return_on_equity_pct,PASS,Expected: 27.355645635125843; Actual: 27.36
+Analytical Calculations,GOOGL,2024,return_on_equity: average_equity_billions,PASS,Expected: 304.2315; Actual: 304.23
+Analytical Calculations,GOOGL,2024,return_on_equity: return_on_equity_pct,PASS,Expected: 32.90849238162386; Actual: 32.91
+Analytical Calculations,GOOGL,2025,return_on_equity: average_equity_billions,PASS,Expected: 370.1745; Actual: 370.17
+Analytical Calculations,GOOGL,2025,return_on_equity: return_on_equity_pct,PASS,Expected: 35.704782474211484; Actual: 35.7
+Analytical Calculations,MSFT,2021,return_on_equity: average_equity_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,MSFT,2021,return_on_equity: return_on_equity_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,MSFT,2022,return_on_equity: average_equity_billions,PASS,Expected: 154.265; Actual: 154.26
+Analytical Calculations,MSFT,2022,return_on_equity: return_on_equity_pct,PASS,Expected: 47.15133050270638; Actual: 47.15
+Analytical Calculations,MSFT,2023,return_on_equity: average_equity_billions,PASS,Expected: 186.3825; Actual: 186.38
+Analytical Calculations,MSFT,2023,return_on_equity: return_on_equity_pct,PASS,Expected: 38.82392391989591; Actual: 38.82
+Analytical Calculations,MSFT,2024,return_on_equity: average_equity_billions,PASS,Expected: 237.35; Actual: 237.35
+Analytical Calculations,MSFT,2024,return_on_equity: return_on_equity_pct,PASS,Expected: 37.13334737729092; Actual: 37.13
+Analytical Calculations,MSFT,2025,return_on_equity: average_equity_billions,PASS,Expected: 305.978; Actual: 305.98
+Analytical Calculations,MSFT,2025,return_on_equity: return_on_equity_pct,PASS,Expected: 33.28082411153743; Actual: 33.28
+Analytical Calculations,AAPL,2021,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 104.038; Actual: 104.04
+Analytical Calculations,AAPL,2021,free_cash_flow: capital_expenditure_billions,PASS,Expected: 11.085; Actual: 11.09
+Analytical Calculations,AAPL,2021,free_cash_flow: free_cash_flow_billions,PASS,Expected: 92.953; Actual: 92.95
+Analytical Calculations,AAPL,2022,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 122.151; Actual: 122.15
+Analytical Calculations,AAPL,2022,free_cash_flow: capital_expenditure_billions,PASS,Expected: 10.708; Actual: 10.71
+Analytical Calculations,AAPL,2022,free_cash_flow: free_cash_flow_billions,PASS,Expected: 111.443; Actual: 111.44
+Analytical Calculations,AAPL,2023,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 110.543; Actual: 110.54
+Analytical Calculations,AAPL,2023,free_cash_flow: capital_expenditure_billions,PASS,Expected: 10.959; Actual: 10.96
+Analytical Calculations,AAPL,2023,free_cash_flow: free_cash_flow_billions,PASS,Expected: 99.584; Actual: 99.58
+Analytical Calculations,AAPL,2024,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 118.254; Actual: 118.25
+Analytical Calculations,AAPL,2024,free_cash_flow: capital_expenditure_billions,PASS,Expected: 9.447; Actual: 9.45
+Analytical Calculations,AAPL,2024,free_cash_flow: free_cash_flow_billions,PASS,Expected: 108.807; Actual: 108.81
+Analytical Calculations,AAPL,2025,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 111.482; Actual: 111.48
+Analytical Calculations,AAPL,2025,free_cash_flow: capital_expenditure_billions,PASS,Expected: 12.715; Actual: 12.71
+Analytical Calculations,AAPL,2025,free_cash_flow: free_cash_flow_billions,PASS,Expected: 98.767; Actual: 98.77
+Analytical Calculations,GOOGL,2021,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 91.652; Actual: 91.65
+Analytical Calculations,GOOGL,2021,free_cash_flow: capital_expenditure_billions,PASS,Expected: 24.64; Actual: 24.64
+Analytical Calculations,GOOGL,2021,free_cash_flow: free_cash_flow_billions,PASS,Expected: 67.012; Actual: 67.01
+Analytical Calculations,GOOGL,2022,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 91.495; Actual: 91.5
+Analytical Calculations,GOOGL,2022,free_cash_flow: capital_expenditure_billions,PASS,Expected: 31.485; Actual: 31.48
+Analytical Calculations,GOOGL,2022,free_cash_flow: free_cash_flow_billions,PASS,Expected: 60.01; Actual: 60.01
+Analytical Calculations,GOOGL,2023,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 101.746; Actual: 101.75
+Analytical Calculations,GOOGL,2023,free_cash_flow: capital_expenditure_billions,PASS,Expected: 32.251; Actual: 32.25
+Analytical Calculations,GOOGL,2023,free_cash_flow: free_cash_flow_billions,PASS,Expected: 69.495; Actual: 69.5
+Analytical Calculations,GOOGL,2024,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 125.299; Actual: 125.3
+Analytical Calculations,GOOGL,2024,free_cash_flow: capital_expenditure_billions,PASS,Expected: 52.535; Actual: 52.53
+Analytical Calculations,GOOGL,2024,free_cash_flow: free_cash_flow_billions,PASS,Expected: 72.764; Actual: 72.76
+Analytical Calculations,GOOGL,2025,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 164.713; Actual: 164.71
+Analytical Calculations,GOOGL,2025,free_cash_flow: capital_expenditure_billions,PASS,Expected: 91.447; Actual: 91.45
+Analytical Calculations,GOOGL,2025,free_cash_flow: free_cash_flow_billions,PASS,Expected: 73.266; Actual: 73.27
+Analytical Calculations,MSFT,2021,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 76.74; Actual: 76.74
+Analytical Calculations,MSFT,2021,free_cash_flow: capital_expenditure_billions,PASS,Expected: 20.622; Actual: 20.62
+Analytical Calculations,MSFT,2021,free_cash_flow: free_cash_flow_billions,PASS,Expected: 56.118; Actual: 56.12
+Analytical Calculations,MSFT,2022,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 89.035; Actual: 89.03
+Analytical Calculations,MSFT,2022,free_cash_flow: capital_expenditure_billions,PASS,Expected: 23.886; Actual: 23.89
+Analytical Calculations,MSFT,2022,free_cash_flow: free_cash_flow_billions,PASS,Expected: 65.149; Actual: 65.15
+Analytical Calculations,MSFT,2023,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 87.582; Actual: 87.58
+Analytical Calculations,MSFT,2023,free_cash_flow: capital_expenditure_billions,PASS,Expected: 28.107; Actual: 28.11
+Analytical Calculations,MSFT,2023,free_cash_flow: free_cash_flow_billions,PASS,Expected: 59.475; Actual: 59.48
+Analytical Calculations,MSFT,2024,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 118.548; Actual: 118.55
+Analytical Calculations,MSFT,2024,free_cash_flow: capital_expenditure_billions,PASS,Expected: 44.477; Actual: 44.48
+Analytical Calculations,MSFT,2024,free_cash_flow: free_cash_flow_billions,PASS,Expected: 74.071; Actual: 74.07
+Analytical Calculations,MSFT,2025,free_cash_flow: operating_cash_flow_billions,PASS,Expected: 136.162; Actual: 136.16
+Analytical Calculations,MSFT,2025,free_cash_flow: capital_expenditure_billions,PASS,Expected: 64.551; Actual: 64.55
+Analytical Calculations,MSFT,2025,free_cash_flow: free_cash_flow_billions,PASS,Expected: 71.611; Actual: 71.61
+Analytical Calculations,AAPL,2021,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 92.953; Actual: 92.95
+Analytical Calculations,AAPL,2021,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,AAPL,2021,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,AAPL,2022,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 111.443; Actual: 111.44
+Analytical Calculations,AAPL,2022,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 92.953; Actual: 92.95
+Analytical Calculations,AAPL,2022,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: 19.89177326175594; Actual: 19.89
+Analytical Calculations,AAPL,2023,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 99.584; Actual: 99.58
+Analytical Calculations,AAPL,2023,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 111.443; Actual: 111.44
+Analytical Calculations,AAPL,2023,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: -10.641314393905404; Actual: -10.64
+Analytical Calculations,AAPL,2024,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 108.807; Actual: 108.81
+Analytical Calculations,AAPL,2024,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 99.584; Actual: 99.58
+Analytical Calculations,AAPL,2024,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: 9.2615279562982; Actual: 9.26
+Analytical Calculations,AAPL,2025,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 98.767; Actual: 98.77
+Analytical Calculations,AAPL,2025,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 108.807; Actual: 108.81
+Analytical Calculations,AAPL,2025,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: -9.227347505215658; Actual: -9.23
+Analytical Calculations,GOOGL,2021,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 67.012; Actual: 67.01
+Analytical Calculations,GOOGL,2021,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,GOOGL,2021,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,GOOGL,2022,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 60.01; Actual: 60.01
+Analytical Calculations,GOOGL,2022,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 67.012; Actual: 67.01
+Analytical Calculations,GOOGL,2022,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: -10.448874828388945; Actual: -10.45
+Analytical Calculations,GOOGL,2023,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 69.495; Actual: 69.5
+Analytical Calculations,GOOGL,2023,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 60.01; Actual: 60.01
+Analytical Calculations,GOOGL,2023,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: 15.805699050158307; Actual: 15.81
+Analytical Calculations,GOOGL,2024,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 72.764; Actual: 72.76
+Analytical Calculations,GOOGL,2024,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 69.495; Actual: 69.5
+Analytical Calculations,GOOGL,2024,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: 4.7039355349305705; Actual: 4.7
+Analytical Calculations,GOOGL,2025,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 73.266; Actual: 73.27
+Analytical Calculations,GOOGL,2025,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 72.764; Actual: 72.76
+Analytical Calculations,GOOGL,2025,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: 0.6899015996921555; Actual: 0.69
+Analytical Calculations,MSFT,2021,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 56.118; Actual: 56.12
+Analytical Calculations,MSFT,2021,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: None; Actual: 
+Analytical Calculations,MSFT,2021,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: None; Actual: 
+Analytical Calculations,MSFT,2022,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 65.149; Actual: 65.15
+Analytical Calculations,MSFT,2022,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 56.118; Actual: 56.12
+Analytical Calculations,MSFT,2022,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: 16.092875726148474; Actual: 16.09
+Analytical Calculations,MSFT,2023,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 59.475; Actual: 59.48
+Analytical Calculations,MSFT,2023,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 65.149; Actual: 65.15
+Analytical Calculations,MSFT,2023,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: -8.709266450751354; Actual: -8.71
+Analytical Calculations,MSFT,2024,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 74.071; Actual: 74.07
+Analytical Calculations,MSFT,2024,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 59.475; Actual: 59.48
+Analytical Calculations,MSFT,2024,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: 24.541403951240017; Actual: 24.54
+Analytical Calculations,MSFT,2025,free_cash_flow_growth: free_cash_flow_billions,PASS,Expected: 71.611; Actual: 71.61
+Analytical Calculations,MSFT,2025,free_cash_flow_growth: previous_fcf_billions,PASS,Expected: 74.071; Actual: 74.07
+Analytical Calculations,MSFT,2025,free_cash_flow_growth: fcf_growth_pct,PASS,Expected: -3.3211378272198298; Actual: -3.32
+Analytical Calculations,AAPL,2021,peer_benchmarking: revenue_billions,PASS,Expected: 365.817; Actual: 365.82
+Analytical Calculations,AAPL,2021,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 25.88179335569424; Actual: 25.88
+Analytical Calculations,AAPL,2021,peer_benchmarking: revenue_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2021,peer_benchmarking: profitability_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,GOOGL,2021,peer_benchmarking: revenue_billions,PASS,Expected: 257.637; Actual: 257.64
+Analytical Calculations,GOOGL,2021,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 29.511677282377917; Actual: 29.51
+Analytical Calculations,GOOGL,2021,peer_benchmarking: revenue_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,GOOGL,2021,peer_benchmarking: profitability_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,MSFT,2021,peer_benchmarking: revenue_billions,PASS,Expected: 168.088; Actual: 168.09
+Analytical Calculations,MSFT,2021,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 36.451739564989765; Actual: 36.45
+Analytical Calculations,MSFT,2021,peer_benchmarking: revenue_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,MSFT,2021,peer_benchmarking: profitability_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2022,peer_benchmarking: revenue_billions,PASS,Expected: 394.328; Actual: 394.33
+Analytical Calculations,AAPL,2022,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 25.309640705199733; Actual: 25.31
+Analytical Calculations,AAPL,2022,peer_benchmarking: revenue_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2022,peer_benchmarking: profitability_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,GOOGL,2022,peer_benchmarking: revenue_billions,PASS,Expected: 282.836; Actual: 282.84
+Analytical Calculations,GOOGL,2022,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 21.203807153261963; Actual: 21.2
+Analytical Calculations,GOOGL,2022,peer_benchmarking: revenue_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,GOOGL,2022,peer_benchmarking: profitability_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,MSFT,2022,peer_benchmarking: revenue_billions,PASS,Expected: 198.27; Actual: 198.27
+Analytical Calculations,MSFT,2022,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 36.68633681343622; Actual: 36.69
+Analytical Calculations,MSFT,2022,peer_benchmarking: revenue_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,MSFT,2022,peer_benchmarking: profitability_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2023,peer_benchmarking: revenue_billions,PASS,Expected: 383.285; Actual: 383.29
+Analytical Calculations,AAPL,2023,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 25.30623426432028; Actual: 25.31
+Analytical Calculations,AAPL,2023,peer_benchmarking: revenue_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2023,peer_benchmarking: profitability_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,GOOGL,2023,peer_benchmarking: revenue_billions,PASS,Expected: 307.394; Actual: 307.39
+Analytical Calculations,GOOGL,2023,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 24.006649446638516; Actual: 24.01
+Analytical Calculations,GOOGL,2023,peer_benchmarking: revenue_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,GOOGL,2023,peer_benchmarking: profitability_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,MSFT,2023,peer_benchmarking: revenue_billions,PASS,Expected: 211.915; Actual: 211.91
+Analytical Calculations,MSFT,2023,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 34.14623787839464; Actual: 34.15
+Analytical Calculations,MSFT,2023,peer_benchmarking: revenue_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,MSFT,2023,peer_benchmarking: profitability_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2024,peer_benchmarking: revenue_billions,PASS,Expected: 391.035; Actual: 391.04
+Analytical Calculations,AAPL,2024,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 23.971255769943866; Actual: 23.97
+Analytical Calculations,AAPL,2024,peer_benchmarking: revenue_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2024,peer_benchmarking: profitability_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,GOOGL,2024,peer_benchmarking: revenue_billions,PASS,Expected: 350.018; Actual: 350.02
+Analytical Calculations,GOOGL,2024,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 28.603671811164; Actual: 28.6
+Analytical Calculations,GOOGL,2024,peer_benchmarking: revenue_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,GOOGL,2024,peer_benchmarking: profitability_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,MSFT,2024,peer_benchmarking: revenue_billions,PASS,Expected: 245.122; Actual: 245.12
+Analytical Calculations,MSFT,2024,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 35.955972944084984; Actual: 35.96
+Analytical Calculations,MSFT,2024,peer_benchmarking: revenue_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,MSFT,2024,peer_benchmarking: profitability_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2025,peer_benchmarking: revenue_billions,PASS,Expected: 416.161; Actual: 416.16
+Analytical Calculations,AAPL,2025,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 26.91506412181824; Actual: 26.92
+Analytical Calculations,AAPL,2025,peer_benchmarking: revenue_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2025,peer_benchmarking: profitability_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,GOOGL,2025,peer_benchmarking: revenue_billions,PASS,Expected: 402.836; Actual: 402.84
+Analytical Calculations,GOOGL,2025,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 32.80987796522654; Actual: 32.81
+Analytical Calculations,GOOGL,2025,peer_benchmarking: revenue_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,GOOGL,2025,peer_benchmarking: profitability_rank,PASS,Expected: 2; Actual: 2
+Analytical Calculations,MSFT,2025,peer_benchmarking: revenue_billions,PASS,Expected: 281.724; Actual: 281.72
+Analytical Calculations,MSFT,2025,peer_benchmarking: net_profit_margin_pct,PASS,Expected: 36.146015248967075; Actual: 36.15
+Analytical Calculations,MSFT,2025,peer_benchmarking: revenue_rank,PASS,Expected: 3; Actual: 3
+Analytical Calculations,MSFT,2025,peer_benchmarking: profitability_rank,PASS,Expected: 1; Actual: 1
+Analytical Calculations,AAPL,2021,consolidated_financial_performance: revenue_billions,PASS,Expected: 365.817; Actual: 365.82
+Analytical Calculations,AAPL,2021,consolidated_financial_performance: net_income_billions,PASS,Expected: 94.68; Actual: 94.68
+Analytical Calculations,AAPL,2021,consolidated_financial_performance: total_assets_billions,PASS,Expected: 351.002; Actual: 351.0
+Analytical Calculations,AAPL,2021,consolidated_financial_performance: equity_billions,PASS,Expected: 63.09; Actual: 63.09
+Analytical Calculations,AAPL,2021,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 104.038; Actual: 104.04
+Analytical Calculations,AAPL,2021,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 92.953; Actual: 92.95
+Analytical Calculations,AAPL,2021,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 25.881793355694242; Actual: 25.88
+Analytical Calculations,AAPL,2021,consolidated_financial_performance: current_ratio,PASS,Expected: 1.0745531195957954; Actual: 1.07
+Analytical Calculations,AAPL,2022,consolidated_financial_performance: revenue_billions,PASS,Expected: 394.328; Actual: 394.33
+Analytical Calculations,AAPL,2022,consolidated_financial_performance: net_income_billions,PASS,Expected: 99.803; Actual: 99.8
+Analytical Calculations,AAPL,2022,consolidated_financial_performance: total_assets_billions,PASS,Expected: 352.755; Actual: 352.75
+Analytical Calculations,AAPL,2022,consolidated_financial_performance: equity_billions,PASS,Expected: 50.672; Actual: 50.67
+Analytical Calculations,AAPL,2022,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 122.151; Actual: 122.15
+Analytical Calculations,AAPL,2022,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 111.443; Actual: 111.44
+Analytical Calculations,AAPL,2022,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 25.309640705199733; Actual: 25.31
+Analytical Calculations,AAPL,2022,consolidated_financial_performance: current_ratio,PASS,Expected: 0.8793560286267226; Actual: 0.88
+Analytical Calculations,AAPL,2023,consolidated_financial_performance: revenue_billions,PASS,Expected: 383.285; Actual: 383.29
+Analytical Calculations,AAPL,2023,consolidated_financial_performance: net_income_billions,PASS,Expected: 96.995; Actual: 97.0
+Analytical Calculations,AAPL,2023,consolidated_financial_performance: total_assets_billions,PASS,Expected: 352.583; Actual: 352.58
+Analytical Calculations,AAPL,2023,consolidated_financial_performance: equity_billions,PASS,Expected: 62.146; Actual: 62.15
+Analytical Calculations,AAPL,2023,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 110.543; Actual: 110.54
+Analytical Calculations,AAPL,2023,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 99.584; Actual: 99.58
+Analytical Calculations,AAPL,2023,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 25.306234264320285; Actual: 25.31
+Analytical Calculations,AAPL,2023,consolidated_financial_performance: current_ratio,PASS,Expected: 0.9880116717592975; Actual: 0.99
+Analytical Calculations,AAPL,2024,consolidated_financial_performance: revenue_billions,PASS,Expected: 391.035; Actual: 391.04
+Analytical Calculations,AAPL,2024,consolidated_financial_performance: net_income_billions,PASS,Expected: 93.736; Actual: 93.74
+Analytical Calculations,AAPL,2024,consolidated_financial_performance: total_assets_billions,PASS,Expected: 364.98; Actual: 364.98
+Analytical Calculations,AAPL,2024,consolidated_financial_performance: equity_billions,PASS,Expected: 56.95; Actual: 56.95
+Analytical Calculations,AAPL,2024,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 118.254; Actual: 118.25
+Analytical Calculations,AAPL,2024,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 108.807; Actual: 108.81
+Analytical Calculations,AAPL,2024,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 23.971255769943866; Actual: 23.97
+Analytical Calculations,AAPL,2024,consolidated_financial_performance: current_ratio,PASS,Expected: 0.8673125765340832; Actual: 0.87
+Analytical Calculations,AAPL,2025,consolidated_financial_performance: revenue_billions,PASS,Expected: 416.161; Actual: 416.16
+Analytical Calculations,AAPL,2025,consolidated_financial_performance: net_income_billions,PASS,Expected: 112.01; Actual: 112.01
+Analytical Calculations,AAPL,2025,consolidated_financial_performance: total_assets_billions,PASS,Expected: 359.241; Actual: 359.24
+Analytical Calculations,AAPL,2025,consolidated_financial_performance: equity_billions,PASS,Expected: 73.733; Actual: 73.73
+Analytical Calculations,AAPL,2025,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 111.482; Actual: 111.48
+Analytical Calculations,AAPL,2025,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 98.767; Actual: 98.77
+Analytical Calculations,AAPL,2025,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 26.91506412181824; Actual: 26.92
+Analytical Calculations,AAPL,2025,consolidated_financial_performance: current_ratio,PASS,Expected: 0.8932929222186667; Actual: 0.89
+Analytical Calculations,GOOGL,2021,consolidated_financial_performance: revenue_billions,PASS,Expected: 257.637; Actual: 257.64
+Analytical Calculations,GOOGL,2021,consolidated_financial_performance: net_income_billions,PASS,Expected: 76.033; Actual: 76.03
+Analytical Calculations,GOOGL,2021,consolidated_financial_performance: total_assets_billions,PASS,Expected: 359.268; Actual: 359.27
+Analytical Calculations,GOOGL,2021,consolidated_financial_performance: equity_billions,PASS,Expected: 251.635; Actual: 251.63
+Analytical Calculations,GOOGL,2021,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 91.652; Actual: 91.65
+Analytical Calculations,GOOGL,2021,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 67.012; Actual: 67.01
+Analytical Calculations,GOOGL,2021,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 29.51167728237792; Actual: 29.51
+Analytical Calculations,GOOGL,2021,consolidated_financial_performance: current_ratio,PASS,Expected: 2.928113424845146; Actual: 2.93
+Analytical Calculations,GOOGL,2022,consolidated_financial_performance: revenue_billions,PASS,Expected: 282.836; Actual: 282.84
+Analytical Calculations,GOOGL,2022,consolidated_financial_performance: net_income_billions,PASS,Expected: 59.972; Actual: 59.97
+Analytical Calculations,GOOGL,2022,consolidated_financial_performance: total_assets_billions,PASS,Expected: 365.264; Actual: 365.26
+Analytical Calculations,GOOGL,2022,consolidated_financial_performance: equity_billions,PASS,Expected: 256.144; Actual: 256.14
+Analytical Calculations,GOOGL,2022,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 91.495; Actual: 91.5
+Analytical Calculations,GOOGL,2022,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 60.01; Actual: 60.01
+Analytical Calculations,GOOGL,2022,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 21.203807153261963; Actual: 21.2
+Analytical Calculations,GOOGL,2022,consolidated_financial_performance: current_ratio,PASS,Expected: 2.377994227994228; Actual: 2.38
+Analytical Calculations,GOOGL,2023,consolidated_financial_performance: revenue_billions,PASS,Expected: 307.394; Actual: 307.39
+Analytical Calculations,GOOGL,2023,consolidated_financial_performance: net_income_billions,PASS,Expected: 73.795; Actual: 73.8
+Analytical Calculations,GOOGL,2023,consolidated_financial_performance: total_assets_billions,PASS,Expected: 402.392; Actual: 402.39
+Analytical Calculations,GOOGL,2023,consolidated_financial_performance: equity_billions,PASS,Expected: 283.379; Actual: 283.38
+Analytical Calculations,GOOGL,2023,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 101.746; Actual: 101.75
+Analytical Calculations,GOOGL,2023,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 69.495; Actual: 69.5
+Analytical Calculations,GOOGL,2023,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 24.006649446638516; Actual: 24.01
+Analytical Calculations,GOOGL,2023,consolidated_financial_performance: current_ratio,PASS,Expected: 2.096584936563424; Actual: 2.1
+Analytical Calculations,GOOGL,2024,consolidated_financial_performance: revenue_billions,PASS,Expected: 350.018; Actual: 350.02
+Analytical Calculations,GOOGL,2024,consolidated_financial_performance: net_income_billions,PASS,Expected: 100.118; Actual: 100.12
+Analytical Calculations,GOOGL,2024,consolidated_financial_performance: total_assets_billions,PASS,Expected: 450.256; Actual: 450.26
+Analytical Calculations,GOOGL,2024,consolidated_financial_performance: equity_billions,PASS,Expected: 325.084; Actual: 325.08
+Analytical Calculations,GOOGL,2024,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 125.299; Actual: 125.3
+Analytical Calculations,GOOGL,2024,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 72.764; Actual: 72.76
+Analytical Calculations,GOOGL,2024,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 28.603671811164; Actual: 28.6
+Analytical Calculations,GOOGL,2024,consolidated_financial_performance: current_ratio,PASS,Expected: 1.8369313974102914; Actual: 1.84
+Analytical Calculations,GOOGL,2025,consolidated_financial_performance: revenue_billions,PASS,Expected: 402.836; Actual: 402.84
+Analytical Calculations,GOOGL,2025,consolidated_financial_performance: net_income_billions,PASS,Expected: 132.17; Actual: 132.17
+Analytical Calculations,GOOGL,2025,consolidated_financial_performance: total_assets_billions,PASS,Expected: 595.281; Actual: 595.28
+Analytical Calculations,GOOGL,2025,consolidated_financial_performance: equity_billions,PASS,Expected: 415.265; Actual: 415.26
+Analytical Calculations,GOOGL,2025,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 164.713; Actual: 164.71
+Analytical Calculations,GOOGL,2025,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 73.266; Actual: 73.27
+Analytical Calculations,GOOGL,2025,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 32.80987796522654; Actual: 32.81
+Analytical Calculations,GOOGL,2025,consolidated_financial_performance: current_ratio,PASS,Expected: 2.005333592875566; Actual: 2.01
+Analytical Calculations,MSFT,2021,consolidated_financial_performance: revenue_billions,PASS,Expected: 168.088; Actual: 168.09
+Analytical Calculations,MSFT,2021,consolidated_financial_performance: net_income_billions,PASS,Expected: 61.271; Actual: 61.27
+Analytical Calculations,MSFT,2021,consolidated_financial_performance: total_assets_billions,PASS,Expected: 333.779; Actual: 333.78
+Analytical Calculations,MSFT,2021,consolidated_financial_performance: equity_billions,PASS,Expected: 141.988; Actual: 141.99
+Analytical Calculations,MSFT,2021,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 76.74; Actual: 76.74
+Analytical Calculations,MSFT,2021,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 56.118; Actual: 56.12
+Analytical Calculations,MSFT,2021,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 36.451739564989765; Actual: 36.45
+Analytical Calculations,MSFT,2021,consolidated_financial_performance: current_ratio,PASS,Expected: 2.0799936835218875; Actual: 2.08
+Analytical Calculations,MSFT,2022,consolidated_financial_performance: revenue_billions,PASS,Expected: 198.27; Actual: 198.27
+Analytical Calculations,MSFT,2022,consolidated_financial_performance: net_income_billions,PASS,Expected: 72.738; Actual: 72.74
+Analytical Calculations,MSFT,2022,consolidated_financial_performance: total_assets_billions,PASS,Expected: 364.84; Actual: 364.84
+Analytical Calculations,MSFT,2022,consolidated_financial_performance: equity_billions,PASS,Expected: 166.542; Actual: 166.54
+Analytical Calculations,MSFT,2022,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 89.035; Actual: 89.03
+Analytical Calculations,MSFT,2022,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 65.149; Actual: 65.15
+Analytical Calculations,MSFT,2022,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 36.68633681343622; Actual: 36.69
+Analytical Calculations,MSFT,2022,consolidated_financial_performance: current_ratio,PASS,Expected: 1.7846069708251824; Actual: 1.78
+Analytical Calculations,MSFT,2023,consolidated_financial_performance: revenue_billions,PASS,Expected: 211.915; Actual: 211.91
+Analytical Calculations,MSFT,2023,consolidated_financial_performance: net_income_billions,PASS,Expected: 72.361; Actual: 72.36
+Analytical Calculations,MSFT,2023,consolidated_financial_performance: total_assets_billions,PASS,Expected: 411.976; Actual: 411.98
+Analytical Calculations,MSFT,2023,consolidated_financial_performance: equity_billions,PASS,Expected: 206.223; Actual: 206.22
+Analytical Calculations,MSFT,2023,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 87.582; Actual: 87.58
+Analytical Calculations,MSFT,2023,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 59.475; Actual: 59.48
+Analytical Calculations,MSFT,2023,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 34.146237878394636; Actual: 34.15
+Analytical Calculations,MSFT,2023,consolidated_financial_performance: current_ratio,PASS,Expected: 1.76916725076573; Actual: 1.77
+Analytical Calculations,MSFT,2024,consolidated_financial_performance: revenue_billions,PASS,Expected: 245.122; Actual: 245.12
+Analytical Calculations,MSFT,2024,consolidated_financial_performance: net_income_billions,PASS,Expected: 88.136; Actual: 88.14
+Analytical Calculations,MSFT,2024,consolidated_financial_performance: total_assets_billions,PASS,Expected: 512.163; Actual: 512.16
+Analytical Calculations,MSFT,2024,consolidated_financial_performance: equity_billions,PASS,Expected: 268.477; Actual: 268.48
+Analytical Calculations,MSFT,2024,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 118.548; Actual: 118.55
+Analytical Calculations,MSFT,2024,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 74.071; Actual: 74.07
+Analytical Calculations,MSFT,2024,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 35.955972944084984; Actual: 35.96
+Analytical Calculations,MSFT,2024,consolidated_financial_performance: current_ratio,PASS,Expected: 1.2749549031815206; Actual: 1.27
+Analytical Calculations,MSFT,2025,consolidated_financial_performance: revenue_billions,PASS,Expected: 281.724; Actual: 281.72
+Analytical Calculations,MSFT,2025,consolidated_financial_performance: net_income_billions,PASS,Expected: 101.832; Actual: 101.83
+Analytical Calculations,MSFT,2025,consolidated_financial_performance: total_assets_billions,PASS,Expected: 619.003; Actual: 619.0
+Analytical Calculations,MSFT,2025,consolidated_financial_performance: equity_billions,PASS,Expected: 343.479; Actual: 343.48
+Analytical Calculations,MSFT,2025,consolidated_financial_performance: operating_cash_flow_billions,PASS,Expected: 136.162; Actual: 136.16
+Analytical Calculations,MSFT,2025,consolidated_financial_performance: free_cash_flow_billions,PASS,Expected: 71.611; Actual: 71.61
+Analytical Calculations,MSFT,2025,consolidated_financial_performance: net_profit_margin_pct,PASS,Expected: 36.146015248967075; Actual: 36.15
+Analytical Calculations,MSFT,2025,consolidated_financial_performance: current_ratio,PASS,Expected: 1.3534464445042416; Actual: 1.35
+Financial Data Quality,ALL,ALL,Original validation results preserved,PASS,"{'PASS': 204, 'WARNING': 5}"
+Financial Data Quality,ALL,ALL,Expected warning identities,PASS,
+Financial Data Quality,ALL,ALL,Exported warning preservation,PASS,
+Financial Data Quality,AAPL,2021,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,AAPL,2022,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,AAPL,2023,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,AAPL,2024,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,AAPL,2025,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,GOOGL,2021,Report 10: debt warning label,PASS,Provisional - Source Verification Required
+Financial Data Quality,GOOGL,2022,Report 10: debt warning label,PASS,Provisional - Source Verification Required
+Financial Data Quality,GOOGL,2023,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,GOOGL,2024,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,GOOGL,2025,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,MSFT,2021,Report 10: debt warning label,PASS,Provisional - Source Verification Required
+Financial Data Quality,MSFT,2022,Report 10: debt warning label,PASS,Provisional - Source Verification Required
+Financial Data Quality,MSFT,2023,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,MSFT,2024,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,MSFT,2025,Report 10: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,AAPL,2021,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,AAPL,2022,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,AAPL,2023,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,AAPL,2024,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,AAPL,2025,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,GOOGL,2021,Report 11: debt warning label,PASS,Provisional - Source Verification Required
+Financial Data Quality,GOOGL,2022,Report 11: debt warning label,PASS,Provisional - Source Verification Required
+Financial Data Quality,GOOGL,2023,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,GOOGL,2024,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,GOOGL,2025,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,MSFT,2021,Report 11: debt warning label,PASS,Provisional - Source Verification Required
+Financial Data Quality,MSFT,2022,Report 11: debt warning label,PASS,Provisional - Source Verification Required
+Financial Data Quality,MSFT,2023,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,MSFT,2024,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,MSFT,2025,Report 11: debt warning label,PASS,Debt Definition Review Required
+Financial Data Quality,ALL,ALL,Cross-Company Debt Definition Review,WARNING,Unresolved source review: ALL / ALL
+Financial Data Quality,ALL,ALL,Debt Source Verification,WARNING,Unresolved source review: GOOGL / 2021
+Financial Data Quality,ALL,ALL,Debt Source Verification,WARNING,Unresolved source review: GOOGL / 2022
+Financial Data Quality,ALL,ALL,Debt Source Verification,WARNING,Unresolved source review: MSFT / 2021
+Financial Data Quality,ALL,ALL,Debt Source Verification,WARNING,Unresolved source review: MSFT / 2022

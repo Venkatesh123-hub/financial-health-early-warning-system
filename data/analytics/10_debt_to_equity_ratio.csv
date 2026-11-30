@@ -1,0 +1,16 @@
+ticker,company_name,fiscal_year,total_debt_billions,equity_billions,debt_to_equity_ratio,data_quality_status
+AAPL,Apple,2021,124.72,63.09,1.98,Debt Definition Review Required
+AAPL,Apple,2022,120.07,50.67,2.37,Debt Definition Review Required
+AAPL,Apple,2023,111.09,62.15,1.79,Debt Definition Review Required
+AAPL,Apple,2024,106.63,56.95,1.87,Debt Definition Review Required
+AAPL,Apple,2025,98.66,73.73,1.34,Debt Definition Review Required
+GOOGL,Alphabet,2021,12.84,251.63,0.05,Provisional - Source Verification Required
+GOOGL,Alphabet,2022,12.86,256.14,0.05,Provisional - Source Verification Required
+GOOGL,Alphabet,2023,12.87,283.38,0.05,Debt Definition Review Required
+GOOGL,Alphabet,2024,14.18,325.08,0.04,Debt Definition Review Required
+GOOGL,Alphabet,2025,48.54,415.26,0.12,Debt Definition Review Required
+MSFT,Microsoft,2021,58.15,141.99,0.41,Provisional - Source Verification Required
+MSFT,Microsoft,2022,49.78,166.54,0.3,Provisional - Source Verification Required
+MSFT,Microsoft,2023,47.24,206.22,0.23,Debt Definition Review Required
+MSFT,Microsoft,2024,51.63,268.48,0.19,Debt Definition Review Required
+MSFT,Microsoft,2025,43.15,343.48,0.13,Debt Definition Review Required

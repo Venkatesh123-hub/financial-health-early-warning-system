@@ -1,0 +1,16 @@
+ticker,fiscal_year,current_assets_billions,current_liabilities_billions,working_capital_billions,working_capital_status
+AAPL,2021,134.84,125.48,9.36,Positive Working Capital
+AAPL,2022,135.41,153.98,-18.58,Negative Working Capital
+AAPL,2023,143.57,145.31,-1.74,Negative Working Capital
+AAPL,2024,152.99,176.39,-23.41,Negative Working Capital
+AAPL,2025,147.96,165.63,-17.67,Negative Working Capital
+GOOGL,2021,188.14,64.25,123.89,Positive Working Capital
+GOOGL,2022,164.79,69.3,95.5,Positive Working Capital
+GOOGL,2023,171.53,81.81,89.72,Positive Working Capital
+GOOGL,2024,163.71,89.12,74.59,Positive Working Capital
+GOOGL,2025,206.04,102.75,103.29,Positive Working Capital
+MSFT,2021,184.41,88.66,95.75,Positive Working Capital
+MSFT,2022,169.68,95.08,74.6,Positive Working Capital
+MSFT,2023,184.26,104.15,80.11,Positive Working Capital
+MSFT,2024,159.73,125.29,34.45,Positive Working Capital
+MSFT,2025,191.13,141.22,49.91,Positive Working Capital

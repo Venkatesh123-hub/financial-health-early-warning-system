@@ -1,0 +1,16 @@
+company_name,ticker,fiscal_year,current_ratio
+Apple,AAPL,2021,1.07
+Apple,AAPL,2022,0.88
+Apple,AAPL,2023,0.99
+Apple,AAPL,2024,0.87
+Apple,AAPL,2025,0.89
+Alphabet,GOOGL,2021,2.93
+Alphabet,GOOGL,2022,2.38
+Alphabet,GOOGL,2023,2.1
+Alphabet,GOOGL,2024,1.84
+Alphabet,GOOGL,2025,2.01
+Microsoft,MSFT,2021,2.08
+Microsoft,MSFT,2022,1.78
+Microsoft,MSFT,2023,1.77
+Microsoft,MSFT,2024,1.27
+Microsoft,MSFT,2025,1.35
