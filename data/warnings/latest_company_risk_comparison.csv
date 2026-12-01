@@ -1,0 +1,4 @@
+ticker,company_name,fiscal_year,fiscal_year_end,financial_data_status,debt_data_quality_status,source_warning_count,warning_model_version,total_rules,evaluated_rules,triggered_warnings,normal_evaluations,unavailable_evaluations,critical_warnings,high_warnings,medium_warnings,low_warnings,evaluation_coverage_pct,warning_trigger_rate_pct,risk_level,risk_severity_score,coverage_status,highest_priority_rules
+AAPL,Apple,2025,2025-09-27,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,3,14,0,0,3,0,0,100.0,17.647058823529413,High,3.0,Complete,EW006 | EW008 | EW009
+GOOGL,Alphabet,2025,2025-12-31,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,0,17,0,0,0,0,0,100.0,0.0,Normal,0.0,Complete,
+MSFT,Microsoft,2025,2025-06-30,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,0,17,0,0,0,0,0,100.0,0.0,Normal,0.0,Complete,

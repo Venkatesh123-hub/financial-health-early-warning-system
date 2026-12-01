@@ -1,0 +1,16 @@
+ticker,company_name,fiscal_year,risk_level,previous_risk_level,risk_severity_score,previous_risk_severity_score,severity_change,triggered_warnings,previous_triggered_warnings,warning_count_change,evaluation_coverage_pct,coverage_status,risk_trend,financial_data_status,debt_data_quality_status,source_warning_count,warning_model_version
+AAPL,Apple,2021,High,,3.0,,,1,,,41.17647058823529,Partial,Not Comparable,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2022,High,High,3.0,3.0,,4,1.0,,82.35294117647058,Partial,Not Comparable,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2023,High,High,3.0,3.0,,8,4.0,,100.0,Complete,Not Comparable,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2024,High,High,3.0,3.0,0.0,4,8.0,-4.0,100.0,Complete,Improving,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2025,High,High,3.0,3.0,0.0,3,4.0,-1.0,100.0,Complete,Improving,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2021,Insufficient Data,,,,,0,,,41.17647058823529,Partial,Not Comparable,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2022,High,Insufficient Data,3.0,,,2,0.0,,82.35294117647058,Partial,Not Comparable,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2023,Normal,High,0.0,3.0,,0,2.0,,100.0,Complete,Not Comparable,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2024,Normal,Normal,0.0,0.0,0.0,0,0.0,0.0,100.0,Complete,Stable,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2025,Normal,Normal,0.0,0.0,0.0,0,0.0,0.0,100.0,Complete,Stable,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2021,Medium,,2.0,,,1,,,41.17647058823529,Partial,Not Comparable,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2022,Medium,Medium,2.0,2.0,,1,1.0,,82.35294117647058,Partial,Not Comparable,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2023,High,Medium,3.0,2.0,,2,1.0,,100.0,Complete,Not Comparable,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2024,Medium,High,2.0,3.0,-1.0,1,2.0,-1.0,100.0,Complete,Improving,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2025,Normal,Medium,0.0,2.0,-2.0,0,1.0,-1.0,100.0,Complete,Improving,Conditional Pass,Debt Definition Review Required,1,1.0.0

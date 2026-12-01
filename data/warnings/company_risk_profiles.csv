@@ -1,0 +1,16 @@
+ticker,company_name,fiscal_year,fiscal_year_end,financial_data_status,debt_data_quality_status,source_warning_count,warning_model_version,total_rules,evaluated_rules,triggered_warnings,normal_evaluations,unavailable_evaluations,critical_warnings,high_warnings,medium_warnings,low_warnings,evaluation_coverage_pct,warning_trigger_rate_pct,risk_level,risk_severity_score,coverage_status,highest_priority_rules
+AAPL,Apple,2021,2021-09-25,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,7,1,6,10,0,1,0,0,41.17647058823529,14.285714285714285,High,3.0,Partial,EW009
+AAPL,Apple,2022,2022-09-24,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,14,4,10,3,0,3,1,0,82.35294117647058,28.57142857142857,High,3.0,Partial,EW006 | EW008 | EW009
+AAPL,Apple,2023,2023-09-30,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,8,9,0,0,7,1,0,100.0,47.05882352941176,High,3.0,Complete,EW001 | EW003 | EW006 | EW008 | EW009 | EW016 | EW017
+AAPL,Apple,2024,2024-09-28,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,4,13,0,0,3,1,0,100.0,23.52941176470588,High,3.0,Complete,EW006 | EW008 | EW009
+AAPL,Apple,2025,2025-09-27,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,3,14,0,0,3,0,0,100.0,17.647058823529413,High,3.0,Complete,EW006 | EW008 | EW009
+GOOGL,Alphabet,2021,2021-12-31,Conditional Pass,Provisional - Source Verification Required,2,1.0.0,17,7,0,7,10,0,0,0,0,41.17647058823529,0.0,Insufficient Data,,Partial,
+GOOGL,Alphabet,2022,2022-12-31,Conditional Pass,Provisional - Source Verification Required,2,1.0.0,17,14,2,12,3,0,2,0,0,82.35294117647058,14.285714285714285,High,3.0,Partial,EW003 | EW004
+GOOGL,Alphabet,2023,2023-12-31,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,0,17,0,0,0,0,0,100.0,0.0,Normal,0.0,Complete,
+GOOGL,Alphabet,2024,2024-12-31,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,0,17,0,0,0,0,0,100.0,0.0,Normal,0.0,Complete,
+GOOGL,Alphabet,2025,2025-12-31,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,0,17,0,0,0,0,0,100.0,0.0,Normal,0.0,Complete,
+MSFT,Microsoft,2021,2021-06-30,Conditional Pass,Provisional - Source Verification Required,2,1.0.0,17,7,1,6,10,0,0,1,0,41.17647058823529,14.285714285714285,Medium,2.0,Partial,EW007
+MSFT,Microsoft,2022,2022-06-30,Conditional Pass,Provisional - Source Verification Required,2,1.0.0,17,14,1,13,3,0,0,1,0,82.35294117647058,7.142857142857142,Medium,2.0,Partial,EW007
+MSFT,Microsoft,2023,2023-06-30,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,2,15,0,0,1,1,0,100.0,11.76470588235294,High,3.0,Complete,EW017
+MSFT,Microsoft,2024,2024-06-30,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,1,16,0,0,0,1,0,100.0,5.88235294117647,Medium,2.0,Complete,EW007
+MSFT,Microsoft,2025,2025-06-30,Conditional Pass,Debt Definition Review Required,1,1.0.0,17,17,0,17,0,0,0,0,0,100.0,0.0,Normal,0.0,Complete,

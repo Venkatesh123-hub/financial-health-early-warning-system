@@ -1,0 +1,16 @@
+ticker,company_name,fiscal_year,risk_level,triggered_warnings,management_actions,p1_actions,p2_actions,p3_actions,p4_actions,highest_action_priority,management_review_status,suggested_review_window,evaluation_coverage_pct,coverage_status,financial_data_status,debt_data_quality_status,source_warning_count,warning_model_version
+AAPL,Apple,2021,High,1,1,0,1,0,0,2.0,P2 - Priority Review,Within 30 days,41.17647058823529,Partial,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2022,High,4,3,1,1,1,0,1.0,P1 - Immediate Review,Within 7 days,82.35294117647058,Partial,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2023,High,8,7,2,4,1,0,1.0,P1 - Immediate Review,Within 7 days,100.0,Complete,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2024,High,4,3,2,0,1,0,1.0,P1 - Immediate Review,Within 7 days,100.0,Complete,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2025,High,3,2,2,0,0,0,1.0,P1 - Immediate Review,Within 7 days,100.0,Complete,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2021,Insufficient Data,0,0,0,0,0,0,,Data Review Required,Before financial risk conclusions,41.17647058823529,Partial,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2022,High,2,2,0,2,0,0,2.0,P2 - Priority Review,Within 30 days,82.35294117647058,Partial,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2023,Normal,0,0,0,0,0,0,,Routine Monitoring,Next scheduled review,100.0,Complete,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2024,Normal,0,0,0,0,0,0,,Routine Monitoring,Next scheduled review,100.0,Complete,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2025,Normal,0,0,0,0,0,0,,Routine Monitoring,Next scheduled review,100.0,Complete,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2021,Medium,1,1,0,0,1,0,3.0,P3 - Monitor,Within 90 days,41.17647058823529,Partial,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2022,Medium,1,1,0,1,0,0,2.0,P2 - Priority Review,Within 30 days,82.35294117647058,Partial,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2023,High,2,2,0,1,1,0,2.0,P2 - Priority Review,Within 30 days,100.0,Complete,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2024,Medium,1,1,0,0,1,0,3.0,P3 - Monitor,Within 90 days,100.0,Complete,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2025,Normal,0,0,0,0,0,0,,Routine Monitoring,Next scheduled review,100.0,Complete,Conditional Pass,Debt Definition Review Required,1,1.0.0

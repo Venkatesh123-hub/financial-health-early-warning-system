@@ -1,0 +1,16 @@
+ticker,company_name,fiscal_year,total_rules,new_count,persistent_count,recurring_count,resolved_count,normal_count,not_evaluated_count,continuity_unknown_count,active_warnings,persistent_warnings,financial_data_status,debt_data_quality_status,source_warning_count,warning_model_version
+AAPL,Apple,2021,17,1,0,0,0,6,10,0,1,0,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2022,17,3,1,0,0,10,3,0,4,1,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2023,17,3,3,0,1,8,0,2,8,3,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2024,17,0,3,1,5,8,0,0,4,3,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2025,17,0,3,0,1,13,0,0,3,3,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2021,17,0,0,0,0,7,10,0,0,0,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2022,17,0,0,0,0,12,3,2,2,0,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2023,17,0,0,0,2,15,0,0,0,0,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2024,17,0,0,0,0,17,0,0,0,0,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2025,17,0,0,0,0,17,0,0,0,0,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2021,17,1,0,0,0,6,10,0,1,0,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2022,17,0,1,0,0,13,3,0,1,1,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2023,17,0,0,0,1,14,0,2,2,0,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2024,17,0,0,1,2,14,0,0,1,0,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2025,17,0,0,0,1,16,0,0,0,0,Conditional Pass,Debt Definition Review Required,1,1.0.0
