@@ -1,0 +1,4 @@
+ticker,company_name,fiscal_year,baseline_revenue,baseline_break_even_revenue,baseline_margin_of_safety_pct,stress_scenarios,comparable_scenarios,minimum_margin_of_safety_pct,maximum_break_even_revenue,worst_scenario_id,above_break_even_scenarios,at_break_even_scenarios,below_break_even_scenarios,unavailable_break_even_scenarios,reduced_safety_scenarios,financial_data_status,source_warning_count,stress_model_version,break_even_model_version
+AAPL,Apple,2025,416161000000.0,132503533849.72412,68.16051147278958,15,15,41.82887608091681,193668424810.31665,ST015,15,0,0,0,12,Conditional Pass,1,1.0.0,1.0.0
+GOOGL,Alphabet,2025,402836000000.0,186517488616.36032,53.698902626289524,15,15,20.03739424670055,257694530009.8891,ST015,15,0,0,0,12,Conditional Pass,1,1.0.0,1.0.0
+MSFT,Microsoft,2025,281724000000.0,94974492426.23508,66.28810735818209,15,15,43.300840390392025,127788112334.85757,ST015,15,0,0,0,12,Conditional Pass,1,1.0.0,1.0.0

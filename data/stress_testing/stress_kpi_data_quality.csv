@@ -1,0 +1,193 @@
+ticker,fiscal_year,scenario_id,kpi_key,issue_type,status,details,stress_model_version
+AAPL,2025,ST000,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST000,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST000,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST000,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST001,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST001,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST001,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST001,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST002,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST002,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST002,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST002,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST003,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST003,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST003,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST003,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST004,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST004,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST004,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST004,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST005,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST005,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST005,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST005,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST006,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST006,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST006,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST006,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST007,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST007,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST007,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST007,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST008,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST008,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST008,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST008,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST009,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST009,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST009,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST009,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST010,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST010,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST010,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST010,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST011,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST011,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST011,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST011,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST012,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST012,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST012,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST012,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST013,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST013,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST013,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST013,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST014,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST014,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST014,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST014,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+AAPL,2025,ST015,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST015,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST015,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+AAPL,2025,ST015,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST000,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST000,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST000,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST000,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST001,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST001,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST001,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST001,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST002,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST002,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST002,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST002,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST003,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST003,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST003,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST003,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST004,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST004,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST004,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST004,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST005,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST005,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST005,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST005,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST006,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST006,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST006,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST006,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST007,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST007,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST007,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST007,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST008,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST008,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST008,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST008,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST009,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST009,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST009,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST009,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST010,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST010,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST010,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST010,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST011,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST011,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST011,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST011,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST012,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST012,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST012,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST012,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST013,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST013,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST013,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST013,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST014,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST014,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST014,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST014,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+GOOGL,2025,ST015,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST015,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST015,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+GOOGL,2025,ST015,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST000,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST000,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST000,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST000,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST001,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST001,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST001,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST001,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST002,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST002,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST002,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST002,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST003,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST003,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST003,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST003,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST004,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST004,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST004,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST004,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST005,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST005,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST005,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST005,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST006,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST006,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST006,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST006,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST007,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST007,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST007,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST007,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST008,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST008,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST008,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST008,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST009,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST009,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST009,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST009,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST010,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST010,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST010,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST010,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST011,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST011,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST011,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST011,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST012,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST012,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST012,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST012,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST013,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST013,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST013,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST013,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST014,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST014,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST014,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST014,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0
+MSFT,2025,ST015,total_debt,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST015,debt_to_equity_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST015,debt_to_assets_ratio,DEBT_SOURCE_QUALITY,WARNING,Debt Definition Review Required. Excluded from selected stress impact KPIs.,1.0.0
+MSFT,2025,ST015,MODEL_ASSUMPTION,STATIC_BALANCE_SHEET,INFORMATION,"Balance sheet metrics are held constant. Ratios using assets, liabilities or equity are conditional on historical balances.",1.0.0

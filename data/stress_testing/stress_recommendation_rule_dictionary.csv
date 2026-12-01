@@ -1,0 +1,25 @@
+recommendation_rule_id,management_area,metric,operator,threshold,unit,priority_score,action_priority,suggested_review_window,suggested_owner,recommendation_model_version
+SR001,Revenue,revenue_change_pct,le,-20.0,Percentage,1,P1 - Immediate Review,Within 7 days,FP&A and Commercial Leadership,1.0.0
+SR001,Revenue,revenue_change_pct,le,-10.0,Percentage,2,P2 - Priority Review,Within 30 days,FP&A and Commercial Leadership,1.0.0
+SR001,Revenue,revenue_change_pct,le,-5.0,Percentage,3,P3 - Monitor,Within 90 days,FP&A and Commercial Leadership,1.0.0
+SR002,Profitability,operating_margin_decline_pp,ge,15.0,Percentage Points,1,P1 - Immediate Review,Within 7 days,CFO and FP&A,1.0.0
+SR002,Profitability,operating_margin_decline_pp,ge,8.0,Percentage Points,2,P2 - Priority Review,Within 30 days,CFO and FP&A,1.0.0
+SR002,Profitability,operating_margin_decline_pp,ge,3.0,Percentage Points,3,P3 - Monitor,Within 90 days,CFO and FP&A,1.0.0
+SR003,Liquidity,current_ratio,lt,0.75,Ratio,1,P1 - Immediate Review,Within 7 days,Treasury and Working Capital Management,1.0.0
+SR003,Liquidity,current_ratio,lt,1.0,Ratio,2,P2 - Priority Review,Within 30 days,Treasury and Working Capital Management,1.0.0
+SR003,Liquidity,current_ratio,lt,1.2,Ratio,3,P3 - Monitor,Within 90 days,Treasury and Working Capital Management,1.0.0
+SR004,Solvency,liabilities_to_assets_pct,ge,85.0,Percentage,1,P1 - Immediate Review,Within 7 days,Treasury and CFO,1.0.0
+SR004,Solvency,liabilities_to_assets_pct,ge,75.0,Percentage,2,P2 - Priority Review,Within 30 days,Treasury and CFO,1.0.0
+SR004,Solvency,liabilities_to_assets_pct,ge,65.0,Percentage,3,P3 - Monitor,Within 90 days,Treasury and CFO,1.0.0
+SR005,Cash Flow,free_cash_flow_retention_pct,lt,40.0,Percentage,1,P1 - Immediate Review,Within 7 days,Treasury and Capital Planning,1.0.0
+SR005,Cash Flow,free_cash_flow_retention_pct,lt,65.0,Percentage,2,P2 - Priority Review,Within 30 days,Treasury and Capital Planning,1.0.0
+SR005,Cash Flow,free_cash_flow_retention_pct,lt,85.0,Percentage,3,P3 - Monitor,Within 90 days,Treasury and Capital Planning,1.0.0
+SR006,Operating Resilience,margin_of_safety_pct,lt,25.0,Percentage,1,P1 - Immediate Review,Within 7 days,FP&A and Operations Leadership,1.0.0
+SR006,Operating Resilience,margin_of_safety_pct,lt,40.0,Percentage,2,P2 - Priority Review,Within 30 days,FP&A and Operations Leadership,1.0.0
+SR006,Operating Resilience,margin_of_safety_pct,lt,55.0,Percentage,3,P3 - Monitor,Within 90 days,FP&A and Operations Leadership,1.0.0
+SR007,Financial Resilience,financial_resilience_score,lt,55.0,Score,1,P1 - Immediate Review,Within 7 days,CFO and Enterprise Risk Management,1.0.0
+SR007,Financial Resilience,financial_resilience_score,lt,70.0,Score,2,P2 - Priority Review,Within 30 days,CFO and Enterprise Risk Management,1.0.0
+SR007,Financial Resilience,financial_resilience_score,lt,85.0,Score,3,P3 - Monitor,Within 90 days,CFO and Enterprise Risk Management,1.0.0
+SR008,Financial Resilience,score_deterioration_points,ge,20.0,Score Points,1,P1 - Immediate Review,Within 7 days,FP&A and Enterprise Risk Management,1.0.0
+SR008,Financial Resilience,score_deterioration_points,ge,10.0,Score Points,2,P2 - Priority Review,Within 30 days,FP&A and Enterprise Risk Management,1.0.0
+SR008,Financial Resilience,score_deterioration_points,ge,5.0,Score Points,3,P3 - Monitor,Within 90 days,FP&A and Enterprise Risk Management,1.0.0

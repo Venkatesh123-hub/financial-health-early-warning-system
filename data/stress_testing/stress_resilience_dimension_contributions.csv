@@ -1,0 +1,241 @@
+ticker,company_name,fiscal_year,scenario_id,scenario_name,dimension,configured_weight,dimension_score,weighted_points,resilience_score_status,resilience_model_version
+AAPL,Apple,2025,ST000,Historical Baseline,financial_strength_score,25.0,61.03002829944367,15.257507074860918,Complete,1.0.0
+AAPL,Apple,2025,ST000,Historical Baseline,health_retention_score,20.0,100.0,20.0,Complete,1.0.0
+AAPL,Apple,2025,ST000,Historical Baseline,risk_resistance_score,20.0,80.0,16.0,Complete,1.0.0
+AAPL,Apple,2025,ST000,Historical Baseline,operating_resilience_score,20.0,68.16051147278958,13.632102294557917,Complete,1.0.0
+AAPL,Apple,2025,ST000,Historical Baseline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST001,Mild Revenue Decline,financial_strength_score,25.0,58.34072301933493,14.585180754833733,Complete,1.0.0
+AAPL,Apple,2025,ST001,Mild Revenue Decline,health_retention_score,20.0,95.59347200870747,19.118694401741493,Complete,1.0.0
+AAPL,Apple,2025,ST001,Mild Revenue Decline,risk_resistance_score,20.0,73.33333333333334,14.66666666666667,Complete,1.0.0
+AAPL,Apple,2025,ST001,Mild Revenue Decline,operating_resilience_score,20.0,66.48474891872588,13.296949783745177,Complete,1.0.0
+AAPL,Apple,2025,ST001,Mild Revenue Decline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST002,Moderate Revenue Decline,financial_strength_score,25.0,55.71552216648497,13.928880541621243,Complete,1.0.0
+AAPL,Apple,2025,ST002,Moderate Revenue Decline,health_retention_score,20.0,91.29198153590379,18.258396307180757,Complete,1.0.0
+AAPL,Apple,2025,ST002,Moderate Revenue Decline,risk_resistance_score,20.0,55.55555555555556,11.11111111111111,Complete,1.0.0
+AAPL,Apple,2025,ST002,Moderate Revenue Decline,operating_resilience_score,20.0,64.62279052532176,12.924558105064353,Complete,1.0.0
+AAPL,Apple,2025,ST002,Moderate Revenue Decline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST003,Severe Revenue Decline,financial_strength_score,25.0,52.09748608385162,13.024371520962905,Complete,1.0.0
+AAPL,Apple,2025,ST003,Severe Revenue Decline,health_retention_score,20.0,85.36369314501289,17.07273862900258,Complete,1.0.0
+AAPL,Apple,2025,ST003,Severe Revenue Decline,risk_resistance_score,20.0,33.333333333333336,6.666666666666668,Complete,1.0.0
+AAPL,Apple,2025,ST003,Severe Revenue Decline,operating_resilience_score,20.0,60.20063934098698,12.040127868197397,Complete,1.0.0
+AAPL,Apple,2025,ST003,Severe Revenue Decline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST004,Mild Operating Expense Increase,financial_strength_score,25.0,60.55161708139563,15.137904270348907,Complete,1.0.0
+AAPL,Apple,2025,ST004,Mild Operating Expense Increase,health_retention_score,20.0,99.21610520037657,19.843221040075314,Complete,1.0.0
+AAPL,Apple,2025,ST004,Mild Operating Expense Increase,risk_resistance_score,20.0,80.0,16.0,Complete,1.0.0
+AAPL,Apple,2025,ST004,Mild Operating Expense Increase,operating_resilience_score,20.0,66.56853704642907,13.313707409285815,Complete,1.0.0
+AAPL,Apple,2025,ST004,Mild Operating Expense Increase,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST005,Moderate Operating Expense Increase,financial_strength_score,25.0,60.076781101996,15.019195275498998,Complete,1.0.0
+AAPL,Apple,2025,ST005,Moderate Operating Expense Increase,health_retention_score,20.0,98.43806856393616,19.687613712787233,Complete,1.0.0
+AAPL,Apple,2025,ST005,Moderate Operating Expense Increase,risk_resistance_score,20.0,80.0,16.0,Complete,1.0.0
+AAPL,Apple,2025,ST005,Moderate Operating Expense Increase,operating_resilience_score,20.0,64.97656262006855,12.995312524013709,Complete,1.0.0
+AAPL,Apple,2025,ST005,Moderate Operating Expense Increase,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST006,Severe Operating Expense Increase,financial_strength_score,25.0,59.60584494551523,14.901461236378807,Complete,1.0.0
+AAPL,Apple,2025,ST006,Severe Operating Expense Increase,health_retention_score,20.0,97.66642193423098,19.533284386846198,Complete,1.0.0
+AAPL,Apple,2025,ST006,Severe Operating Expense Increase,risk_resistance_score,20.0,73.33333333333334,14.66666666666667,Complete,1.0.0
+AAPL,Apple,2025,ST006,Severe Operating Expense Increase,operating_resilience_score,20.0,63.384588193708026,12.676917638741607,Complete,1.0.0
+AAPL,Apple,2025,ST006,Severe Operating Expense Increase,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST007,Mild Gross Margin Compression,financial_strength_score,25.0,59.75685753799852,14.93921438449963,Complete,1.0.0
+AAPL,Apple,2025,ST007,Mild Gross Margin Compression,health_retention_score,20.0,97.91386175474418,19.582772350948837,Complete,1.0.0
+AAPL,Apple,2025,ST007,Mild Gross Margin Compression,risk_resistance_score,20.0,73.33333333333334,14.66666666666667,Complete,1.0.0
+AAPL,Apple,2025,ST007,Mild Gross Margin Compression,operating_resilience_score,20.0,66.7424345473282,13.348486909465642,Complete,1.0.0
+AAPL,Apple,2025,ST007,Mild Gross Margin Compression,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST008,Moderate Gross Margin Compression,financial_strength_score,25.0,57.905691959662015,14.476422989915504,Complete,1.0.0
+AAPL,Apple,2025,ST008,Moderate Gross Margin Compression,health_retention_score,20.0,94.8806572324494,18.976131446489877,Complete,1.0.0
+AAPL,Apple,2025,ST008,Moderate Gross Margin Compression,risk_resistance_score,20.0,60.0,12.0,Complete,1.0.0
+AAPL,Apple,2025,ST008,Moderate Gross Margin Compression,operating_resilience_score,20.0,64.36151805448557,12.872303610897115,Complete,1.0.0
+AAPL,Apple,2025,ST008,Moderate Gross Margin Compression,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST009,Severe Gross Margin Compression,financial_strength_score,25.0,54.75622497694418,13.689056244236047,Complete,1.0.0
+AAPL,Apple,2025,ST009,Severe Gross Margin Compression,health_retention_score,20.0,89.72013695992882,17.944027391985763,Complete,1.0.0
+AAPL,Apple,2025,ST009,Severe Gross Margin Compression,risk_resistance_score,20.0,53.333333333333336,10.666666666666668,Complete,1.0.0
+AAPL,Apple,2025,ST009,Severe Gross Margin Compression,operating_resilience_score,20.0,59.533131186724745,11.906626237344948,Complete,1.0.0
+AAPL,Apple,2025,ST009,Severe Gross Margin Compression,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+AAPL,Apple,2025,ST010,Mild Cash Flow Reduction,financial_strength_score,25.0,59.1264686670029,14.781617166750726,Complete,1.0.0
+AAPL,Apple,2025,ST010,Mild Cash Flow Reduction,health_retention_score,20.0,96.88094584668883,19.376189169337767,Complete,1.0.0
+AAPL,Apple,2025,ST010,Mild Cash Flow Reduction,risk_resistance_score,20.0,66.66666666666667,13.333333333333336,Complete,1.0.0
+AAPL,Apple,2025,ST010,Mild Cash Flow Reduction,operating_resilience_score,20.0,68.16051147278958,13.632102294557917,Complete,1.0.0
+AAPL,Apple,2025,ST010,Mild Cash Flow Reduction,cash_flow_resilience_score,15.0,88.71262668705134,13.3068940030577,Complete,1.0.0
+AAPL,Apple,2025,ST011,Moderate Cash Flow Reduction,financial_strength_score,25.0,58.00144265337657,14.500360663344143,Complete,1.0.0
+AAPL,Apple,2025,ST011,Moderate Cash Flow Reduction,health_retention_score,20.0,95.03754835044914,19.007509670089828,Complete,1.0.0
+AAPL,Apple,2025,ST011,Moderate Cash Flow Reduction,risk_resistance_score,20.0,62.22222222222222,12.444444444444443,Complete,1.0.0
+AAPL,Apple,2025,ST011,Moderate Cash Flow Reduction,operating_resilience_score,20.0,68.16051147278958,13.632102294557917,Complete,1.0.0
+AAPL,Apple,2025,ST011,Moderate Cash Flow Reduction,cash_flow_resilience_score,15.0,77.42525337410268,11.613788006115401,Complete,1.0.0
+AAPL,Apple,2025,ST012,Severe Cash Flow Reduction,financial_strength_score,25.0,56.94421032323705,14.236052580809263,Complete,1.0.0
+AAPL,Apple,2025,ST012,Severe Cash Flow Reduction,health_retention_score,20.0,93.30523335797983,18.661046671595965,Complete,1.0.0
+AAPL,Apple,2025,ST012,Severe Cash Flow Reduction,risk_resistance_score,20.0,62.22222222222222,12.444444444444443,Complete,1.0.0
+AAPL,Apple,2025,ST012,Severe Cash Flow Reduction,operating_resilience_score,20.0,68.16051147278958,13.632102294557917,Complete,1.0.0
+AAPL,Apple,2025,ST012,Severe Cash Flow Reduction,cash_flow_resilience_score,15.0,66.13788006115404,9.920682009173104,Complete,1.0.0
+AAPL,Apple,2025,ST013,Mild Combined Stress,financial_strength_score,25.0,54.67162302936567,13.667905757341419,Complete,1.0.0
+AAPL,Apple,2025,ST013,Mild Combined Stress,health_retention_score,20.0,89.58151348237871,17.91630269647574,Complete,1.0.0
+AAPL,Apple,2025,ST013,Mild Combined Stress,risk_resistance_score,20.0,46.666666666666664,9.333333333333332,Complete,1.0.0
+AAPL,Apple,2025,ST013,Mild Combined Stress,operating_resilience_score,20.0,63.24163818388907,12.648327636777815,Complete,1.0.0
+AAPL,Apple,2025,ST013,Mild Combined Stress,cash_flow_resilience_score,15.0,88.71262668705134,13.3068940030577,Complete,1.0.0
+AAPL,Apple,2025,ST014,Moderate Combined Stress,financial_strength_score,25.0,48.582942073971076,12.145735518492767,Complete,1.0.0
+AAPL,Apple,2025,ST014,Moderate Combined Stress,health_retention_score,20.0,79.60498041324674,15.920996082649346,Complete,1.0.0
+AAPL,Apple,2025,ST014,Moderate Combined Stress,risk_resistance_score,20.0,31.11111111111111,6.222222222222221,Complete,1.0.0
+AAPL,Apple,2025,ST014,Moderate Combined Stress,operating_resilience_score,20.0,56.4418553999268,11.28837107998536,Complete,1.0.0
+AAPL,Apple,2025,ST014,Moderate Combined Stress,cash_flow_resilience_score,15.0,77.42525337410268,11.613788006115401,Complete,1.0.0
+AAPL,Apple,2025,ST015,Severe Combined Stress,financial_strength_score,25.0,40.776844108937055,10.194211027234264,Complete,1.0.0
+AAPL,Apple,2025,ST015,Severe Combined Stress,health_retention_score,20.0,66.81439488912831,13.362878977825662,Complete,1.0.0
+AAPL,Apple,2025,ST015,Severe Combined Stress,risk_resistance_score,20.0,22.22222222222222,4.444444444444445,Complete,1.0.0
+AAPL,Apple,2025,ST015,Severe Combined Stress,operating_resilience_score,20.0,41.82887608091681,8.365775216183362,Complete,1.0.0
+AAPL,Apple,2025,ST015,Severe Combined Stress,cash_flow_resilience_score,15.0,66.13788006115404,9.920682009173104,Complete,1.0.0
+GOOGL,Alphabet,2025,ST000,Historical Baseline,financial_strength_score,25.0,83.0969629296095,20.774240732402376,Complete,1.0.0
+GOOGL,Alphabet,2025,ST000,Historical Baseline,health_retention_score,20.0,100.0,20.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST000,Historical Baseline,risk_resistance_score,20.0,100.0,20.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST000,Historical Baseline,operating_resilience_score,20.0,53.698902626289524,10.739780525257904,Complete,1.0.0
+GOOGL,Alphabet,2025,ST000,Historical Baseline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST001,Mild Revenue Decline,financial_strength_score,25.0,79.11331109871475,19.778327774678687,Complete,1.0.0
+GOOGL,Alphabet,2025,ST001,Mild Revenue Decline,health_retention_score,20.0,95.20601994290783,19.041203988581564,Complete,1.0.0
+GOOGL,Alphabet,2025,ST001,Mild Revenue Decline,risk_resistance_score,20.0,95.55555555555556,19.11111111111111,Complete,1.0.0
+GOOGL,Alphabet,2025,ST001,Mild Revenue Decline,operating_resilience_score,20.0,51.26200276451529,10.252400552903056,Complete,1.0.0
+GOOGL,Alphabet,2025,ST001,Mild Revenue Decline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST002,Moderate Revenue Decline,financial_strength_score,25.0,75.03682637024842,18.759206592562105,Complete,1.0.0
+GOOGL,Alphabet,2025,ST002,Moderate Revenue Decline,health_retention_score,20.0,90.30032353145236,18.060064706290472,Complete,1.0.0
+GOOGL,Alphabet,2025,ST002,Moderate Revenue Decline,risk_resistance_score,20.0,66.66666666666667,13.333333333333336,Complete,1.0.0
+GOOGL,Alphabet,2025,ST002,Moderate Revenue Decline,operating_resilience_score,20.0,48.55433625143281,9.710867250286562,Complete,1.0.0
+GOOGL,Alphabet,2025,ST002,Moderate Revenue Decline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST003,Severe Revenue Decline,financial_strength_score,25.0,67.84691731419439,16.961729328548596,Complete,1.0.0
+GOOGL,Alphabet,2025,ST003,Severe Revenue Decline,health_retention_score,20.0,81.64789051516449,16.329578103032897,Complete,1.0.0
+GOOGL,Alphabet,2025,ST003,Severe Revenue Decline,risk_resistance_score,20.0,60.0,12.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST003,Severe Revenue Decline,operating_resilience_score,20.0,42.12362828286191,8.424725656572383,Complete,1.0.0
+GOOGL,Alphabet,2025,ST003,Severe Revenue Decline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST004,Mild Operating Expense Increase,financial_strength_score,25.0,81.97289177277696,20.49322294319424,Complete,1.0.0
+GOOGL,Alphabet,2025,ST004,Mild Operating Expense Increase,health_retention_score,20.0,98.64727768957727,19.729455537915452,Complete,1.0.0
+GOOGL,Alphabet,2025,ST004,Mild Operating Expense Increase,risk_resistance_score,20.0,100.0,20.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST004,Mild Operating Expense Increase,operating_resilience_score,20.0,51.38384775760401,10.276769551520802,Complete,1.0.0
+GOOGL,Alphabet,2025,ST004,Mild Operating Expense Increase,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST005,Moderate Operating Expense Increase,financial_strength_score,25.0,80.78421930947314,20.196054827368286,Complete,1.0.0
+GOOGL,Alphabet,2025,ST005,Moderate Operating Expense Increase,health_retention_score,20.0,97.21681330027012,19.443362660054024,Complete,1.0.0
+GOOGL,Alphabet,2025,ST005,Moderate Operating Expense Increase,risk_resistance_score,20.0,95.55555555555556,19.11111111111111,Complete,1.0.0
+GOOGL,Alphabet,2025,ST005,Moderate Operating Expense Increase,operating_resilience_score,20.0,49.06879288891848,9.813758577783696,Complete,1.0.0
+GOOGL,Alphabet,2025,ST005,Moderate Operating Expense Increase,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST006,Severe Operating Expense Increase,financial_strength_score,25.0,79.60789140271211,19.90197285067803,Complete,1.0.0
+GOOGL,Alphabet,2025,ST006,Severe Operating Expense Increase,health_retention_score,20.0,95.80120451591841,19.160240903183684,Complete,1.0.0
+GOOGL,Alphabet,2025,ST006,Severe Operating Expense Increase,risk_resistance_score,20.0,82.22222222222221,16.444444444444443,Complete,1.0.0
+GOOGL,Alphabet,2025,ST006,Severe Operating Expense Increase,operating_resilience_score,20.0,46.753738020232966,9.350747604046592,Complete,1.0.0
+GOOGL,Alphabet,2025,ST006,Severe Operating Expense Increase,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST007,Mild Gross Margin Compression,financial_strength_score,25.0,81.43865743854515,20.359664359636287,Complete,1.0.0
+GOOGL,Alphabet,2025,ST007,Mild Gross Margin Compression,health_retention_score,20.0,98.00437292459281,19.600874584918564,Complete,1.0.0
+GOOGL,Alphabet,2025,ST007,Mild Gross Margin Compression,risk_resistance_score,20.0,100.0,20.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST007,Mild Gross Margin Compression,operating_resilience_score,20.0,52.09268447860158,10.418536895720317,Complete,1.0.0
+GOOGL,Alphabet,2025,ST007,Mild Gross Margin Compression,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST008,Moderate Gross Margin Compression,financial_strength_score,25.0,78.88486950145567,19.721217375363917,Complete,1.0.0
+GOOGL,Alphabet,2025,ST008,Moderate Gross Margin Compression,health_retention_score,20.0,94.93111026004422,18.98622205200884,Complete,1.0.0
+GOOGL,Alphabet,2025,ST008,Moderate Gross Margin Compression,risk_resistance_score,20.0,86.66666666666667,17.333333333333336,Complete,1.0.0
+GOOGL,Alphabet,2025,ST008,Moderate Gross Margin Compression,operating_resilience_score,20.0,49.462934094964,9.8925868189928,Complete,1.0.0
+GOOGL,Alphabet,2025,ST008,Moderate Gross Margin Compression,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST009,Severe Gross Margin Compression,financial_strength_score,25.0,74.93457785778487,18.73364446444622,Complete,1.0.0
+GOOGL,Alphabet,2025,ST009,Severe Gross Margin Compression,health_retention_score,20.0,90.17727629981026,18.035455259962053,Complete,1.0.0
+GOOGL,Alphabet,2025,ST009,Severe Gross Margin Compression,risk_resistance_score,20.0,80.0,16.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST009,Severe Gross Margin Compression,operating_resilience_score,20.0,44.373839475965596,8.87476789519312,Complete,1.0.0
+GOOGL,Alphabet,2025,ST009,Severe Gross Margin Compression,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST010,Mild Cash Flow Reduction,financial_strength_score,25.0,80.35695646068785,20.089239115171964,Complete,1.0.0
+GOOGL,Alphabet,2025,ST010,Mild Cash Flow Reduction,health_retention_score,20.0,96.70263945597786,19.340527891195574,Complete,1.0.0
+GOOGL,Alphabet,2025,ST010,Mild Cash Flow Reduction,risk_resistance_score,20.0,93.33333333333333,18.666666666666664,Complete,1.0.0
+GOOGL,Alphabet,2025,ST010,Mild Cash Flow Reduction,operating_resilience_score,20.0,53.698902626289524,10.739780525257904,Complete,1.0.0
+GOOGL,Alphabet,2025,ST010,Mild Cash Flow Reduction,cash_flow_resilience_score,15.0,77.51849425381486,11.62777413807223,Complete,1.0.0
+GOOGL,Alphabet,2025,ST011,Moderate Cash Flow Reduction,financial_strength_score,25.0,78.98597727846621,19.746494319616552,Complete,1.0.0
+GOOGL,Alphabet,2025,ST011,Moderate Cash Flow Reduction,health_retention_score,20.0,95.0527847153383,19.010556943067662,Complete,1.0.0
+GOOGL,Alphabet,2025,ST011,Moderate Cash Flow Reduction,risk_resistance_score,20.0,93.33333333333333,18.666666666666664,Complete,1.0.0
+GOOGL,Alphabet,2025,ST011,Moderate Cash Flow Reduction,operating_resilience_score,20.0,53.698902626289524,10.739780525257904,Complete,1.0.0
+GOOGL,Alphabet,2025,ST011,Moderate Cash Flow Reduction,cash_flow_resilience_score,15.0,55.03698850762974,8.25554827614446,Complete,1.0.0
+GOOGL,Alphabet,2025,ST012,Severe Cash Flow Reduction,financial_strength_score,25.0,77.39005854267936,19.34751463566984,Complete,1.0.0
+GOOGL,Alphabet,2025,ST012,Severe Cash Flow Reduction,health_retention_score,20.0,93.13223469819901,18.626446939639802,Complete,1.0.0
+GOOGL,Alphabet,2025,ST012,Severe Cash Flow Reduction,risk_resistance_score,20.0,86.66666666666667,17.333333333333336,Complete,1.0.0
+GOOGL,Alphabet,2025,ST012,Severe Cash Flow Reduction,operating_resilience_score,20.0,53.698902626289524,10.739780525257904,Complete,1.0.0
+GOOGL,Alphabet,2025,ST012,Severe Cash Flow Reduction,cash_flow_resilience_score,15.0,32.5554827614446,4.88332241421669,Complete,1.0.0
+GOOGL,Alphabet,2025,ST013,Mild Combined Stress,financial_strength_score,25.0,73.45001980656926,18.362504951642315,Complete,1.0.0
+GOOGL,Alphabet,2025,ST013,Mild Combined Stress,health_retention_score,20.0,88.39073922447434,17.67814784489487,Complete,1.0.0
+GOOGL,Alphabet,2025,ST013,Mild Combined Stress,risk_resistance_score,20.0,64.44444444444444,12.88888888888889,Complete,1.0.0
+GOOGL,Alphabet,2025,ST013,Mild Combined Stress,operating_resilience_score,20.0,47.04980916055964,9.409961832111929,Complete,1.0.0
+GOOGL,Alphabet,2025,ST013,Mild Combined Stress,cash_flow_resilience_score,15.0,77.51849425381486,11.62777413807223,Complete,1.0.0
+GOOGL,Alphabet,2025,ST014,Moderate Combined Stress,financial_strength_score,25.0,66.59739209774695,16.649348024436737,Complete,1.0.0
+GOOGL,Alphabet,2025,ST014,Moderate Combined Stress,health_retention_score,20.0,80.14419510633721,16.02883902126744,Complete,1.0.0
+GOOGL,Alphabet,2025,ST014,Moderate Combined Stress,risk_resistance_score,20.0,60.0,12.0,Complete,1.0.0
+GOOGL,Alphabet,2025,ST014,Moderate Combined Stress,operating_resilience_score,20.0,38.232475004955994,7.646495000991199,Complete,1.0.0
+GOOGL,Alphabet,2025,ST014,Moderate Combined Stress,cash_flow_resilience_score,15.0,55.03698850762974,8.25554827614446,Complete,1.0.0
+GOOGL,Alphabet,2025,ST015,Severe Combined Stress,financial_strength_score,25.0,55.135445923062385,13.783861480765598,Complete,1.0.0
+GOOGL,Alphabet,2025,ST015,Severe Combined Stress,health_retention_score,20.0,66.35073530878259,13.270147061756518,Complete,1.0.0
+GOOGL,Alphabet,2025,ST015,Severe Combined Stress,risk_resistance_score,20.0,46.666666666666664,9.333333333333332,Complete,1.0.0
+GOOGL,Alphabet,2025,ST015,Severe Combined Stress,operating_resilience_score,20.0,20.03739424670055,4.00747884934011,Complete,1.0.0
+GOOGL,Alphabet,2025,ST015,Severe Combined Stress,cash_flow_resilience_score,15.0,32.5554827614446,4.88332241421669,Complete,1.0.0
+MSFT,Microsoft,2025,ST000,Historical Baseline,financial_strength_score,25.0,73.47100593533567,18.367751483833917,Complete,1.0.0
+MSFT,Microsoft,2025,ST000,Historical Baseline,health_retention_score,20.0,100.0,20.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST000,Historical Baseline,risk_resistance_score,20.0,100.0,20.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST000,Historical Baseline,operating_resilience_score,20.0,66.28810735818209,13.257621471636417,Complete,1.0.0
+MSFT,Microsoft,2025,ST000,Historical Baseline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST001,Mild Revenue Decline,financial_strength_score,25.0,70.31099675912165,17.577749189780413,Complete,1.0.0
+MSFT,Microsoft,2025,ST001,Mild Revenue Decline,health_retention_score,20.0,95.69897113019624,19.13979422603925,Complete,1.0.0
+MSFT,Microsoft,2025,ST001,Mild Revenue Decline,risk_resistance_score,20.0,84.44444444444444,16.88888888888889,Complete,1.0.0
+MSFT,Microsoft,2025,ST001,Mild Revenue Decline,operating_resilience_score,20.0,64.51379721913905,12.902759443827811,Complete,1.0.0
+MSFT,Microsoft,2025,ST001,Mild Revenue Decline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST002,Moderate Revenue Decline,financial_strength_score,25.0,66.92677360933561,16.731693402333903,Complete,1.0.0
+MSFT,Microsoft,2025,ST002,Moderate Revenue Decline,health_retention_score,20.0,91.09276885121206,18.218553770242412,Complete,1.0.0
+MSFT,Microsoft,2025,ST002,Moderate Revenue Decline,risk_resistance_score,20.0,77.77777777777779,15.555555555555557,Complete,1.0.0
+MSFT,Microsoft,2025,ST002,Moderate Revenue Decline,operating_resilience_score,20.0,62.542341509091216,12.508468301818244,Complete,1.0.0
+MSFT,Microsoft,2025,ST002,Moderate Revenue Decline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST003,Severe Revenue Decline,financial_strength_score,25.0,60.19338647763041,15.048346619407603,Complete,1.0.0
+MSFT,Microsoft,2025,ST003,Severe Revenue Decline,health_retention_score,20.0,81.92808266516543,16.385616533033087,Complete,1.0.0
+MSFT,Microsoft,2025,ST003,Severe Revenue Decline,risk_resistance_score,20.0,60.0,12.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST003,Severe Revenue Decline,operating_resilience_score,20.0,57.86013419772762,11.572026839545524,Complete,1.0.0
+MSFT,Microsoft,2025,ST003,Severe Revenue Decline,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST004,Mild Operating Expense Increase,financial_strength_score,25.0,73.03860353055708,18.25965088263927,Complete,1.0.0
+MSFT,Microsoft,2025,ST004,Mild Operating Expense Increase,health_retention_score,20.0,99.41146524499861,19.882293048999724,Complete,1.0.0
+MSFT,Microsoft,2025,ST004,Mild Operating Expense Increase,risk_resistance_score,20.0,100.0,20.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST004,Mild Operating Expense Increase,operating_resilience_score,20.0,64.6025127260912,12.920502545218241,Complete,1.0.0
+MSFT,Microsoft,2025,ST004,Mild Operating Expense Increase,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST005,Moderate Operating Expense Increase,financial_strength_score,25.0,72.61271794676365,18.153179486690913,Complete,1.0.0
+MSFT,Microsoft,2025,ST005,Moderate Operating Expense Increase,health_retention_score,20.0,98.83180041208716,19.76636008241743,Complete,1.0.0
+MSFT,Microsoft,2025,ST005,Moderate Operating Expense Increase,risk_resistance_score,20.0,100.0,20.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST005,Moderate Operating Expense Increase,operating_resilience_score,20.0,62.91691809400031,12.583383618800063,Complete,1.0.0
+MSFT,Microsoft,2025,ST005,Moderate Operating Expense Increase,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST006,Severe Operating Expense Increase,financial_strength_score,25.0,72.19404349787386,18.048510874468466,Complete,1.0.0
+MSFT,Microsoft,2025,ST006,Severe Operating Expense Increase,health_retention_score,20.0,98.26195051884045,19.652390103768088,Complete,1.0.0
+MSFT,Microsoft,2025,ST006,Severe Operating Expense Increase,risk_resistance_score,20.0,100.0,20.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST006,Severe Operating Expense Increase,operating_resilience_score,20.0,61.231323461909405,12.24626469238188,Complete,1.0.0
+MSFT,Microsoft,2025,ST006,Severe Operating Expense Increase,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST007,Mild Gross Margin Compression,financial_strength_score,25.0,72.7295709153144,18.1823927288286,Complete,1.0.0
+MSFT,Microsoft,2025,ST007,Mild Gross Margin Compression,health_retention_score,20.0,98.99084678291483,19.798169356582967,Complete,1.0.0
+MSFT,Microsoft,2025,ST007,Mild Gross Margin Compression,risk_resistance_score,20.0,100.0,20.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST007,Mild Gross Margin Compression,operating_resilience_score,20.0,65.27912787160976,13.055825574321952,Complete,1.0.0
+MSFT,Microsoft,2025,ST007,Mild Gross Margin Compression,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST008,Moderate Gross Margin Compression,financial_strength_score,25.0,71.54687788115604,17.88671947028901,Complete,1.0.0
+MSFT,Microsoft,2025,ST008,Moderate Gross Margin Compression,health_retention_score,20.0,97.38110560800934,19.476221121601867,Complete,1.0.0
+MSFT,Microsoft,2025,ST008,Moderate Gross Margin Compression,risk_resistance_score,20.0,93.33333333333333,18.666666666666664,Complete,1.0.0
+MSFT,Microsoft,2025,ST008,Moderate Gross Margin Compression,operating_resilience_score,20.0,63.64709232353837,12.729418464707674,Complete,1.0.0
+MSFT,Microsoft,2025,ST008,Moderate Gross Margin Compression,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST009,Severe Gross Margin Compression,financial_strength_score,25.0,69.27372959196748,17.31843239799187,Complete,1.0.0
+MSFT,Microsoft,2025,ST009,Severe Gross Margin Compression,health_retention_score,20.0,94.28716635911812,18.857433271823623,Complete,1.0.0
+MSFT,Microsoft,2025,ST009,Severe Gross Margin Compression,risk_resistance_score,20.0,80.0,16.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST009,Severe Gross Margin Compression,operating_resilience_score,20.0,60.557106358533574,12.111421271706716,Complete,1.0.0
+MSFT,Microsoft,2025,ST009,Severe Gross Margin Compression,cash_flow_resilience_score,15.0,100.0,15.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST010,Mild Cash Flow Reduction,financial_strength_score,25.0,70.88353640299366,17.720884100748414,Complete,1.0.0
+MSFT,Microsoft,2025,ST010,Mild Cash Flow Reduction,health_retention_score,20.0,96.47824403735626,19.295648807471252,Complete,1.0.0
+MSFT,Microsoft,2025,ST010,Mild Cash Flow Reduction,risk_resistance_score,20.0,86.66666666666667,17.333333333333336,Complete,1.0.0
+MSFT,Microsoft,2025,ST010,Mild Cash Flow Reduction,operating_resilience_score,20.0,66.28810735818209,13.257621471636417,Complete,1.0.0
+MSFT,Microsoft,2025,ST010,Mild Cash Flow Reduction,cash_flow_resilience_score,15.0,80.98588205722585,12.147882308583878,Complete,1.0.0
+MSFT,Microsoft,2025,ST011,Moderate Cash Flow Reduction,financial_strength_score,25.0,69.63037584447405,17.40759396111851,Complete,1.0.0
+MSFT,Microsoft,2025,ST011,Moderate Cash Flow Reduction,health_retention_score,20.0,94.77259084455453,18.954518168910905,Complete,1.0.0
+MSFT,Microsoft,2025,ST011,Moderate Cash Flow Reduction,risk_resistance_score,20.0,86.66666666666667,17.333333333333336,Complete,1.0.0
+MSFT,Microsoft,2025,ST011,Moderate Cash Flow Reduction,operating_resilience_score,20.0,66.28810735818209,13.257621471636417,Complete,1.0.0
+MSFT,Microsoft,2025,ST011,Moderate Cash Flow Reduction,cash_flow_resilience_score,15.0,61.97176411445169,9.295764617167753,Complete,1.0.0
+MSFT,Microsoft,2025,ST012,Severe Cash Flow Reduction,financial_strength_score,25.0,68.23123908229412,17.05780977057353,Complete,1.0.0
+MSFT,Microsoft,2025,ST012,Severe Cash Flow Reduction,health_retention_score,20.0,92.86825219508599,18.573650439017197,Complete,1.0.0
+MSFT,Microsoft,2025,ST012,Severe Cash Flow Reduction,risk_resistance_score,20.0,86.66666666666667,17.333333333333336,Complete,1.0.0
+MSFT,Microsoft,2025,ST012,Severe Cash Flow Reduction,operating_resilience_score,20.0,66.28810735818209,13.257621471636417,Complete,1.0.0
+MSFT,Microsoft,2025,ST012,Severe Cash Flow Reduction,cash_flow_resilience_score,15.0,42.95764617167754,6.443646925751631,Complete,1.0.0
+MSFT,Microsoft,2025,ST013,Mild Combined Stress,financial_strength_score,25.0,66.54549602725633,16.636374006814084,Complete,1.0.0
+MSFT,Microsoft,2025,ST013,Mild Combined Stress,health_retention_score,20.0,90.57381912781389,18.114763825562775,Complete,1.0.0
+MSFT,Microsoft,2025,ST013,Mild Combined Stress,risk_resistance_score,20.0,71.11111111111111,14.222222222222221,Complete,1.0.0
+MSFT,Microsoft,2025,ST013,Mild Combined Stress,operating_resilience_score,20.0,61.62429922651603,12.324859845303205,Complete,1.0.0
+MSFT,Microsoft,2025,ST013,Mild Combined Stress,cash_flow_resilience_score,15.0,80.98588205722585,12.147882308583878,Complete,1.0.0
+MSFT,Microsoft,2025,ST014,Moderate Combined Stress,financial_strength_score,25.0,60.69708106852489,15.174270267131222,Complete,1.0.0
+MSFT,Microsoft,2025,ST014,Moderate Combined Stress,health_retention_score,20.0,82.61365186961841,16.522730373923682,Complete,1.0.0
+MSFT,Microsoft,2025,ST014,Moderate Combined Stress,risk_resistance_score,20.0,60.0,12.0,Complete,1.0.0
+MSFT,Microsoft,2025,ST014,Moderate Combined Stress,operating_resilience_score,20.0,55.56866839543579,11.113733679087158,Complete,1.0.0
+MSFT,Microsoft,2025,ST014,Moderate Combined Stress,cash_flow_resilience_score,15.0,61.97176411445169,9.295764617167753,Complete,1.0.0
+MSFT,Microsoft,2025,ST015,Severe Combined Stress,financial_strength_score,25.0,50.595997227791685,12.648999306947921,Complete,1.0.0
+MSFT,Microsoft,2025,ST015,Severe Combined Stress,health_retention_score,20.0,68.86525723129876,13.773051446259752,Complete,1.0.0
+MSFT,Microsoft,2025,ST015,Severe Combined Stress,risk_resistance_score,20.0,46.666666666666664,9.333333333333332,Complete,1.0.0
+MSFT,Microsoft,2025,ST015,Severe Combined Stress,operating_resilience_score,20.0,43.300840390392025,8.660168078078405,Complete,1.0.0
+MSFT,Microsoft,2025,ST015,Severe Combined Stress,cash_flow_resilience_score,15.0,42.95764617167754,6.443646925751631,Complete,1.0.0

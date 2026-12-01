@@ -1,0 +1,20 @@
+validation_category,PASS,FAIL,WARNING,total_checks
+Break-even Analysis,192,0,0,192
+Data Quality Propagation,720,0,0,720
+Early Warning Rules,1632,0,0,1632
+Financial Health Scores,96,0,0,96
+Financial Identities,192,0,0,192
+Financial KPIs,1440,0,0,1440
+Financial Resilience,96,0,0,96
+Financial Simulation,960,0,0,960
+Fixed Financial Metrics,576,0,0,576
+Health Category Scores,288,0,0,288
+Health Normalization,576,0,0,576
+Management Recommendations,1154,0,0,1154
+Management Summary,48,0,0,48
+Peer Rankings,48,0,0,48
+Report Structure,54,0,0,54
+Resilience Dimensions,240,0,0,240
+Risk Profiles,288,0,0,288
+Source Data Quality,0,0,5,5
+Upstream Validation,14,0,0,14

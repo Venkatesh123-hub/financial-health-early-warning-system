@@ -1,0 +1,6 @@
+dimension,weight_pct,calculation_method,model_status,resilience_model_version
+financial_strength_score,25.0,Existing stressed financial health score.,Illustrative analytical model,1.0.0
+health_retention_score,20.0,"Stressed health score divided by baseline health score, multiplied by 100 and clipped to the 0-100 range.",Illustrative analytical model,1.0.0
+risk_resistance_score,20.0,100 multiplied by one minus the ratio of triggered severity-weighted warning burden to maximum configured burden.,Illustrative analytical model,1.0.0
+operating_resilience_score,20.0,Operating margin of safety percentage clipped to the 0-100 range.,Illustrative analytical model,1.0.0
+cash_flow_resilience_score,15.0,"Stressed free cash flow divided by baseline free cash flow, multiplied by 100 and clipped to the 0-100 range.",Illustrative analytical model,1.0.0

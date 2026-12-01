@@ -1,0 +1,49 @@
+ticker,company_name,fiscal_year,scenario_id,scenario_name,scenario_group,stress_severity,total_impact_kpis,favorable_kpis,adverse_kpis,unchanged_kpis,context_dependent_kpis,unavailable_kpis,financial_data_status,source_warning_count,stress_model_version
+AAPL,Apple,2025,ST000,Historical Baseline,Baseline,Baseline,20,0,0,20,0,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST001,Mild Revenue Decline,Revenue Stress,Mild,20,2,8,8,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST002,Moderate Revenue Decline,Revenue Stress,Moderate,20,2,8,8,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST003,Severe Revenue Decline,Revenue Stress,Severe,20,2,8,8,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST004,Mild Operating Expense Increase,Operating Expense Stress,Mild,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST005,Moderate Operating Expense Increase,Operating Expense Stress,Moderate,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST006,Severe Operating Expense Increase,Operating Expense Stress,Severe,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST007,Mild Gross Margin Compression,Gross Margin Stress,Mild,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST008,Moderate Gross Margin Compression,Gross Margin Stress,Moderate,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST009,Severe Gross Margin Compression,Gross Margin Stress,Severe,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST010,Mild Cash Flow Reduction,Cash Flow Stress,Mild,20,0,5,14,1,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST011,Moderate Cash Flow Reduction,Cash Flow Stress,Moderate,20,0,5,14,1,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST012,Severe Cash Flow Reduction,Cash Flow Stress,Severe,20,0,5,14,1,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST013,Mild Combined Stress,Combined Stress,Mild,20,0,14,4,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST014,Moderate Combined Stress,Combined Stress,Moderate,20,0,14,4,2,0,Conditional Pass,1,1.0.0
+AAPL,Apple,2025,ST015,Severe Combined Stress,Combined Stress,Severe,20,0,14,4,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST000,Historical Baseline,Baseline,Baseline,20,0,0,20,0,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST001,Mild Revenue Decline,Revenue Stress,Mild,20,2,8,8,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST002,Moderate Revenue Decline,Revenue Stress,Moderate,20,2,8,8,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST003,Severe Revenue Decline,Revenue Stress,Severe,20,2,8,8,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST004,Mild Operating Expense Increase,Operating Expense Stress,Mild,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST005,Moderate Operating Expense Increase,Operating Expense Stress,Moderate,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST006,Severe Operating Expense Increase,Operating Expense Stress,Severe,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST007,Mild Gross Margin Compression,Gross Margin Stress,Mild,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST008,Moderate Gross Margin Compression,Gross Margin Stress,Moderate,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST009,Severe Gross Margin Compression,Gross Margin Stress,Severe,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST010,Mild Cash Flow Reduction,Cash Flow Stress,Mild,20,0,5,14,1,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST011,Moderate Cash Flow Reduction,Cash Flow Stress,Moderate,20,0,5,14,1,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST012,Severe Cash Flow Reduction,Cash Flow Stress,Severe,20,0,5,14,1,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST013,Mild Combined Stress,Combined Stress,Mild,20,0,14,4,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST014,Moderate Combined Stress,Combined Stress,Moderate,20,0,14,4,2,0,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,ST015,Severe Combined Stress,Combined Stress,Severe,20,0,14,4,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST000,Historical Baseline,Baseline,Baseline,20,0,0,20,0,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST001,Mild Revenue Decline,Revenue Stress,Mild,20,2,8,8,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST002,Moderate Revenue Decline,Revenue Stress,Moderate,20,2,8,8,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST003,Severe Revenue Decline,Revenue Stress,Severe,20,2,8,8,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST004,Mild Operating Expense Increase,Operating Expense Stress,Mild,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST005,Moderate Operating Expense Increase,Operating Expense Stress,Moderate,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST006,Severe Operating Expense Increase,Operating Expense Stress,Severe,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST007,Mild Gross Margin Compression,Gross Margin Stress,Mild,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST008,Moderate Gross Margin Compression,Gross Margin Stress,Moderate,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST009,Severe Gross Margin Compression,Gross Margin Stress,Severe,20,0,6,12,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST010,Mild Cash Flow Reduction,Cash Flow Stress,Mild,20,0,5,14,1,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST011,Moderate Cash Flow Reduction,Cash Flow Stress,Moderate,20,0,5,14,1,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST012,Severe Cash Flow Reduction,Cash Flow Stress,Severe,20,0,5,14,1,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST013,Mild Combined Stress,Combined Stress,Mild,20,0,14,4,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST014,Moderate Combined Stress,Combined Stress,Moderate,20,0,14,4,2,0,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,ST015,Severe Combined Stress,Combined Stress,Severe,20,0,14,4,2,0,Conditional Pass,1,1.0.0

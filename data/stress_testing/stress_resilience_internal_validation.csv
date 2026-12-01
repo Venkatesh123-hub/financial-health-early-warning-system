@@ -1,0 +1,442 @@
+ticker,scenario_id,check_name,status,resilience_model_version
+AAPL,ST000,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST000,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST000,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST000,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST000,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST000,Composite score reconciliation,PASS,1.0.0
+AAPL,ST000,Complete dimension coverage,PASS,1.0.0
+AAPL,ST000,Resilience classification,PASS,1.0.0
+AAPL,ST001,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST001,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST001,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST001,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST001,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST001,Composite score reconciliation,PASS,1.0.0
+AAPL,ST001,Complete dimension coverage,PASS,1.0.0
+AAPL,ST001,Resilience classification,PASS,1.0.0
+AAPL,ST002,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST002,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST002,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST002,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST002,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST002,Composite score reconciliation,PASS,1.0.0
+AAPL,ST002,Complete dimension coverage,PASS,1.0.0
+AAPL,ST002,Resilience classification,PASS,1.0.0
+AAPL,ST003,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST003,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST003,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST003,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST003,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST003,Composite score reconciliation,PASS,1.0.0
+AAPL,ST003,Complete dimension coverage,PASS,1.0.0
+AAPL,ST003,Resilience classification,PASS,1.0.0
+AAPL,ST004,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST004,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST004,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST004,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST004,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST004,Composite score reconciliation,PASS,1.0.0
+AAPL,ST004,Complete dimension coverage,PASS,1.0.0
+AAPL,ST004,Resilience classification,PASS,1.0.0
+AAPL,ST005,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST005,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST005,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST005,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST005,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST005,Composite score reconciliation,PASS,1.0.0
+AAPL,ST005,Complete dimension coverage,PASS,1.0.0
+AAPL,ST005,Resilience classification,PASS,1.0.0
+AAPL,ST006,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST006,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST006,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST006,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST006,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST006,Composite score reconciliation,PASS,1.0.0
+AAPL,ST006,Complete dimension coverage,PASS,1.0.0
+AAPL,ST006,Resilience classification,PASS,1.0.0
+AAPL,ST007,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST007,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST007,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST007,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST007,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST007,Composite score reconciliation,PASS,1.0.0
+AAPL,ST007,Complete dimension coverage,PASS,1.0.0
+AAPL,ST007,Resilience classification,PASS,1.0.0
+AAPL,ST008,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST008,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST008,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST008,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST008,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST008,Composite score reconciliation,PASS,1.0.0
+AAPL,ST008,Complete dimension coverage,PASS,1.0.0
+AAPL,ST008,Resilience classification,PASS,1.0.0
+AAPL,ST009,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST009,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST009,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST009,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST009,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST009,Composite score reconciliation,PASS,1.0.0
+AAPL,ST009,Complete dimension coverage,PASS,1.0.0
+AAPL,ST009,Resilience classification,PASS,1.0.0
+AAPL,ST010,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST010,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST010,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST010,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST010,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST010,Composite score reconciliation,PASS,1.0.0
+AAPL,ST010,Complete dimension coverage,PASS,1.0.0
+AAPL,ST010,Resilience classification,PASS,1.0.0
+AAPL,ST011,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST011,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST011,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST011,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST011,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST011,Composite score reconciliation,PASS,1.0.0
+AAPL,ST011,Complete dimension coverage,PASS,1.0.0
+AAPL,ST011,Resilience classification,PASS,1.0.0
+AAPL,ST012,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST012,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST012,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST012,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST012,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST012,Composite score reconciliation,PASS,1.0.0
+AAPL,ST012,Complete dimension coverage,PASS,1.0.0
+AAPL,ST012,Resilience classification,PASS,1.0.0
+AAPL,ST013,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST013,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST013,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST013,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST013,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST013,Composite score reconciliation,PASS,1.0.0
+AAPL,ST013,Complete dimension coverage,PASS,1.0.0
+AAPL,ST013,Resilience classification,PASS,1.0.0
+AAPL,ST014,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST014,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST014,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST014,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST014,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST014,Composite score reconciliation,PASS,1.0.0
+AAPL,ST014,Complete dimension coverage,PASS,1.0.0
+AAPL,ST014,Resilience classification,PASS,1.0.0
+AAPL,ST015,financial_strength_score: valid range,PASS,1.0.0
+AAPL,ST015,health_retention_score: valid range,PASS,1.0.0
+AAPL,ST015,risk_resistance_score: valid range,PASS,1.0.0
+AAPL,ST015,operating_resilience_score: valid range,PASS,1.0.0
+AAPL,ST015,cash_flow_resilience_score: valid range,PASS,1.0.0
+AAPL,ST015,Composite score reconciliation,PASS,1.0.0
+AAPL,ST015,Complete dimension coverage,PASS,1.0.0
+AAPL,ST015,Resilience classification,PASS,1.0.0
+GOOGL,ST000,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST000,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST000,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST000,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST000,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST000,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST000,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST000,Resilience classification,PASS,1.0.0
+GOOGL,ST001,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST001,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST001,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST001,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST001,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST001,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST001,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST001,Resilience classification,PASS,1.0.0
+GOOGL,ST002,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST002,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST002,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST002,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST002,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST002,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST002,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST002,Resilience classification,PASS,1.0.0
+GOOGL,ST003,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST003,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST003,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST003,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST003,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST003,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST003,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST003,Resilience classification,PASS,1.0.0
+GOOGL,ST004,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST004,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST004,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST004,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST004,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST004,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST004,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST004,Resilience classification,PASS,1.0.0
+GOOGL,ST005,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST005,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST005,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST005,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST005,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST005,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST005,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST005,Resilience classification,PASS,1.0.0
+GOOGL,ST006,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST006,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST006,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST006,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST006,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST006,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST006,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST006,Resilience classification,PASS,1.0.0
+GOOGL,ST007,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST007,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST007,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST007,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST007,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST007,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST007,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST007,Resilience classification,PASS,1.0.0
+GOOGL,ST008,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST008,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST008,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST008,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST008,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST008,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST008,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST008,Resilience classification,PASS,1.0.0
+GOOGL,ST009,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST009,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST009,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST009,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST009,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST009,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST009,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST009,Resilience classification,PASS,1.0.0
+GOOGL,ST010,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST010,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST010,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST010,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST010,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST010,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST010,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST010,Resilience classification,PASS,1.0.0
+GOOGL,ST011,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST011,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST011,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST011,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST011,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST011,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST011,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST011,Resilience classification,PASS,1.0.0
+GOOGL,ST012,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST012,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST012,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST012,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST012,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST012,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST012,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST012,Resilience classification,PASS,1.0.0
+GOOGL,ST013,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST013,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST013,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST013,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST013,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST013,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST013,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST013,Resilience classification,PASS,1.0.0
+GOOGL,ST014,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST014,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST014,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST014,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST014,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST014,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST014,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST014,Resilience classification,PASS,1.0.0
+GOOGL,ST015,financial_strength_score: valid range,PASS,1.0.0
+GOOGL,ST015,health_retention_score: valid range,PASS,1.0.0
+GOOGL,ST015,risk_resistance_score: valid range,PASS,1.0.0
+GOOGL,ST015,operating_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST015,cash_flow_resilience_score: valid range,PASS,1.0.0
+GOOGL,ST015,Composite score reconciliation,PASS,1.0.0
+GOOGL,ST015,Complete dimension coverage,PASS,1.0.0
+GOOGL,ST015,Resilience classification,PASS,1.0.0
+MSFT,ST000,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST000,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST000,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST000,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST000,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST000,Composite score reconciliation,PASS,1.0.0
+MSFT,ST000,Complete dimension coverage,PASS,1.0.0
+MSFT,ST000,Resilience classification,PASS,1.0.0
+MSFT,ST001,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST001,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST001,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST001,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST001,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST001,Composite score reconciliation,PASS,1.0.0
+MSFT,ST001,Complete dimension coverage,PASS,1.0.0
+MSFT,ST001,Resilience classification,PASS,1.0.0
+MSFT,ST002,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST002,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST002,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST002,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST002,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST002,Composite score reconciliation,PASS,1.0.0
+MSFT,ST002,Complete dimension coverage,PASS,1.0.0
+MSFT,ST002,Resilience classification,PASS,1.0.0
+MSFT,ST003,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST003,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST003,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST003,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST003,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST003,Composite score reconciliation,PASS,1.0.0
+MSFT,ST003,Complete dimension coverage,PASS,1.0.0
+MSFT,ST003,Resilience classification,PASS,1.0.0
+MSFT,ST004,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST004,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST004,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST004,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST004,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST004,Composite score reconciliation,PASS,1.0.0
+MSFT,ST004,Complete dimension coverage,PASS,1.0.0
+MSFT,ST004,Resilience classification,PASS,1.0.0
+MSFT,ST005,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST005,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST005,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST005,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST005,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST005,Composite score reconciliation,PASS,1.0.0
+MSFT,ST005,Complete dimension coverage,PASS,1.0.0
+MSFT,ST005,Resilience classification,PASS,1.0.0
+MSFT,ST006,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST006,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST006,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST006,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST006,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST006,Composite score reconciliation,PASS,1.0.0
+MSFT,ST006,Complete dimension coverage,PASS,1.0.0
+MSFT,ST006,Resilience classification,PASS,1.0.0
+MSFT,ST007,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST007,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST007,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST007,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST007,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST007,Composite score reconciliation,PASS,1.0.0
+MSFT,ST007,Complete dimension coverage,PASS,1.0.0
+MSFT,ST007,Resilience classification,PASS,1.0.0
+MSFT,ST008,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST008,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST008,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST008,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST008,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST008,Composite score reconciliation,PASS,1.0.0
+MSFT,ST008,Complete dimension coverage,PASS,1.0.0
+MSFT,ST008,Resilience classification,PASS,1.0.0
+MSFT,ST009,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST009,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST009,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST009,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST009,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST009,Composite score reconciliation,PASS,1.0.0
+MSFT,ST009,Complete dimension coverage,PASS,1.0.0
+MSFT,ST009,Resilience classification,PASS,1.0.0
+MSFT,ST010,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST010,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST010,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST010,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST010,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST010,Composite score reconciliation,PASS,1.0.0
+MSFT,ST010,Complete dimension coverage,PASS,1.0.0
+MSFT,ST010,Resilience classification,PASS,1.0.0
+MSFT,ST011,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST011,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST011,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST011,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST011,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST011,Composite score reconciliation,PASS,1.0.0
+MSFT,ST011,Complete dimension coverage,PASS,1.0.0
+MSFT,ST011,Resilience classification,PASS,1.0.0
+MSFT,ST012,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST012,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST012,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST012,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST012,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST012,Composite score reconciliation,PASS,1.0.0
+MSFT,ST012,Complete dimension coverage,PASS,1.0.0
+MSFT,ST012,Resilience classification,PASS,1.0.0
+MSFT,ST013,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST013,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST013,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST013,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST013,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST013,Composite score reconciliation,PASS,1.0.0
+MSFT,ST013,Complete dimension coverage,PASS,1.0.0
+MSFT,ST013,Resilience classification,PASS,1.0.0
+MSFT,ST014,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST014,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST014,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST014,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST014,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST014,Composite score reconciliation,PASS,1.0.0
+MSFT,ST014,Complete dimension coverage,PASS,1.0.0
+MSFT,ST014,Resilience classification,PASS,1.0.0
+MSFT,ST015,financial_strength_score: valid range,PASS,1.0.0
+MSFT,ST015,health_retention_score: valid range,PASS,1.0.0
+MSFT,ST015,risk_resistance_score: valid range,PASS,1.0.0
+MSFT,ST015,operating_resilience_score: valid range,PASS,1.0.0
+MSFT,ST015,cash_flow_resilience_score: valid range,PASS,1.0.0
+MSFT,ST015,Composite score reconciliation,PASS,1.0.0
+MSFT,ST015,Complete dimension coverage,PASS,1.0.0
+MSFT,ST015,Resilience classification,PASS,1.0.0
+AAPL,ST000,Baseline resilience impact,PASS,1.0.0
+AAPL,ST000,Baseline health retention,PASS,1.0.0
+AAPL,ST000,Baseline free cash flow retention,PASS,1.0.0
+GOOGL,ST000,Baseline resilience impact,PASS,1.0.0
+GOOGL,ST000,Baseline health retention,PASS,1.0.0
+GOOGL,ST000,Baseline free cash flow retention,PASS,1.0.0
+MSFT,ST000,Baseline resilience impact,PASS,1.0.0
+MSFT,ST000,Baseline health retention,PASS,1.0.0
+MSFT,ST000,Baseline free cash flow retention,PASS,1.0.0
+MSFT,ST000,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST000,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST000,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST001,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST001,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST001,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST002,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST002,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST002,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST003,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST003,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST003,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST004,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST004,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST004,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST005,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST005,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST005,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST006,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST006,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST006,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST007,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST007,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST007,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST008,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST008,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST008,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST009,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST009,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST009,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST010,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST010,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST010,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST011,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST011,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST011,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST012,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST012,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST012,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST013,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST013,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST013,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST014,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST014,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST014,Peer rank reconciliation,PASS,1.0.0
+MSFT,ST015,Peer rank reconciliation,PASS,1.0.0
+AAPL,ST015,Peer rank reconciliation,PASS,1.0.0
+GOOGL,ST015,Peer rank reconciliation,PASS,1.0.0

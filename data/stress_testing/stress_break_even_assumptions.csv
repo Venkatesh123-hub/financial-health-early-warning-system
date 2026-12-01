@@ -1,0 +1,13 @@
+assumption_id,assumption_name,description,break_even_model_version
+BE001,Variable cost of revenue,100% under the base cost allocation.,1.0.0
+BE002,Fixed operating expenses,100% under the base cost allocation.,1.0.0
+BE003,Cost behavior,Variable cost ratios remain constant within each modeled revenue range.,1.0.0
+BE004,Break-even definition,Revenue at which modeled operating income equals zero.,1.0.0
+BE005,Revenue tolerance,Additional decline measured from each scenario's own revenue level.,1.0.0
+BE006,Operating leverage,Reported only when operating income is positive.,1.0.0
+BE007,Missing values,Unavailable break-even metrics are not replaced with zero.,1.0.0
+BE008,Nonpositive contribution margin,No unique positive operating break-even revenue is reported.,1.0.0
+BE009,Cost structure sensitivity,Three illustrative fixed-variable cost allocations are compared.,1.0.0
+BE010,Source limitation,Public financial statements do not establish actual fixed-variable cost behavior.,1.0.0
+BE011,Cash flow limitation,Operating break-even is not cash flow or net income break-even.,1.0.0
+BE012,Interpretation,"Results are hypothetical financial sensitivities, not forecasts.",1.0.0

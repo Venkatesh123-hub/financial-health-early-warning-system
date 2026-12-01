@@ -1,0 +1,4 @@
+ticker,company_name,fiscal_year,stress_scenarios,scenarios_requiring_immediate_review,scenarios_with_priority_actions,total_stress_action_observations,maximum_actions_in_one_scenario,severe_stress_action_count,severe_stress_immediate_actions,severe_stress_review_status,financial_data_status,source_warning_count,recommendation_model_version
+AAPL,Apple,2025,15,2,15,62,7,7,3,P1 - Immediate Review,Conditional Pass,1,1.0.0
+GOOGL,Alphabet,2025,15,3,6,48,5,5,5,P1 - Immediate Review,Conditional Pass,1,1.0.0
+MSFT,Microsoft,2025,15,2,7,32,5,5,3,P1 - Immediate Review,Conditional Pass,1,1.0.0

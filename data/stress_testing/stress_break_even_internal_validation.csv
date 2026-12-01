@@ -1,0 +1,337 @@
+ticker,scenario_id,check_name,status,break_even_model_version
+AAPL,ST000,Operating income reconciliation,PASS,1.0.0
+AAPL,ST000,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST000,Break-even operating income,PASS,1.0.0
+AAPL,ST000,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST000,Margin of safety percentage,PASS,1.0.0
+AAPL,ST000,Operating income sign consistency,PASS,1.0.0
+AAPL,ST001,Operating income reconciliation,PASS,1.0.0
+AAPL,ST001,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST001,Break-even operating income,PASS,1.0.0
+AAPL,ST001,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST001,Margin of safety percentage,PASS,1.0.0
+AAPL,ST001,Operating income sign consistency,PASS,1.0.0
+AAPL,ST002,Operating income reconciliation,PASS,1.0.0
+AAPL,ST002,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST002,Break-even operating income,PASS,1.0.0
+AAPL,ST002,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST002,Margin of safety percentage,PASS,1.0.0
+AAPL,ST002,Operating income sign consistency,PASS,1.0.0
+AAPL,ST003,Operating income reconciliation,PASS,1.0.0
+AAPL,ST003,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST003,Break-even operating income,PASS,1.0.0
+AAPL,ST003,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST003,Margin of safety percentage,PASS,1.0.0
+AAPL,ST003,Operating income sign consistency,PASS,1.0.0
+AAPL,ST004,Operating income reconciliation,PASS,1.0.0
+AAPL,ST004,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST004,Break-even operating income,PASS,1.0.0
+AAPL,ST004,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST004,Margin of safety percentage,PASS,1.0.0
+AAPL,ST004,Operating income sign consistency,PASS,1.0.0
+AAPL,ST005,Operating income reconciliation,PASS,1.0.0
+AAPL,ST005,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST005,Break-even operating income,PASS,1.0.0
+AAPL,ST005,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST005,Margin of safety percentage,PASS,1.0.0
+AAPL,ST005,Operating income sign consistency,PASS,1.0.0
+AAPL,ST006,Operating income reconciliation,PASS,1.0.0
+AAPL,ST006,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST006,Break-even operating income,PASS,1.0.0
+AAPL,ST006,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST006,Margin of safety percentage,PASS,1.0.0
+AAPL,ST006,Operating income sign consistency,PASS,1.0.0
+AAPL,ST007,Operating income reconciliation,PASS,1.0.0
+AAPL,ST007,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST007,Break-even operating income,PASS,1.0.0
+AAPL,ST007,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST007,Margin of safety percentage,PASS,1.0.0
+AAPL,ST007,Operating income sign consistency,PASS,1.0.0
+AAPL,ST008,Operating income reconciliation,PASS,1.0.0
+AAPL,ST008,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST008,Break-even operating income,PASS,1.0.0
+AAPL,ST008,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST008,Margin of safety percentage,PASS,1.0.0
+AAPL,ST008,Operating income sign consistency,PASS,1.0.0
+AAPL,ST009,Operating income reconciliation,PASS,1.0.0
+AAPL,ST009,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST009,Break-even operating income,PASS,1.0.0
+AAPL,ST009,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST009,Margin of safety percentage,PASS,1.0.0
+AAPL,ST009,Operating income sign consistency,PASS,1.0.0
+AAPL,ST010,Operating income reconciliation,PASS,1.0.0
+AAPL,ST010,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST010,Break-even operating income,PASS,1.0.0
+AAPL,ST010,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST010,Margin of safety percentage,PASS,1.0.0
+AAPL,ST010,Operating income sign consistency,PASS,1.0.0
+AAPL,ST011,Operating income reconciliation,PASS,1.0.0
+AAPL,ST011,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST011,Break-even operating income,PASS,1.0.0
+AAPL,ST011,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST011,Margin of safety percentage,PASS,1.0.0
+AAPL,ST011,Operating income sign consistency,PASS,1.0.0
+AAPL,ST012,Operating income reconciliation,PASS,1.0.0
+AAPL,ST012,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST012,Break-even operating income,PASS,1.0.0
+AAPL,ST012,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST012,Margin of safety percentage,PASS,1.0.0
+AAPL,ST012,Operating income sign consistency,PASS,1.0.0
+AAPL,ST013,Operating income reconciliation,PASS,1.0.0
+AAPL,ST013,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST013,Break-even operating income,PASS,1.0.0
+AAPL,ST013,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST013,Margin of safety percentage,PASS,1.0.0
+AAPL,ST013,Operating income sign consistency,PASS,1.0.0
+AAPL,ST014,Operating income reconciliation,PASS,1.0.0
+AAPL,ST014,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST014,Break-even operating income,PASS,1.0.0
+AAPL,ST014,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST014,Margin of safety percentage,PASS,1.0.0
+AAPL,ST014,Operating income sign consistency,PASS,1.0.0
+AAPL,ST015,Operating income reconciliation,PASS,1.0.0
+AAPL,ST015,Cost allocation reconciliation,PASS,1.0.0
+AAPL,ST015,Break-even operating income,PASS,1.0.0
+AAPL,ST015,Margin of safety reconciliation,PASS,1.0.0
+AAPL,ST015,Margin of safety percentage,PASS,1.0.0
+AAPL,ST015,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST000,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST000,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST000,Break-even operating income,PASS,1.0.0
+GOOGL,ST000,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST000,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST000,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST001,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST001,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST001,Break-even operating income,PASS,1.0.0
+GOOGL,ST001,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST001,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST001,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST002,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST002,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST002,Break-even operating income,PASS,1.0.0
+GOOGL,ST002,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST002,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST002,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST003,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST003,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST003,Break-even operating income,PASS,1.0.0
+GOOGL,ST003,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST003,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST003,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST004,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST004,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST004,Break-even operating income,PASS,1.0.0
+GOOGL,ST004,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST004,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST004,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST005,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST005,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST005,Break-even operating income,PASS,1.0.0
+GOOGL,ST005,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST005,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST005,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST006,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST006,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST006,Break-even operating income,PASS,1.0.0
+GOOGL,ST006,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST006,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST006,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST007,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST007,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST007,Break-even operating income,PASS,1.0.0
+GOOGL,ST007,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST007,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST007,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST008,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST008,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST008,Break-even operating income,PASS,1.0.0
+GOOGL,ST008,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST008,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST008,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST009,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST009,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST009,Break-even operating income,PASS,1.0.0
+GOOGL,ST009,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST009,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST009,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST010,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST010,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST010,Break-even operating income,PASS,1.0.0
+GOOGL,ST010,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST010,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST010,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST011,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST011,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST011,Break-even operating income,PASS,1.0.0
+GOOGL,ST011,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST011,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST011,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST012,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST012,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST012,Break-even operating income,PASS,1.0.0
+GOOGL,ST012,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST012,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST012,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST013,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST013,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST013,Break-even operating income,PASS,1.0.0
+GOOGL,ST013,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST013,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST013,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST014,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST014,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST014,Break-even operating income,PASS,1.0.0
+GOOGL,ST014,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST014,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST014,Operating income sign consistency,PASS,1.0.0
+GOOGL,ST015,Operating income reconciliation,PASS,1.0.0
+GOOGL,ST015,Cost allocation reconciliation,PASS,1.0.0
+GOOGL,ST015,Break-even operating income,PASS,1.0.0
+GOOGL,ST015,Margin of safety reconciliation,PASS,1.0.0
+GOOGL,ST015,Margin of safety percentage,PASS,1.0.0
+GOOGL,ST015,Operating income sign consistency,PASS,1.0.0
+MSFT,ST000,Operating income reconciliation,PASS,1.0.0
+MSFT,ST000,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST000,Break-even operating income,PASS,1.0.0
+MSFT,ST000,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST000,Margin of safety percentage,PASS,1.0.0
+MSFT,ST000,Operating income sign consistency,PASS,1.0.0
+MSFT,ST001,Operating income reconciliation,PASS,1.0.0
+MSFT,ST001,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST001,Break-even operating income,PASS,1.0.0
+MSFT,ST001,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST001,Margin of safety percentage,PASS,1.0.0
+MSFT,ST001,Operating income sign consistency,PASS,1.0.0
+MSFT,ST002,Operating income reconciliation,PASS,1.0.0
+MSFT,ST002,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST002,Break-even operating income,PASS,1.0.0
+MSFT,ST002,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST002,Margin of safety percentage,PASS,1.0.0
+MSFT,ST002,Operating income sign consistency,PASS,1.0.0
+MSFT,ST003,Operating income reconciliation,PASS,1.0.0
+MSFT,ST003,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST003,Break-even operating income,PASS,1.0.0
+MSFT,ST003,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST003,Margin of safety percentage,PASS,1.0.0
+MSFT,ST003,Operating income sign consistency,PASS,1.0.0
+MSFT,ST004,Operating income reconciliation,PASS,1.0.0
+MSFT,ST004,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST004,Break-even operating income,PASS,1.0.0
+MSFT,ST004,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST004,Margin of safety percentage,PASS,1.0.0
+MSFT,ST004,Operating income sign consistency,PASS,1.0.0
+MSFT,ST005,Operating income reconciliation,PASS,1.0.0
+MSFT,ST005,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST005,Break-even operating income,PASS,1.0.0
+MSFT,ST005,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST005,Margin of safety percentage,PASS,1.0.0
+MSFT,ST005,Operating income sign consistency,PASS,1.0.0
+MSFT,ST006,Operating income reconciliation,PASS,1.0.0
+MSFT,ST006,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST006,Break-even operating income,PASS,1.0.0
+MSFT,ST006,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST006,Margin of safety percentage,PASS,1.0.0
+MSFT,ST006,Operating income sign consistency,PASS,1.0.0
+MSFT,ST007,Operating income reconciliation,PASS,1.0.0
+MSFT,ST007,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST007,Break-even operating income,PASS,1.0.0
+MSFT,ST007,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST007,Margin of safety percentage,PASS,1.0.0
+MSFT,ST007,Operating income sign consistency,PASS,1.0.0
+MSFT,ST008,Operating income reconciliation,PASS,1.0.0
+MSFT,ST008,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST008,Break-even operating income,PASS,1.0.0
+MSFT,ST008,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST008,Margin of safety percentage,PASS,1.0.0
+MSFT,ST008,Operating income sign consistency,PASS,1.0.0
+MSFT,ST009,Operating income reconciliation,PASS,1.0.0
+MSFT,ST009,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST009,Break-even operating income,PASS,1.0.0
+MSFT,ST009,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST009,Margin of safety percentage,PASS,1.0.0
+MSFT,ST009,Operating income sign consistency,PASS,1.0.0
+MSFT,ST010,Operating income reconciliation,PASS,1.0.0
+MSFT,ST010,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST010,Break-even operating income,PASS,1.0.0
+MSFT,ST010,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST010,Margin of safety percentage,PASS,1.0.0
+MSFT,ST010,Operating income sign consistency,PASS,1.0.0
+MSFT,ST011,Operating income reconciliation,PASS,1.0.0
+MSFT,ST011,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST011,Break-even operating income,PASS,1.0.0
+MSFT,ST011,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST011,Margin of safety percentage,PASS,1.0.0
+MSFT,ST011,Operating income sign consistency,PASS,1.0.0
+MSFT,ST012,Operating income reconciliation,PASS,1.0.0
+MSFT,ST012,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST012,Break-even operating income,PASS,1.0.0
+MSFT,ST012,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST012,Margin of safety percentage,PASS,1.0.0
+MSFT,ST012,Operating income sign consistency,PASS,1.0.0
+MSFT,ST013,Operating income reconciliation,PASS,1.0.0
+MSFT,ST013,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST013,Break-even operating income,PASS,1.0.0
+MSFT,ST013,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST013,Margin of safety percentage,PASS,1.0.0
+MSFT,ST013,Operating income sign consistency,PASS,1.0.0
+MSFT,ST014,Operating income reconciliation,PASS,1.0.0
+MSFT,ST014,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST014,Break-even operating income,PASS,1.0.0
+MSFT,ST014,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST014,Margin of safety percentage,PASS,1.0.0
+MSFT,ST014,Operating income sign consistency,PASS,1.0.0
+MSFT,ST015,Operating income reconciliation,PASS,1.0.0
+MSFT,ST015,Cost allocation reconciliation,PASS,1.0.0
+MSFT,ST015,Break-even operating income,PASS,1.0.0
+MSFT,ST015,Margin of safety reconciliation,PASS,1.0.0
+MSFT,ST015,Margin of safety percentage,PASS,1.0.0
+MSFT,ST015,Operating income sign consistency,PASS,1.0.0
+AAPL,ST000,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST001,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST002,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST003,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST004,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST005,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST006,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST007,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST008,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST009,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST010,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST011,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST012,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST013,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST014,Base sensitivity reconciliation,PASS,1.0.0
+AAPL,ST015,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST000,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST001,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST002,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST003,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST004,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST005,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST006,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST007,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST008,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST009,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST010,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST011,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST012,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST013,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST014,Base sensitivity reconciliation,PASS,1.0.0
+GOOGL,ST015,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST000,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST001,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST002,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST003,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST004,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST005,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST006,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST007,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST008,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST009,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST010,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST011,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST012,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST013,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST014,Base sensitivity reconciliation,PASS,1.0.0
+MSFT,ST015,Base sensitivity reconciliation,PASS,1.0.0

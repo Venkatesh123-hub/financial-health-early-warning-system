@@ -1,0 +1,31 @@
+kpi_key,kpi_name,category,unit,total_positions,calculated_values,missing_values,availability_pct,selected_for_impact_analysis,debt_sensitive,calculation_status,stress_model_version
+revenue_growth_yoy,Revenue Growth YoY,Growth,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+net_income_growth_yoy,Net Income Growth YoY,Growth,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+operating_income_growth_yoy,Operating Income Growth YoY,Growth,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+revenue_cagr,Revenue CAGR,Growth,Percentage,48,48,0,100.0,False,False,Complete,1.0.0
+total_assets_growth_yoy,Total Assets Growth YoY,Growth,Percentage,48,48,0,100.0,False,False,Complete,1.0.0
+gross_profit_margin,Gross Profit Margin,Profitability,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+operating_profit_margin,Operating Profit Margin,Profitability,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+net_profit_margin,Net Profit Margin,Profitability,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+return_on_assets,Return on Assets,Profitability,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+return_on_equity,Return on Equity,Profitability,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+current_ratio,Current Ratio,Liquidity,Ratio,48,48,0,100.0,True,False,Complete,1.0.0
+cash_ratio,Cash Ratio,Liquidity,Ratio,48,48,0,100.0,True,False,Complete,1.0.0
+working_capital,Working Capital,Liquidity,USD,48,48,0,100.0,True,False,Complete,1.0.0
+working_capital_to_revenue,Working Capital to Revenue,Liquidity,Percentage,48,48,0,100.0,False,False,Complete,1.0.0
+operating_cash_flow_ratio,Operating Cash Flow Ratio,Liquidity,Ratio,48,48,0,100.0,True,False,Complete,1.0.0
+total_debt,Total Debt,Solvency,USD,48,48,0,100.0,False,True,Complete,1.0.0
+debt_to_equity_ratio,Debt-to-Equity Ratio,Solvency,Ratio,48,48,0,100.0,False,True,Complete,1.0.0
+debt_to_assets_ratio,Debt-to-Assets Ratio,Solvency,Percentage,48,48,0,100.0,False,True,Complete,1.0.0
+liabilities_to_assets_ratio,Liabilities-to-Assets Ratio,Solvency,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+equity_to_assets_ratio,Equity-to-Assets Ratio,Solvency,Percentage,48,48,0,100.0,False,False,Complete,1.0.0
+asset_turnover_ratio,Asset Turnover Ratio,Efficiency,Ratio,48,48,0,100.0,True,False,Complete,1.0.0
+equity_multiplier,Equity Multiplier,Efficiency,Ratio,48,48,0,100.0,False,False,Complete,1.0.0
+operating_expense_ratio,Operating Expense Ratio,Efficiency,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+cost_of_revenue_ratio,Cost of Revenue Ratio,Efficiency,Percentage,48,48,0,100.0,False,False,Complete,1.0.0
+free_cash_flow,Free Cash Flow,Cash Flow,USD,48,48,0,100.0,True,False,Complete,1.0.0
+free_cash_flow_margin,Free Cash Flow Margin,Cash Flow,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+operating_cash_flow_margin,Operating Cash Flow Margin,Cash Flow,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+free_cash_flow_growth,Free Cash Flow Growth,Cash Flow,Percentage,48,48,0,100.0,True,False,Complete,1.0.0
+capital_expenditure_to_revenue,Capital Expenditure to Revenue,Cash Flow,Percentage,48,48,0,100.0,False,False,Complete,1.0.0
+cash_conversion_ratio,Cash Conversion Ratio,Cash Flow,Ratio,48,48,0,100.0,True,False,Complete,1.0.0

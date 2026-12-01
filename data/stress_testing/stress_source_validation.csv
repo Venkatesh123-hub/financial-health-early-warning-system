@@ -1,0 +1,5 @@
+source_report,total_checks,passed_checks,warning_checks,failed_checks,validation_status
+data/processed/financial_validation_report.csv,209,204,5,0,Conditional Pass
+data/kpi/kpi_validation_report.csv,1340,1335,5,0,Conditional Pass
+data/scoring/health_score_validation_report.csv,5314,5309,5,0,Conditional Pass
+data/warnings/warning_system_validation_report.csv,10278,10273,5,0,Conditional Pass

@@ -1,0 +1,25 @@
+policy,description,stress_model_version
+baseline,Use actual FY2025 financial results as the historical baseline.,1.0.0
+historical_comparison,Use actual FY2024 financial results for historical growth calculations.,1.0.0
+scenario_independence,Each scenario starts from the original historical baseline. Scenarios are not cumulative.,1.0.0
+revenue,Stressed revenue equals baseline revenue multiplied by one minus the revenue decline rate.,1.0.0
+gross_margin,Stressed gross margin equals baseline gross margin minus the configured percentage-point shock.,1.0.0
+gross_profit,Stressed gross profit equals stressed revenue multiplied by stressed gross margin.,1.0.0
+cost_of_revenue,Stressed cost of revenue equals stressed revenue minus stressed gross profit.,1.0.0
+operating_expenses,Stressed operating expenses equal baseline operating expenses multiplied by one plus the configured expense increase rate.,1.0.0
+operating_income,Stressed operating income equals stressed gross profit minus stressed operating expenses.,1.0.0
+net_income,Hold the historical difference between net income and operating income constant. This is a simplified assumption that does not separately model taxes or financing costs.,1.0.0
+operating_cash_flow,Apply the explicit cash flow reduction to baseline operating cash flow. Cash flow is modeled independently from profitability to avoid unsupported assumptions.,1.0.0
+capital_expenditure,Hold historical capital expenditure constant.,1.0.0
+free_cash_flow,Calculate stressed free cash flow as stressed operating cash flow minus capital expenditure.,1.0.0
+balance_sheet,"Hold historical balance sheet values constant. This is a static balance sheet sensitivity model, not an integrated financial statement forecast.",1.0.0
+cash_flow_scope,Do not infer changes in ending cash balances from stressed operating cash flow without a complete cash flow reconciliation.,1.0.0
+negative_profit,"Allow negative gross profit, operating income, net income and free cash flow when supported by scenario calculations.",1.0.0
+missing_data,Do not replace missing financial values with zero.,1.0.0
+precision,Retain full calculation precision and round only for presentation.,1.0.0
+health_scoring,Reuse the existing financial health scoring methodology and coverage requirements.,1.0.0
+warning_detection,Reuse existing warning thresholds and severity classification rules.,1.0.0
+debt_quality,Preserve source data warnings and exclude unverified debt-sensitive metrics from resilience scoring.,1.0.0
+break_even,Calculate operating break-even revenue using stressed operating expenses divided by stressed gross margin expressed as a decimal. A nonpositive gross margin makes this break-even calculation unavailable.,1.0.0
+source_validation,Block scenario generation when upstream validation contains failed checks.,1.0.0
+scenario_interpretation,"Scenario results are hypothetical sensitivities, not forecasts, probabilities or credit ratings.",1.0.0

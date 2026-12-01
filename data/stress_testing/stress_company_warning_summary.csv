@@ -1,0 +1,4 @@
+ticker,company_name,fiscal_year,baseline_risk_level,baseline_warning_count,stress_scenarios,comparable_scenarios,maximum_warning_count,maximum_new_warnings,worst_risk_level,worst_scenario_id,deteriorating_scenarios,stable_scenarios,improving_scenarios,not_comparable_scenarios,financial_data_status,source_warning_count,stress_model_version,warning_model_version
+AAPL,Apple,2025,High,3,15,15,13,10,High,ST015,13,2,0,0,Conditional Pass,1,1.0.0,1.0.0
+GOOGL,Alphabet,2025,Normal,0,15,15,9,9,High,ST015,13,2,0,0,Conditional Pass,1,1.0.0,1.0.0
+MSFT,Microsoft,2025,Normal,0,15,15,9,9,High,ST015,11,4,0,0,Conditional Pass,1,1.0.0,1.0.0

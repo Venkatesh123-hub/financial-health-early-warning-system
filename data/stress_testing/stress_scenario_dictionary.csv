@@ -1,0 +1,17 @@
+scenario_id,scenario_name,scenario_group,stress_severity,revenue_decline_pct,operating_expense_increase_pct,gross_margin_compression_pp,operating_cash_flow_reduction_pct,description,stress_model_version
+ST000,Historical Baseline,Baseline,Baseline,0.0,0.0,0.0,0.0,Unchanged historical financial results used as the comparison reference.,1.0.0
+ST001,Mild Revenue Decline,Revenue Stress,Mild,5.0,0.0,0.0,0.0,Simulates a five percent revenue decline.,1.0.0
+ST002,Moderate Revenue Decline,Revenue Stress,Moderate,10.0,0.0,0.0,0.0,Simulates a ten percent revenue decline.,1.0.0
+ST003,Severe Revenue Decline,Revenue Stress,Severe,20.0,0.0,0.0,0.0,Simulates a twenty percent revenue decline.,1.0.0
+ST004,Mild Operating Expense Increase,Operating Expense Stress,Mild,0.0,5.0,0.0,0.0,Simulates a five percent increase in operating expenses.,1.0.0
+ST005,Moderate Operating Expense Increase,Operating Expense Stress,Moderate,0.0,10.0,0.0,0.0,Simulates a ten percent increase in operating expenses.,1.0.0
+ST006,Severe Operating Expense Increase,Operating Expense Stress,Severe,0.0,15.0,0.0,0.0,Simulates a fifteen percent increase in operating expenses.,1.0.0
+ST007,Mild Gross Margin Compression,Gross Margin Stress,Mild,0.0,0.0,2.0,0.0,Reduces gross profit margin by two percentage points.,1.0.0
+ST008,Moderate Gross Margin Compression,Gross Margin Stress,Moderate,0.0,0.0,5.0,0.0,Reduces gross profit margin by five percentage points.,1.0.0
+ST009,Severe Gross Margin Compression,Gross Margin Stress,Severe,0.0,0.0,10.0,0.0,Reduces gross profit margin by ten percentage points.,1.0.0
+ST010,Mild Cash Flow Reduction,Cash Flow Stress,Mild,0.0,0.0,0.0,10.0,Reduces operating cash flow by ten percent.,1.0.0
+ST011,Moderate Cash Flow Reduction,Cash Flow Stress,Moderate,0.0,0.0,0.0,20.0,Reduces operating cash flow by twenty percent.,1.0.0
+ST012,Severe Cash Flow Reduction,Cash Flow Stress,Severe,0.0,0.0,0.0,30.0,Reduces operating cash flow by thirty percent.,1.0.0
+ST013,Mild Combined Stress,Combined Stress,Mild,5.0,5.0,2.0,10.0,"Combines mild revenue, expense, margin and cash flow shocks.",1.0.0
+ST014,Moderate Combined Stress,Combined Stress,Moderate,10.0,10.0,5.0,20.0,"Combines moderate revenue, expense, margin and cash flow shocks.",1.0.0
+ST015,Severe Combined Stress,Combined Stress,Severe,20.0,15.0,10.0,30.0,"Combines severe revenue, expense, margin and cash flow shocks.",1.0.0

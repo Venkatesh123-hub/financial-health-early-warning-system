@@ -1,0 +1,4 @@
+ticker,company_name,fiscal_year,baseline_health_score,baseline_classification,stress_scenarios,comparable_scenarios,minimum_stressed_score,maximum_stressed_score,average_stressed_score,maximum_score_deterioration,worst_scenario_id,deteriorating_scenarios,improving_scenarios,stable_scenarios,classification_changes,financial_data_status,source_warning_count,stress_model_version,scoring_model_version
+AAPL,Apple,2025,61.03002829944367,Moderate,15,15,40.776844108937055,60.55161708139563,55.7940186486049,20.253184190506616,ST015,15,0,0,13,Conditional Pass,1,1.0.0,1.0.0
+GOOGL,Alphabet,2025,83.0969629296095,Strong,15,15,55.135445923062385,81.97289177277696,75.43573414500784,27.96151700654712,ST015,15,0,0,11,Conditional Pass,1,1.0.0,1.0.0
+MSFT,Microsoft,2025,73.47100593533567,Moderate,15,15,50.595997227791685,73.03860353055708,67.69402839087033,22.875008707543984,ST015,15,0,0,1,Conditional Pass,1,1.0.0,1.0.0
