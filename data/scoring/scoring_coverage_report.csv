@@ -1,0 +1,106 @@
+ticker,fiscal_year,scope,configured_weight,available_weight,missing_weight,coverage_pct,minimum_required_pct,eligibility
+AAPL,2021,Growth,15.0,0.0,15.0,0.0,50.0,Insufficient Data
+AAPL,2021,Profitability,20.0,12.0,8.0,60.0,50.0,Eligible
+AAPL,2021,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2021,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+AAPL,2021,Efficiency,10.0,0.0,10.0,0.0,50.0,Insufficient Data
+AAPL,2021,Cash Flow,20.0,16.0,4.0,80.0,50.0,Eligible
+AAPL,2021,Overall,100.0,63.0,37.0,63.0,80.0,Insufficient Data
+AAPL,2022,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+AAPL,2022,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2022,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2022,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+AAPL,2022,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+AAPL,2022,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2022,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+AAPL,2023,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+AAPL,2023,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2023,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2023,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+AAPL,2023,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+AAPL,2023,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2023,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+AAPL,2024,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+AAPL,2024,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2024,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2024,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+AAPL,2024,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+AAPL,2024,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2024,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+AAPL,2025,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+AAPL,2025,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2025,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2025,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+AAPL,2025,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+AAPL,2025,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+AAPL,2025,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+GOOGL,2021,Growth,15.0,0.0,15.0,0.0,50.0,Insufficient Data
+GOOGL,2021,Profitability,20.0,12.0,8.0,60.0,50.0,Eligible
+GOOGL,2021,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2021,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+GOOGL,2021,Efficiency,10.0,0.0,10.0,0.0,50.0,Insufficient Data
+GOOGL,2021,Cash Flow,20.0,16.0,4.0,80.0,50.0,Eligible
+GOOGL,2021,Overall,100.0,63.0,37.0,63.0,80.0,Insufficient Data
+GOOGL,2022,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+GOOGL,2022,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2022,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2022,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+GOOGL,2022,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+GOOGL,2022,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2022,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+GOOGL,2023,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+GOOGL,2023,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2023,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2023,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+GOOGL,2023,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+GOOGL,2023,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2023,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+GOOGL,2024,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+GOOGL,2024,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2024,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2024,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+GOOGL,2024,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+GOOGL,2024,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2024,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+GOOGL,2025,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+GOOGL,2025,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2025,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2025,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+GOOGL,2025,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+GOOGL,2025,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+GOOGL,2025,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+MSFT,2021,Growth,15.0,0.0,15.0,0.0,50.0,Insufficient Data
+MSFT,2021,Profitability,20.0,12.0,8.0,60.0,50.0,Eligible
+MSFT,2021,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2021,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+MSFT,2021,Efficiency,10.0,0.0,10.0,0.0,50.0,Insufficient Data
+MSFT,2021,Cash Flow,20.0,16.0,4.0,80.0,50.0,Eligible
+MSFT,2021,Overall,100.0,63.0,37.0,63.0,80.0,Insufficient Data
+MSFT,2022,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+MSFT,2022,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2022,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2022,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+MSFT,2022,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+MSFT,2022,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2022,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+MSFT,2023,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+MSFT,2023,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2023,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2023,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+MSFT,2023,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+MSFT,2023,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2023,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+MSFT,2024,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+MSFT,2024,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2024,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2024,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+MSFT,2024,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+MSFT,2024,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2024,Overall,100.0,100.0,0.0,100.0,80.0,Eligible
+MSFT,2025,Growth,15.0,15.0,0.0,100.0,50.0,Eligible
+MSFT,2025,Profitability,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2025,Liquidity,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2025,Solvency,15.0,15.0,0.0,100.0,50.0,Eligible
+MSFT,2025,Efficiency,10.0,10.0,0.0,100.0,50.0,Eligible
+MSFT,2025,Cash Flow,20.0,20.0,0.0,100.0,50.0,Eligible
+MSFT,2025,Overall,100.0,100.0,0.0,100.0,80.0,Eligible

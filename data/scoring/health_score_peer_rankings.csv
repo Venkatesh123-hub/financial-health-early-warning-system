@@ -1,0 +1,16 @@
+ticker,company_name,fiscal_year,fiscal_year_end,financial_health_score,health_classification,coverage_pct,score_status,financial_data_status,model_version,peer_rank,peer_group_size,ranking_status
+AAPL,Apple,2021,2021-09-25,,Insufficient Data,63.0,Insufficient Data,Conditional Pass,1.0.0,,0,Not Comparable
+GOOGL,Alphabet,2021,2021-12-31,,Insufficient Data,63.0,Insufficient Data,Conditional Pass,1.0.0,,0,Not Comparable
+MSFT,Microsoft,2021,2021-06-30,,Insufficient Data,63.0,Insufficient Data,Conditional Pass,1.0.0,,0,Not Comparable
+MSFT,Microsoft,2022,2022-06-30,77.42367834799362,Moderate,100.0,Complete,Conditional Pass,1.0.0,1.0,3,Model-Based Comparison
+GOOGL,Alphabet,2022,2022-12-31,75.07079306898432,Moderate,100.0,Complete,Conditional Pass,1.0.0,2.0,3,Model-Based Comparison
+AAPL,Apple,2022,2022-09-24,62.94045481381035,Moderate,100.0,Complete,Conditional Pass,1.0.0,3.0,3,Model-Based Comparison
+GOOGL,Alphabet,2023,2023-12-31,80.10680748802311,Strong,100.0,Complete,Conditional Pass,1.0.0,1.0,3,Model-Based Comparison
+MSFT,Microsoft,2023,2023-06-30,71.99899991524478,Moderate,100.0,Complete,Conditional Pass,1.0.0,2.0,3,Model-Based Comparison
+AAPL,Apple,2023,2023-09-30,56.75176990927382,Weak,100.0,Complete,Conditional Pass,1.0.0,3.0,3,Model-Based Comparison
+GOOGL,Alphabet,2024,2024-12-31,83.60604586920739,Strong,100.0,Complete,Conditional Pass,1.0.0,1.0,3,Model-Based Comparison
+MSFT,Microsoft,2024,2024-06-30,75.93397985277413,Moderate,100.0,Complete,Conditional Pass,1.0.0,2.0,3,Model-Based Comparison
+AAPL,Apple,2024,2024-09-28,60.38169070085462,Moderate,100.0,Complete,Conditional Pass,1.0.0,3.0,3,Model-Based Comparison
+GOOGL,Alphabet,2025,2025-12-31,83.09696292960952,Strong,100.0,Complete,Conditional Pass,1.0.0,1.0,3,Model-Based Comparison
+MSFT,Microsoft,2025,2025-06-30,73.47100593533568,Moderate,100.0,Complete,Conditional Pass,1.0.0,2.0,3,Model-Based Comparison
+AAPL,Apple,2025,2025-09-27,61.03002829944368,Moderate,100.0,Complete,Conditional Pass,1.0.0,3.0,3,Model-Based Comparison

@@ -1,0 +1,13 @@
+kpi_key,category,configured_weight,total_positions,normalized_values,missing_values,expected_null_values,failure_count,minimum_score,maximum_score,average_score,availability_pct,status
+revenue_growth_yoy,Growth,10.0,15,12,3,3,0,23.998464898933545,93.18690209890057,65.63915601123539,80.0,PASS
+operating_income_growth_yoy,Growth,5.0,15,12,3,3,0,25.20231470894631,100.0,65.65114945142423,80.0,PASS
+operating_profit_margin,Profitability,12.0,15,15,0,0,0,78.65317710616752,100.0,91.99189043292614,100.0,PASS
+return_on_assets,Profitability,8.0,15,12,3,3,0,71.84895445151722,100.0,89.11034809815823,80.0,PASS
+current_ratio,Liquidity,12.0,15,15,0,0,0,36.73125765340832,100.0,74.49868828186769,100.0,PASS
+cash_ratio,Liquidity,8.0,15,15,0,0,0,29.237105502610028,55.54766088328581,43.781293361477566,100.0,PASS
+liabilities_to_assets_ratio,Solvency,15.0,15,15,0,0,0,17.95580502048164,100.0,62.27590182295756,100.0,PASS
+asset_turnover_ratio,Efficiency,10.0,15,12,3,3,0,39.81125670326018,80.5147339156295,60.903058661095436,80.0,PASS
+free_cash_flow_margin,Cash Flow,8.0,15,15,0,0,0,70.46887567148914,100.0,88.9178324785859,100.0,PASS
+operating_cash_flow_margin,Cash Flow,5.0,15,15,0,0,0,79.47047536890771,100.0,94.2893326384199,100.0,PASS
+free_cash_flow_growth,Cash Flow,4.0,15,12,3,3,0,18.717371212189192,89.08280790248003,48.10652934579041,80.0,PASS
+cash_conversion_ratio,Cash Flow,3.0,15,15,0,0,0,63.94900965475021,100.0,81.76314041258969,100.0,PASS

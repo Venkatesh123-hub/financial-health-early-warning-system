@@ -1,0 +1,30 @@
+ticker,fiscal_year,scope,issue_type,status,details
+AAPL,2021,revenue_growth_yoy,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,operating_income_growth_yoy,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,return_on_assets,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,asset_turnover_ratio,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,free_cash_flow_growth,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,revenue_growth_yoy,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,operating_income_growth_yoy,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,return_on_assets,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,asset_turnover_ratio,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+GOOGL,2021,free_cash_flow_growth,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,revenue_growth_yoy,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,operating_income_growth_yoy,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,return_on_assets,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,asset_turnover_ratio,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+MSFT,2021,free_cash_flow_growth,Normalization Coverage,EXPECTED_NULL,Previous fiscal year is outside the project scope.
+AAPL,2021,Growth,Insufficient Weight Coverage,WARNING,Available coverage: 0.00%. Eligibility: Insufficient Data.
+AAPL,2021,Efficiency,Insufficient Weight Coverage,WARNING,Available coverage: 0.00%. Eligibility: Insufficient Data.
+AAPL,2021,Overall,Insufficient Weight Coverage,WARNING,Available coverage: 63.00%. Eligibility: Insufficient Data.
+GOOGL,2021,Growth,Insufficient Weight Coverage,WARNING,Available coverage: 0.00%. Eligibility: Insufficient Data.
+GOOGL,2021,Efficiency,Insufficient Weight Coverage,WARNING,Available coverage: 0.00%. Eligibility: Insufficient Data.
+GOOGL,2021,Overall,Insufficient Weight Coverage,WARNING,Available coverage: 63.00%. Eligibility: Insufficient Data.
+MSFT,2021,Growth,Insufficient Weight Coverage,WARNING,Available coverage: 0.00%. Eligibility: Insufficient Data.
+MSFT,2021,Efficiency,Insufficient Weight Coverage,WARNING,Available coverage: 0.00%. Eligibility: Insufficient Data.
+MSFT,2021,Overall,Insufficient Weight Coverage,WARNING,Available coverage: 63.00%. Eligibility: Insufficient Data.
+MSFT,2021,SOURCE_DATA,Debt Source Verification,WARNING,Metric: short_term_debt | Review status: Pending final verification
+MSFT,2022,SOURCE_DATA,Debt Source Verification,WARNING,Metric: short_term_debt | Review status: Pending final verification
+GOOGL,2021,SOURCE_DATA,Debt Source Verification,WARNING,Metric: long_term_debt | Review status: Pending final verification
+GOOGL,2022,SOURCE_DATA,Debt Source Verification,WARNING,Metric: long_term_debt | Review status: Pending final verification
+ALL,ALL,SOURCE_DATA,Cross-Company Debt Definition Review,WARNING,Verify reported and calculated debt components against original annual reports for all years.

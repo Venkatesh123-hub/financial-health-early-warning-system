@@ -1,0 +1,76 @@
+ticker,company_name,fiscal_year,fiscal_year_end,scenario,scenario_score,scenario_classification,financial_data_status,model_version,scenario_rank,baseline_rank,rank_change,ranking_status
+AAPL,Apple,2021,2021-09-25,Baseline,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+GOOGL,Alphabet,2021,2021-12-31,Baseline,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+MSFT,Microsoft,2021,2021-06-30,Baseline,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+AAPL,Apple,2021,2021-09-25,Cash Flow Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+GOOGL,Alphabet,2021,2021-12-31,Cash Flow Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+MSFT,Microsoft,2021,2021-06-30,Cash Flow Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+AAPL,Apple,2021,2021-09-25,Growth Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+GOOGL,Alphabet,2021,2021-12-31,Growth Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+MSFT,Microsoft,2021,2021-06-30,Growth Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+AAPL,Apple,2021,2021-09-25,Profitability Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+GOOGL,Alphabet,2021,2021-12-31,Profitability Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+MSFT,Microsoft,2021,2021-06-30,Profitability Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+AAPL,Apple,2021,2021-09-25,Risk Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+GOOGL,Alphabet,2021,2021-12-31,Risk Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+MSFT,Microsoft,2021,2021-06-30,Risk Focused,,Insufficient Data,Conditional Pass,1.0.0,,,,Not Comparable
+MSFT,Microsoft,2022,2022-06-30,Baseline,77.4236783479936,Moderate,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2022,2022-12-31,Baseline,75.07079306898432,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2022,2022-09-24,Baseline,62.94045481381036,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2022,2022-06-30,Cash Flow Focused,78.6274298231192,Moderate,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2022,2022-12-31,Cash Flow Focused,75.57582794511401,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2022,2022-09-24,Cash Flow Focused,66.85016169494676,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2022,2022-06-30,Growth Focused,79.29247033544071,Moderate,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2022,2022-12-31,Growth Focused,69.0822897742753,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2022,2022-09-24,Growth Focused,67.0565200312298,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2022,2022-06-30,Profitability Focused,78.58491560845435,Moderate,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2022,2022-12-31,Profitability Focused,74.08800409518147,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2022,2022-09-24,Profitability Focused,70.73603875696611,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2022,2022-12-31,Risk Focused,81.49140061885359,Strong,Conditional Pass,1.0.0,1.0,2.0,1.0,Model-Based Comparison
+MSFT,Microsoft,2022,2022-06-30,Risk Focused,72.12017241534451,Moderate,Conditional Pass,1.0.0,2.0,1.0,-1.0,Model-Based Comparison
+AAPL,Apple,2022,2022-09-24,Risk Focused,48.66782247383358,Weak,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2023,2023-12-31,Baseline,80.10680748802311,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2023,2023-06-30,Baseline,71.99899991524478,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2023,2023-09-30,Baseline,56.75176990927382,Weak,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2023,2023-12-31,Cash Flow Focused,81.4409953123355,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2023,2023-06-30,Cash Flow Focused,72.82308113708237,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2023,2023-09-30,Cash Flow Focused,59.40776144640007,Weak,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2023,2023-12-31,Growth Focused,75.50651766722919,Moderate,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2023,2023-06-30,Growth Focused,67.65846469641066,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2023,2023-09-30,Growth Focused,55.061165041304314,Weak,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2023,2023-12-31,Profitability Focused,78.79710750110151,Moderate,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2023,2023-06-30,Profitability Focused,74.11868722614982,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2023,2023-09-30,Profitability Focused,66.20178688269925,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2023,2023-12-31,Risk Focused,84.4479439743517,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2023,2023-06-30,Risk Focused,72.03386458581679,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2023,2023-09-30,Risk Focused,47.72328279031139,Weak,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2024,2024-12-31,Baseline,83.60604586920739,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2024,2024-06-30,Baseline,75.93397985277413,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2024,2024-09-28,Baseline,60.38169070085463,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2024,2024-12-31,Cash Flow Focused,82.53345270064601,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2024,2024-06-30,Cash Flow Focused,78.7939038266446,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2024,2024-09-28,Cash Flow Focused,64.17688599968756,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2024,2024-12-31,Growth Focused,83.22872905230624,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2024,2024-06-30,Growth Focused,78.13350185219956,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2024,2024-09-28,Growth Focused,62.362618201751225,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2024,2024-12-31,Profitability Focused,83.77447945728989,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2024,2024-06-30,Profitability Focused,76.59981171318401,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2024,2024-09-28,Profitability Focused,69.21532768319494,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2024,2024-12-31,Risk Focused,86.236958756314,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2024,2024-06-30,Risk Focused,70.6989309233377,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2024,2024-09-28,Risk Focused,47.58429538971382,Weak,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2025,2025-12-31,Baseline,83.0969629296095,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2025,2025-06-30,Baseline,73.47100593533568,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2025,2025-09-27,Baseline,61.03002829944367,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2025,2025-12-31,Cash Flow Focused,81.28599446115089,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2025,2025-06-30,Cash Flow Focused,73.98009068018918,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2025,2025-09-27,Cash Flow Focused,61.552215052651306,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2025,2025-12-31,Growth Focused,81.36334598324292,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2025,2025-06-30,Growth Focused,74.24684751613721,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2025,2025-09-27,Growth Focused,64.65031219206017,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2025,2025-12-31,Profitability Focused,83.64077774351412,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2025,2025-06-30,Profitability Focused,74.2454483046522,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2025,2025-09-27,Profitability Focused,69.88601761703191,Moderate,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison
+GOOGL,Alphabet,2025,2025-12-31,Risk Focused,87.01141996793127,Strong,Conditional Pass,1.0.0,1.0,1.0,0.0,Model-Based Comparison
+MSFT,Microsoft,2025,2025-06-30,Risk Focused,71.93579473260513,Moderate,Conditional Pass,1.0.0,2.0,2.0,0.0,Model-Based Comparison
+AAPL,Apple,2025,2025-09-27,Risk Focused,50.642436037504396,Weak,Conditional Pass,1.0.0,3.0,3.0,0.0,Model-Based Comparison

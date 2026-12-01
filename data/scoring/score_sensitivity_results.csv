@@ -1,0 +1,76 @@
+ticker,company_name,fiscal_year,fiscal_year_end,scenario,baseline_score,scenario_score,score_change_points,baseline_classification,scenario_classification,classification_changed,scenario_status,financial_data_status,debt_data_quality_status,source_warning_count,model_version
+AAPL,Apple,2021,2021-09-25,Baseline,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2021,2021-09-25,Growth Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2021,2021-09-25,Profitability Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2021,2021-09-25,Risk Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2021,2021-09-25,Cash Flow Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2022,2022-09-24,Baseline,62.94045481381035,62.94045481381036,0.0,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2022,2022-09-24,Growth Focused,62.94045481381035,67.0565200312298,4.116065217419447,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2022,2022-09-24,Profitability Focused,62.94045481381035,70.73603875696611,7.795583943155762,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2022,2022-09-24,Risk Focused,62.94045481381035,48.66782247383358,-14.272632339976767,Moderate,Weak,True,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2022,2022-09-24,Cash Flow Focused,62.94045481381035,66.85016169494676,3.9097068811364153,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2023,2023-09-30,Baseline,56.75176990927382,56.75176990927382,0.0,Weak,Weak,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2023,2023-09-30,Growth Focused,56.75176990927382,55.061165041304314,-1.6906048679695047,Weak,Weak,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2023,2023-09-30,Profitability Focused,56.75176990927382,66.20178688269925,9.450016973425434,Weak,Moderate,True,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2023,2023-09-30,Risk Focused,56.75176990927382,47.72328279031139,-9.028487118962431,Weak,Weak,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2023,2023-09-30,Cash Flow Focused,56.75176990927382,59.40776144640007,2.655991537126255,Weak,Weak,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2024,2024-09-28,Baseline,60.38169070085462,60.38169070085463,0.0,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2024,2024-09-28,Growth Focused,60.38169070085462,62.362618201751225,1.9809275008966054,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2024,2024-09-28,Profitability Focused,60.38169070085462,69.21532768319494,8.833636982340323,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2024,2024-09-28,Risk Focused,60.38169070085462,47.58429538971382,-12.797395311140797,Moderate,Weak,True,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2024,2024-09-28,Cash Flow Focused,60.38169070085462,64.17688599968756,3.7951952988329367,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2025,2025-09-27,Baseline,61.03002829944368,61.03002829944367,0.0,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2025,2025-09-27,Growth Focused,61.03002829944368,64.65031219206017,3.6202838926164915,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2025,2025-09-27,Profitability Focused,61.03002829944368,69.88601761703191,8.855989317588232,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2025,2025-09-27,Risk Focused,61.03002829944368,50.642436037504396,-10.387592261939282,Moderate,Weak,True,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+AAPL,Apple,2025,2025-09-27,Cash Flow Focused,61.03002829944368,61.552215052651306,0.5221867532076274,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2021,2021-12-31,Baseline,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2021,2021-12-31,Growth Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2021,2021-12-31,Profitability Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2021,2021-12-31,Risk Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2021,2021-12-31,Cash Flow Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2022,2022-12-31,Baseline,75.07079306898432,75.07079306898432,0.0,Moderate,Moderate,False,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2022,2022-12-31,Growth Focused,75.07079306898432,69.0822897742753,-5.9885032947090195,Moderate,Moderate,False,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2022,2022-12-31,Profitability Focused,75.07079306898432,74.08800409518147,-0.9827889738028404,Moderate,Moderate,False,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2022,2022-12-31,Risk Focused,75.07079306898432,81.49140061885359,6.420607549869274,Moderate,Strong,True,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2022,2022-12-31,Cash Flow Focused,75.07079306898432,75.57582794511401,0.5050348761296988,Moderate,Moderate,False,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+GOOGL,Alphabet,2023,2023-12-31,Baseline,80.10680748802311,80.10680748802311,0.0,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2023,2023-12-31,Growth Focused,80.10680748802311,75.50651766722919,-4.600289820793918,Strong,Moderate,True,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2023,2023-12-31,Profitability Focused,80.10680748802311,78.79710750110151,-1.3096999869216006,Strong,Moderate,True,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2023,2023-12-31,Risk Focused,80.10680748802311,84.4479439743517,4.341136486328594,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2023,2023-12-31,Cash Flow Focused,80.10680748802311,81.4409953123355,1.3341878243123944,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2024,2024-12-31,Baseline,83.60604586920739,83.60604586920739,0.0,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2024,2024-12-31,Growth Focused,83.60604586920739,83.22872905230624,-0.3773168169011569,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2024,2024-12-31,Profitability Focused,83.60604586920739,83.77447945728989,0.1684335880824932,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2024,2024-12-31,Risk Focused,83.60604586920739,86.236958756314,2.6309128871066036,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2024,2024-12-31,Cash Flow Focused,83.60604586920739,82.53345270064601,-1.072593168561383,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2025,2025-12-31,Baseline,83.09696292960952,83.0969629296095,0.0,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2025,2025-12-31,Growth Focused,83.09696292960952,81.36334598324292,-1.7336169463665954,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2025,2025-12-31,Profitability Focused,83.09696292960952,83.64077774351412,0.5438148139046035,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2025,2025-12-31,Risk Focused,83.09696292960952,87.01141996793127,3.914457038321757,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+GOOGL,Alphabet,2025,2025-12-31,Cash Flow Focused,83.09696292960952,81.28599446115089,-1.8109684684586256,Strong,Strong,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2021,2021-06-30,Baseline,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2021,2021-06-30,Growth Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2021,2021-06-30,Profitability Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2021,2021-06-30,Risk Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2021,2021-06-30,Cash Flow Focused,,,,Insufficient Data,Insufficient Data,,Insufficient Data,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2022,2022-06-30,Baseline,77.42367834799362,77.4236783479936,0.0,Moderate,Moderate,False,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2022,2022-06-30,Growth Focused,77.42367834799362,79.29247033544071,1.8687919874470964,Moderate,Moderate,False,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2022,2022-06-30,Profitability Focused,77.42367834799362,78.58491560845435,1.1612372604607373,Moderate,Moderate,False,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2022,2022-06-30,Risk Focused,77.42367834799362,72.12017241534451,-5.303505932649102,Moderate,Moderate,False,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2022,2022-06-30,Cash Flow Focused,77.42367834799362,78.6274298231192,1.2037514751255856,Moderate,Moderate,False,Calculated,Conditional Pass,Provisional - Source Verification Required,2,1.0.0
+MSFT,Microsoft,2023,2023-06-30,Baseline,71.99899991524478,71.99899991524478,0.0,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2023,2023-06-30,Growth Focused,71.99899991524478,67.65846469641066,-4.34053521883412,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2023,2023-06-30,Profitability Focused,71.99899991524478,74.11868722614982,2.119687310905036,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2023,2023-06-30,Risk Focused,71.99899991524478,72.03386458581679,0.03486467057200571,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2023,2023-06-30,Cash Flow Focused,71.99899991524478,72.82308113708237,0.8240812218375879,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2024,2024-06-30,Baseline,75.93397985277413,75.93397985277413,0.0,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2024,2024-06-30,Growth Focused,75.93397985277413,78.13350185219956,2.1995219994254285,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2024,2024-06-30,Profitability Focused,75.93397985277413,76.59981171318401,0.665831860409881,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2024,2024-06-30,Risk Focused,75.93397985277413,70.6989309233377,-5.235048929436431,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2024,2024-06-30,Cash Flow Focused,75.93397985277413,78.7939038266446,2.8599239738704654,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2025,2025-06-30,Baseline,73.47100593533568,73.47100593533568,0.0,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2025,2025-06-30,Growth Focused,73.47100593533568,74.24684751613721,0.7758415808015258,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2025,2025-06-30,Profitability Focused,73.47100593533568,74.2454483046522,0.7744423693165174,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2025,2025-06-30,Risk Focused,73.47100593533568,71.93579473260513,-1.535211202730551,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0
+MSFT,Microsoft,2025,2025-06-30,Cash Flow Focused,73.47100593533568,73.98009068018918,0.5090847448534959,Moderate,Moderate,False,Calculated,Conditional Pass,Debt Definition Review Required,1,1.0.0

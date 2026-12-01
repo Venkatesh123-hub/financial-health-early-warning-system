@@ -1,0 +1,16 @@
+ticker,company_name,fiscal_year,current_health_score,previous_health_score,score_change_points,trend,health_classification,score_status,financial_data_status,model_version
+AAPL,Apple,2021,,,,Not Comparable,Insufficient Data,Insufficient Data,Conditional Pass,1.0.0
+AAPL,Apple,2022,62.94045481381035,,,Not Comparable,Moderate,Complete,Conditional Pass,1.0.0
+AAPL,Apple,2023,56.75176990927382,62.94045481381035,-6.1886849045365295,Deteriorating,Weak,Complete,Conditional Pass,1.0.0
+AAPL,Apple,2024,60.38169070085462,56.75176990927382,3.629920791580801,Improving,Moderate,Complete,Conditional Pass,1.0.0
+AAPL,Apple,2025,61.03002829944368,60.38169070085462,0.6483375985890589,Improving,Moderate,Complete,Conditional Pass,1.0.0
+GOOGL,Alphabet,2021,,,,Not Comparable,Insufficient Data,Insufficient Data,Conditional Pass,1.0.0
+GOOGL,Alphabet,2022,75.07079306898432,,,Not Comparable,Moderate,Complete,Conditional Pass,1.0.0
+GOOGL,Alphabet,2023,80.10680748802311,75.07079306898432,5.036014419038793,Improving,Strong,Complete,Conditional Pass,1.0.0
+GOOGL,Alphabet,2024,83.60604586920739,80.10680748802311,3.499238381184284,Improving,Strong,Complete,Conditional Pass,1.0.0
+GOOGL,Alphabet,2025,83.09696292960952,83.60604586920739,-0.5090829395978744,Deteriorating,Strong,Complete,Conditional Pass,1.0.0
+MSFT,Microsoft,2021,,,,Not Comparable,Insufficient Data,Insufficient Data,Conditional Pass,1.0.0
+MSFT,Microsoft,2022,77.42367834799362,,,Not Comparable,Moderate,Complete,Conditional Pass,1.0.0
+MSFT,Microsoft,2023,71.99899991524478,77.42367834799362,-5.424678432748834,Deteriorating,Moderate,Complete,Conditional Pass,1.0.0
+MSFT,Microsoft,2024,75.93397985277413,71.99899991524478,3.9349799375293486,Improving,Moderate,Complete,Conditional Pass,1.0.0
+MSFT,Microsoft,2025,73.47100593533568,75.93397985277413,-2.462973917438447,Deteriorating,Moderate,Complete,Conditional Pass,1.0.0

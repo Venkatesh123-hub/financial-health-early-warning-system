@@ -1,0 +1,31 @@
+scenario,category,weight_pct,baseline_weight_pct,weight_change_points,description,model_version
+Baseline,Growth,15.0,15.0,0.0,Original financial health scoring model.,1.0.0
+Baseline,Profitability,20.0,20.0,0.0,Original financial health scoring model.,1.0.0
+Baseline,Liquidity,20.0,20.0,0.0,Original financial health scoring model.,1.0.0
+Baseline,Solvency,15.0,15.0,0.0,Original financial health scoring model.,1.0.0
+Baseline,Efficiency,10.0,10.0,0.0,Original financial health scoring model.,1.0.0
+Baseline,Cash Flow,20.0,20.0,0.0,Original financial health scoring model.,1.0.0
+Growth Focused,Growth,30.0,15.0,15.0,Prioritizes growth and business expansion.,1.0.0
+Growth Focused,Profitability,20.0,20.0,0.0,Prioritizes growth and business expansion.,1.0.0
+Growth Focused,Liquidity,10.0,20.0,-10.0,Prioritizes growth and business expansion.,1.0.0
+Growth Focused,Solvency,10.0,15.0,-5.0,Prioritizes growth and business expansion.,1.0.0
+Growth Focused,Efficiency,15.0,10.0,5.0,Prioritizes growth and business expansion.,1.0.0
+Growth Focused,Cash Flow,15.0,20.0,-5.0,Prioritizes growth and business expansion.,1.0.0
+Profitability Focused,Growth,10.0,15.0,-5.0,Prioritizes profitability and operating performance.,1.0.0
+Profitability Focused,Profitability,35.0,20.0,15.0,Prioritizes profitability and operating performance.,1.0.0
+Profitability Focused,Liquidity,15.0,20.0,-5.0,Prioritizes profitability and operating performance.,1.0.0
+Profitability Focused,Solvency,10.0,15.0,-5.0,Prioritizes profitability and operating performance.,1.0.0
+Profitability Focused,Efficiency,15.0,10.0,5.0,Prioritizes profitability and operating performance.,1.0.0
+Profitability Focused,Cash Flow,15.0,20.0,-5.0,Prioritizes profitability and operating performance.,1.0.0
+Risk Focused,Growth,10.0,15.0,-5.0,Prioritizes liquidity and balance sheet solvency.,1.0.0
+Risk Focused,Profitability,15.0,20.0,-5.0,Prioritizes liquidity and balance sheet solvency.,1.0.0
+Risk Focused,Liquidity,30.0,20.0,10.0,Prioritizes liquidity and balance sheet solvency.,1.0.0
+Risk Focused,Solvency,30.0,15.0,15.0,Prioritizes liquidity and balance sheet solvency.,1.0.0
+Risk Focused,Efficiency,5.0,10.0,-5.0,Prioritizes liquidity and balance sheet solvency.,1.0.0
+Risk Focused,Cash Flow,10.0,20.0,-10.0,Prioritizes liquidity and balance sheet solvency.,1.0.0
+Cash Flow Focused,Growth,10.0,15.0,-5.0,Prioritizes cash generation and cash flow performance.,1.0.0
+Cash Flow Focused,Profitability,15.0,20.0,-5.0,Prioritizes cash generation and cash flow performance.,1.0.0
+Cash Flow Focused,Liquidity,15.0,20.0,-5.0,Prioritizes cash generation and cash flow performance.,1.0.0
+Cash Flow Focused,Solvency,15.0,15.0,0.0,Prioritizes cash generation and cash flow performance.,1.0.0
+Cash Flow Focused,Efficiency,10.0,10.0,0.0,Prioritizes cash generation and cash flow performance.,1.0.0
+Cash Flow Focused,Cash Flow,35.0,20.0,15.0,Prioritizes cash generation and cash flow performance.,1.0.0
