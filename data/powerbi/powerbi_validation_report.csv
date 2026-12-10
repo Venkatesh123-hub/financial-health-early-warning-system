@@ -1,0 +1,137 @@
+table_name,validation_check,status,details
+DimCompany,Primary key completeness,PASS,Null key rows: 0
+DimCompany,Primary key uniqueness,PASS,Duplicate keys: 0
+DimCompany,Expected record count,PASS,Expected=3; Actual=3
+DimFiscalYear,Primary key completeness,PASS,Null key rows: 0
+DimFiscalYear,Primary key uniqueness,PASS,Duplicate keys: 0
+DimFiscalYear,Expected record count,PASS,Expected=5; Actual=5
+DimScenario,Primary key completeness,PASS,Null key rows: 0
+DimScenario,Primary key uniqueness,PASS,Duplicate keys: 0
+DimScenario,Expected record count,PASS,Expected=16; Actual=16
+DimScenario,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+DimKPI,Primary key completeness,PASS,Null key rows: 0
+DimKPI,Primary key uniqueness,PASS,Duplicate keys: 0
+DimKPI,Expected record count,PASS,Expected=30; Actual=30
+DimWarningRule,Primary key completeness,PASS,Null key rows: 0
+DimWarningRule,Primary key uniqueness,PASS,Duplicate keys: 0
+DimWarningRule,Expected record count,PASS,Expected=17; Actual=17
+FactFinancials,Primary key completeness,PASS,Null key rows: 0
+FactFinancials,Primary key uniqueness,PASS,Duplicate keys: 0
+FactFinancials,Expected record count,PASS,Expected=15; Actual=15
+FactFinancials,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactHealthScore,Primary key completeness,PASS,Null key rows: 0
+FactHealthScore,Primary key uniqueness,PASS,Duplicate keys: 0
+FactHealthScore,Expected record count,PASS,Expected=15; Actual=15
+FactHealthScore,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactRiskProfile,Primary key completeness,PASS,Null key rows: 0
+FactRiskProfile,Primary key uniqueness,PASS,Duplicate keys: 0
+FactRiskProfile,Expected record count,PASS,Expected=15; Actual=15
+FactRiskProfile,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactKPI,Primary key completeness,PASS,Null key rows: 0
+FactKPI,Primary key uniqueness,PASS,Duplicate keys: 0
+FactKPI,Expected record count,PASS,Expected=450; Actual=450
+FactKPI,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactCategoryScore,Primary key completeness,PASS,Null key rows: 0
+FactCategoryScore,Primary key uniqueness,PASS,Duplicate keys: 0
+FactCategoryScore,Expected record count,PASS,Expected=90; Actual=90
+FactWarnings,Primary key completeness,PASS,Null key rows: 0
+FactWarnings,Primary key uniqueness,PASS,Duplicate keys: 0
+FactWarnings,Expected record count,PASS,Expected=255; Actual=255
+FactWarnings,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactPersistentRisk,Primary key completeness,PASS,Null key rows: 0
+FactPersistentRisk,Primary key uniqueness,PASS,Duplicate keys: 0
+FactPersistentRisk,Expected record count,PASS,Expected=11; Actual=11
+FactManagementActions,Primary key completeness,PASS,Null key rows: 0
+FactManagementActions,Primary key uniqueness,PASS,Duplicate keys: 0
+FactManagementActions,Expected record count,PASS,Expected=23; Actual=23
+FactDataQuality,Primary key completeness,PASS,Null key rows: 0
+FactDataQuality,Primary key uniqueness,PASS,Duplicate keys: 0
+FactDataQuality,Expected record count,PASS,Expected=6; Actual=6
+FactStressFinancials,Primary key completeness,PASS,Null key rows: 0
+FactStressFinancials,Primary key uniqueness,PASS,Duplicate keys: 0
+FactStressFinancials,Expected record count,PASS,Expected=48; Actual=48
+FactStressFinancials,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactStressHealth,Primary key completeness,PASS,Null key rows: 0
+FactStressHealth,Primary key uniqueness,PASS,Duplicate keys: 0
+FactStressHealth,Expected record count,PASS,Expected=48; Actual=48
+FactStressHealth,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactStressRisk,Primary key completeness,PASS,Null key rows: 0
+FactStressRisk,Primary key uniqueness,PASS,Duplicate keys: 0
+FactStressRisk,Expected record count,PASS,Expected=48; Actual=48
+FactStressRisk,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactStressBreakEven,Primary key completeness,PASS,Null key rows: 0
+FactStressBreakEven,Primary key uniqueness,PASS,Duplicate keys: 0
+FactStressBreakEven,Expected record count,PASS,Expected=48; Actual=48
+FactStressBreakEven,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactStressResilience,Primary key completeness,PASS,Null key rows: 0
+FactStressResilience,Primary key uniqueness,PASS,Duplicate keys: 0
+FactStressResilience,Expected record count,PASS,Expected=48; Actual=48
+FactStressResilience,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactStressRankings,Primary key completeness,PASS,Null key rows: 0
+FactStressRankings,Primary key uniqueness,PASS,Duplicate keys: 0
+FactStressRankings,Expected record count,PASS,Expected=48; Actual=48
+FactStressRankings,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactStressKPI,Primary key completeness,PASS,Null key rows: 0
+FactStressKPI,Primary key uniqueness,PASS,Duplicate keys: 0
+FactStressKPI,Expected record count,PASS,Expected=1440; Actual=1440
+FactStressKPI,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactStressWarnings,Primary key completeness,PASS,Null key rows: 0
+FactStressWarnings,Primary key uniqueness,PASS,Duplicate keys: 0
+FactStressWarnings,Expected record count,PASS,Expected=816; Actual=816
+FactStressWarnings,Expected key coverage,PASS,Missing keys: 0; Unexpected keys: 0
+FactStressActions,Primary key completeness,PASS,Null key rows: 0
+FactStressActions,Primary key uniqueness,PASS,Duplicate keys: 0
+FactStressActions,Expected record count,PASS,Expected=146; Actual=146
+FactFinancials,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactFinancials,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactHealthScore,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactHealthScore,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactRiskProfile,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactRiskProfile,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactKPI,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactKPI,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactKPI,Foreign key: kpi_key,PASS,Invalid keys: []; Null keys: 0
+FactCategoryScore,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactCategoryScore,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactWarnings,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactWarnings,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactWarnings,Foreign key: rule_id,PASS,Invalid keys: []; Null keys: 0
+FactPersistentRisk,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactPersistentRisk,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactPersistentRisk,Foreign key: rule_id,PASS,Invalid keys: []; Null keys: 0
+FactManagementActions,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactManagementActions,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressFinancials,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactStressFinancials,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressFinancials,Foreign key: scenario_id,PASS,Invalid keys: []; Null keys: 0
+FactStressHealth,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactStressHealth,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressHealth,Foreign key: scenario_id,PASS,Invalid keys: []; Null keys: 0
+FactStressRisk,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactStressRisk,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressRisk,Foreign key: scenario_id,PASS,Invalid keys: []; Null keys: 0
+FactStressBreakEven,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactStressBreakEven,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressBreakEven,Foreign key: scenario_id,PASS,Invalid keys: []; Null keys: 0
+FactStressResilience,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactStressResilience,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressResilience,Foreign key: scenario_id,PASS,Invalid keys: []; Null keys: 0
+FactStressRankings,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactStressRankings,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressRankings,Foreign key: scenario_id,PASS,Invalid keys: []; Null keys: 0
+FactStressKPI,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactStressKPI,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressKPI,Foreign key: scenario_id,PASS,Invalid keys: []; Null keys: 0
+FactStressKPI,Foreign key: kpi_key,PASS,Invalid keys: []; Null keys: 0
+FactStressWarnings,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactStressWarnings,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressWarnings,Foreign key: scenario_id,PASS,Invalid keys: []; Null keys: 0
+FactStressWarnings,Foreign key: rule_id,PASS,Invalid keys: []; Null keys: 0
+FactStressActions,Foreign key: ticker,PASS,Invalid keys: []; Null keys: 0
+FactStressActions,Foreign key: fiscal_year,PASS,Invalid keys: []; Null keys: 0
+FactStressActions,Foreign key: scenario_id,PASS,Invalid keys: []; Null keys: 0
+FactKPI,Expected historical KPI missing values,PASS,Expected=39; Actual=39
+FactStressKPI,Stressed KPI completeness,PASS,Missing KPI values: 0
+FactHealthScore,Available historical health scores,PASS,Expected=12; Actual=12
+FactStressHealth,Stress health score range,PASS,All stress health scores must be between 0 and 100
+FactStressKPI,Historical and stress baseline reconciliation,PASS,Compared=90; Mismatches=0

@@ -1,0 +1,31 @@
+﻿kpi_key,kpi_name,kpi_category,unit,formula,interpretation,direction,requires_previous_year,debt_sensitive,kpi_sort_order
+revenue_growth_yoy,Revenue Growth YoY,Growth,Percentage,(Current Revenue - Previous Revenue) / Previous Revenue * 100,Measures annual growth in company revenue.,higher_preferred,True,False,1
+net_income_growth_yoy,Net Income Growth YoY,Growth,Percentage,(Current Net Income - Previous Net Income) / Previous Net Income * 100,Measures annual growth in net profitability.,higher_preferred,True,False,2
+operating_income_growth_yoy,Operating Income Growth YoY,Growth,Percentage,(Current Operating Income - Previous Operating Income) / Previous Operating Income * 100,Measures growth in operating profitability.,higher_preferred,True,False,3
+revenue_cagr,Revenue CAGR,Growth,Percentage,((Ending Revenue / Beginning Revenue) ** (1 / Number of Years) - 1) * 100,Measures annualized revenue growth over the 2021-2025 analysis period.,higher_preferred,False,False,4
+total_assets_growth_yoy,Total Assets Growth YoY,Growth,Percentage,(Current Total Assets - Previous Total Assets) / Previous Total Assets * 100,Measures expansion or contraction of the company asset base.,context_dependent,True,False,5
+gross_profit_margin,Gross Profit Margin,Profitability,Percentage,Gross Profit / Revenue * 100,Measures profitability after direct revenue costs.,higher_preferred,False,False,6
+operating_profit_margin,Operating Profit Margin,Profitability,Percentage,Operating Income / Revenue * 100,Measures profitability from business operations.,higher_preferred,False,False,7
+net_profit_margin,Net Profit Margin,Profitability,Percentage,Net Income / Revenue * 100,Measures net profit generated per dollar of revenue.,higher_preferred,False,False,8
+return_on_assets,Return on Assets,Profitability,Percentage,Net Income / Average Total Assets * 100,Measures profitability relative to the average asset base.,higher_preferred,True,False,9
+return_on_equity,Return on Equity,Profitability,Percentage,Net Income / Average Shareholders Equity * 100,Measures profitability relative to average book equity. Interpret alongside financial leverage.,context_dependent,True,False,10
+current_ratio,Current Ratio,Liquidity,Ratio,Current Assets / Current Liabilities,Measures short-term asset coverage of current liabilities.,context_dependent,False,False,11
+cash_ratio,Cash Ratio,Liquidity,Ratio,Cash and Cash Equivalents / Current Liabilities,Measures immediate cash coverage of current liabilities.,context_dependent,False,False,12
+working_capital,Working Capital,Liquidity,USD,Current Assets - Current Liabilities,Measures the difference between short-term assets and liabilities.,context_dependent,False,False,13
+working_capital_to_revenue,Working Capital to Revenue,Liquidity,Percentage,Working Capital / Revenue * 100,Measures working capital relative to annual revenue.,context_dependent,False,False,14
+operating_cash_flow_ratio,Operating Cash Flow Ratio,Liquidity,Ratio,Operating Cash Flow / Current Liabilities,Measures annual operating cash generation relative to year-end current liabilities.,higher_preferred,False,False,15
+total_debt,Total Debt,Solvency,USD,Short-Term Debt + Long-Term Debt,Measures total borrowing under the project debt definition.,context_dependent,False,True,16
+debt_to_equity_ratio,Debt-to-Equity Ratio,Solvency,Ratio,Total Debt / Shareholders Equity,Measures borrowing relative to book equity.,context_dependent,False,True,17
+debt_to_assets_ratio,Debt-to-Assets Ratio,Solvency,Percentage,Total Debt / Total Assets * 100,Measures borrowing relative to the company asset base.,context_dependent,False,True,18
+liabilities_to_assets_ratio,Liabilities-to-Assets Ratio,Solvency,Percentage,Total Liabilities / Total Assets * 100,Measures total accounting liabilities relative to total assets.,context_dependent,False,False,19
+equity_to_assets_ratio,Equity-to-Assets Ratio,Solvency,Percentage,Shareholders Equity / Total Assets * 100,Measures book equity relative to total assets.,context_dependent,False,False,20
+asset_turnover_ratio,Asset Turnover Ratio,Efficiency,Ratio,Revenue / Average Total Assets,Measures revenue generated per dollar of average assets.,higher_preferred,True,False,21
+equity_multiplier,Equity Multiplier,Efficiency,Ratio,Average Total Assets / Average Shareholders Equity,Measures financial leverage using average assets and average equity.,context_dependent,True,False,22
+operating_expense_ratio,Operating Expense Ratio,Efficiency,Percentage,Operating Expenses / Revenue * 100,Measures operating expenses relative to revenue.,lower_preferred,False,False,23
+cost_of_revenue_ratio,Cost of Revenue Ratio,Efficiency,Percentage,Cost of Revenue / Revenue * 100,Measures direct revenue costs as a percentage of revenue.,lower_preferred,False,False,24
+free_cash_flow,Free Cash Flow,Cash Flow,USD,Operating Cash Flow - Capital Expenditure,Measures cash remaining after capital expenditure.,higher_preferred,False,False,25
+free_cash_flow_margin,Free Cash Flow Margin,Cash Flow,Percentage,Free Cash Flow / Revenue * 100,Measures free cash flow generated per dollar of revenue.,higher_preferred,False,False,26
+operating_cash_flow_margin,Operating Cash Flow Margin,Cash Flow,Percentage,Operating Cash Flow / Revenue * 100,Measures operating cash generation relative to revenue.,higher_preferred,False,False,27
+free_cash_flow_growth,Free Cash Flow Growth,Cash Flow,Percentage,(Current Free Cash Flow - Previous Free Cash Flow) / Previous Free Cash Flow * 100,Measures annual growth in free cash flow.,higher_preferred,True,False,28
+capital_expenditure_to_revenue,Capital Expenditure to Revenue,Cash Flow,Percentage,Capital Expenditure / Revenue * 100,Measures capital investment intensity relative to revenue.,context_dependent,False,False,29
+cash_conversion_ratio,Cash Conversion Ratio,Cash Flow,Ratio,Operating Cash Flow / Net Income,Measures operating cash generation relative to reported net income.,context_dependent,False,False,30

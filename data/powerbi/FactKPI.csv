@@ -1,0 +1,451 @@
+﻿ticker,fiscal_year,financial_data_status,debt_data_quality_status,source_warning_count,kpi_key,kpi_value,value_available
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,3.030203626403366,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.0988381918039714,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.2784485300563432,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,58.22064037483222,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,current_ratio,1.0745531195957954,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,35.532276169366554,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,1.9768426058012363,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,17.974256556942695,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,92953000000.0,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,25.40969938521173,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,41.77935962516778,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,82.02574344305731,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,25.88179335569424,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,28.439903011615097,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,0.8291135709788733,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,11.99698209760618,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,29.782377527561593,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,return_on_assets,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,return_on_equity,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,,False
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,total_debt,124719000000.0,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,working_capital,9355000000.0,True
+AAPL,2021,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,2.557289573748623,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,1.1206368107173357,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,2.715505873283155,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.2239211246154926,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.15356340351469652,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,56.69036943863991,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,current_ratio,0.8793560286267226,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,34.03750478377344,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,2.3695334701610355,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,6.186222112832053,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,14.364644016385311,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,111443000000.0,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,19.89177326175594,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,28.261498042238948,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,43.30963056136009,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,85.63535598361469,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,5.410857625686523,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,25.309640705199733,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,30.977003915522104,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,0.7932810328479952,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,13.020886165831492,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,9.626522501353845,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,30.288744395528592,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,return_on_assets,28.362915040276686,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,return_on_equity,175.45929220653645,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,,False
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,7.7937876041846055,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,0.49942735369029234,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,total_debt,120069000000.0,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,working_capital,-18577000000.0,True
+AAPL,2022,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,-4.711052727678481,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,1.0868122800699807,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,2.859230076835775,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.1396773029537606,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.20621713876730807,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,55.86887042279244,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,current_ratio,0.9880116717592975,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,31.50690759338936,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,1.7875325845589418,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,6.251998794518605,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,17.625920705195654,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,99584000000.0,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,-10.641314393905404,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,25.981710737440807,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,44.13112957720756,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,82.37407929480435,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,-2.8135426790777833,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,25.30623426432028,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,28.840940814276582,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,0.7607495802020535,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,14.30971731218284,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,-4.300174987650393,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,29.821412265024723,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,return_on_assets,27.503126160791,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,return_on_equity,171.94951160275843,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,,False
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,-2.8004605303199366,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,-0.04875905373417811,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,total_debt,111088000000.0,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,working_capital,-1742000000.0,True
+AAPL,2023,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,-0.4544920881328515,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,1.0898973330564703,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,2.415896275269477,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.2615643936161134,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.16975259648963673,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,53.79365018476607,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,current_ratio,0.8673125765340832,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,29.21502548084827,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,1.872326602282704,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,6.025080607241217,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,15.603594717518767,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,108807000000.0,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,9.2615279562982,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,27.825386474356517,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,46.206349815233935,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,84.39640528248124,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,-3.3599670086086912,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,23.971255769943866,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,30.24128274962599,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,0.6704045534944896,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,14.696126945158362,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,7.799581805933456,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,31.510222870075566,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,return_on_assets,26.12620773367635,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,return_on_equity,157.41250755692886,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,,False
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,2.021994077514121,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,3.5160515396374756,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,total_debt,106629000000.0,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,working_capital,-23405000000.0,True
+AAPL,2024,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,-5.985397726546217,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,1.149265210481331,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,3.0553079216937675,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,0.995286135166503,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.21695214060169896,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,53.094835892839555,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,current_ratio,0.8932929222186667,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,27.46262258483859,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,1.3380304612588665,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,5.54181492619545,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,20.524661717342955,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,98767000000.0,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,-9.227347505215656,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,23.732882225869314,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,46.90516410716045,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,79.47533828265705,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,19.495177946573357,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,26.91506412181824,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,26.788190147563085,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,0.6730744848488508,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,14.934364344568568,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,7.981106349824699,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,31.970799762591884,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,return_on_assets,30.93254683307996,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,return_on_equity,171.42244974480232,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,3.275991627577457,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,6.425511782832739,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,-1.5724149268453065,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,total_debt,98657000000.0,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,working_capital,-17674000000.0,True
+AAPL,2025,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,-4.246914054897023,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,asset_turnover_ratio,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,capital_expenditure_to_revenue,9.563843702573777,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,cash_conversion_ratio,1.2054239606486656,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,cash_ratio,0.32597192392691504,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,cost_of_revenue_ratio,43.06019709901916,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,current_ratio,2.928113424845146,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,debt_to_assets_ratio,3.575047040092633,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,debt_to_equity_ratio,0.05104218411588213,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,equity_multiplier,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,equity_to_assets_ratio,70.04102786777558,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow,67012000000.0,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow_growth,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow_margin,26.010239212535467,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,gross_profit_margin,56.93980290098084,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,liabilities_to_assets_ratio,29.95897213222441,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,net_income_growth_yoy,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,net_profit_margin,29.511677282377917,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_cash_flow_margin,35.574082915109244,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_cash_flow_ratio,1.4264014691692346,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_expense_ratio,26.387514215737646,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_income_growth_yoy,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_profit_margin,30.55228868524319,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,return_on_assets,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,return_on_equity,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,revenue_cagr,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,revenue_growth_yoy,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,total_assets_growth_yoy,,False
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,total_debt,12844000000.0,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,working_capital,123889000000.0,True
+GOOGL,2021,Conditional Pass,Provisional - Source Verification Required,2,working_capital_to_revenue,48.08664904497413,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,asset_turnover_ratio,0.7807412233000061,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,capital_expenditure_to_revenue,11.131892686928113,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,cash_conversion_ratio,1.5256286266924566,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,cash_ratio,0.3157142857142857,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,cost_of_revenue_ratio,44.62055749621689,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,current_ratio,2.377994227994228,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,debt_to_assets_ratio,3.5199198388015245,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,debt_to_equity_ratio,0.050194421887688176,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,equity_multiplier,1.4268648368680075,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,equity_to_assets_ratio,70.12571728941259,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow,60010000000.0,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow_growth,-10.448874828388945,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow_margin,21.217242500954615,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,gross_profit_margin,55.37944250378312,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,liabilities_to_assets_ratio,29.874282710587412,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,net_income_growth_yoy,-21.12372259413676,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,net_profit_margin,21.203807153261963,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_cash_flow_margin,32.34913518788273,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_cash_flow_ratio,1.3202741702741703,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_expense_ratio,28.9181716613161,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_income_growth_yoy,-4.919074116421475,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_profit_margin,26.46127084246701,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,return_on_assets,16.554686335455163,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,return_on_equity,23.621299817440264,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,revenue_cagr,,False
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,revenue_growth_yoy,9.780815643715771,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,total_assets_growth_yoy,1.6689490853624593,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,total_debt,12857000000.0,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,working_capital,95495000000.0,True
+GOOGL,2022,Conditional Pass,Provisional - Source Verification Required,2,working_capital_to_revenue,33.76338231342545,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,0.8008639286347009,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,10.491746748472645,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.3787654990175486,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.29393502334563765,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,43.37495201597949,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,current_ratio,2.096584936563424,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,3.19837372512376,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,0.045416209387428144,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,1.4228420289774486,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,70.4236167717052,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,69495000000.0,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,15.805699050158307,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,22.60779325556127,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,56.625047984020505,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,29.576383228294794,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,23.049089575135064,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,24.006649446638516,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,33.09954000403391,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,1.2436257853179162,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,29.203237538793857,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,12.627936185564256,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,27.421810445226647,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,return_on_assets,19.226059589190992,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,return_on_equity,27.355645635125843,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,,False
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,8.682770227269513,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,10.164702790310571,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,total_debt,12870000000.0,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,working_capital,89716000000.0,True
+GOOGL,2023,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,29.18599582295035,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,0.8210140644204877,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,15.009228096840735,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.2515132144069998,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.2633019905298355,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,41.79956459382089,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,current_ratio,1.8369313974102914,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,3.1497636899896944,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,0.0436256475249474,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,1.4013144595480744,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,72.19981521623254,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,72764000000.0,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,4.7039355349305705,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,20.788645155392008,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,58.20043540617911,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,27.800184783767456,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,35.67043837658378,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,28.603671811164,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,35.79787325223274,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,1.405926707210341,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,26.090658194721417,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,33.3325424412466,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,32.1097772114577,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,return_on_assets,23.484016851033488,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,return_on_equity,32.90849238162386,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,,False
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,13.866243322901553,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,11.894868685262132,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,total_debt,14182000000.0,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,working_capital,74589000000.0,True
+GOOGL,2024,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,21.310046911873105,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,0.7705820071408281,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,22.700801318650765,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.2462207762729818,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.2988758577059711,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,40.34768491396002,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,current_ratio,2.005333592875566,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,8.154636213821707,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,0.11689643962289141,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,1.4122218035007814,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,69.75949173583568,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,73266000000.0,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,0.6899015996921555,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,18.187550268595658,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,59.65231508603998,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,30.24050826416432,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,32.01422321660441,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,32.80987796522654,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,40.888351587246426,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,1.603124239622366,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,27.619676493659952,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,14.813595515615269,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,32.032638592380025,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,return_on_assets,25.2827016164899,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,return_on_equity,35.70478247421149,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,11.822709300933298,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,15.090081081544376,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,32.209454177179204,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,total_debt,48543000000.0,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,working_capital,103293000000.0,True
+GOOGL,2025,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,25.641452104578537,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,asset_turnover_ratio,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,capital_expenditure_to_revenue,12.268573604302508,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,cash_conversion_ratio,1.2524685413980512,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,cash_ratio,0.1604385440517951,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,cost_of_revenue_ratio,31.074199228975296,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,current_ratio,2.0799936835218875,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,debt_to_assets_ratio,17.42050877976146,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,debt_to_equity_ratio,0.4095134800123954,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,equity_multiplier,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,equity_to_assets_ratio,42.53952465553555,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow,56118000000.0,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow_growth,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow_margin,33.386083480081865,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,gross_profit_margin,68.9258007710247,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,liabilities_to_assets_ratio,57.46047534446445,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,net_income_growth_yoy,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,net_profit_margin,36.451739564989765,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_cash_flow_margin,45.65465708438437,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_cash_flow_ratio,0.8655830898857394,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_expense_ratio,27.3309218980534,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_income_growth_yoy,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,operating_profit_margin,41.5948788729713,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,return_on_assets,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,return_on_equity,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,revenue_cagr,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,revenue_growth_yoy,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,total_assets_growth_yoy,,False
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,total_debt,58146000000.0,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,working_capital,95749000000.0,True
+MSFT,2021,Conditional Pass,Provisional - Source Verification Required,2,working_capital_to_revenue,56.963614297272855,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,asset_turnover_ratio,0.5676055188879776,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,capital_expenditure_to_revenue,12.047208352246935,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,cash_conversion_ratio,1.224050702521378,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,cash_ratio,0.14651563913253823,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,cost_of_revenue_ratio,31.5983255157109,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,current_ratio,1.7846069708251824,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,debt_to_assets_ratio,13.644611336476265,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,debt_to_equity_ratio,0.2989095843691081,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,equity_multiplier,2.2643470651152238,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,equity_to_assets_ratio,45.64795526806271,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow,65149000000.0,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow_growth,16.092875726148474,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,free_cash_flow_margin,32.85872799717557,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,gross_profit_margin,68.4016744842891,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,liabilities_to_assets_ratio,54.35204473193729,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,net_income_growth_yoy,18.715216007572913,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,net_profit_margin,36.68633681343622,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_cash_flow_margin,44.905936349422504,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_cash_flow_ratio,0.9364022633095643,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_expense_ratio,26.34639632823927,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_income_growth_yoy,19.261685451112765,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,operating_profit_margin,42.05527815604983,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,return_on_assets,20.82336724308958,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,return_on_equity,47.15133050270639,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,revenue_cagr,,False
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,revenue_growth_yoy,17.956070629670172,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,total_assets_growth_yoy,9.3058580677634,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,total_debt,49781000000.0,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,working_capital,74602000000.0,True
+MSFT,2022,Conditional Pass,Provisional - Source Verification Required,2,working_capital_to_revenue,37.626468956473495,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,0.5455989577969558,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,13.26333671519241,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.2103481156976825,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.3332149132492871,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,31.079914116508977,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,current_ratio,1.76916725076573,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,11.465959182088277,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,0.2290578645446919,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,2.083929553472027,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,50.05704215779559,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,59475000000.0,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,-8.709266450751354,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,28.06549795908737,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,68.92008588349103,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,49.9429578422044,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,-0.5182985509637328,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,34.14623787839464,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,41.32883467427978,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,0.84092982169776,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,27.147205247386925,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,6.164326061667246,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,41.7728806361041,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,return_on_assets,18.63015179913905,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,return_on_equity,38.82392391989591,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,,False
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,6.882029555656429,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,12.919636004824032,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,total_debt,47237000000.0,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,working_capital,80108000000.0,True
+MSFT,2023,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,37.80194889460397,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,0.5304872968243954,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,18.144842160230414,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.345057638195516,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.14618552751305014,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,30.235556172028623,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,current_ratio,1.2749549031815206,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,10.080775065750553,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,0.19230697601656752,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,1.946785338108279,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,52.4202255922431,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,74071000000.0,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,24.541403951240017,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,30.218013886962407,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,69.76444382797138,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,47.5797744077569,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,21.80041735188845,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,35.955972944084984,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,48.36285604719283,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,0.9462190508117427,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,25.120144254697664,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,23.6209798583419,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,44.64429957327371,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,return_on_assets,19.074186891798746,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,return_on_equity,37.13334737729092,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,,False
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,15.66996201307128,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,24.31864963007554,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,total_debt,51630000000.0,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,working_capital,34448000000.0,True
+MSFT,2024,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,14.053410138624848,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,asset_turnover_ratio,0.49811256703260176,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,capital_expenditure_to_revenue,22.912850875324786,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,cash_conversion_ratio,1.3371238903291696,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,cash_ratio,0.2141511705306689,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,cost_of_revenue_ratio,31.176257613834817,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,current_ratio,1.3534464445042416,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,debt_to_assets_ratio,6.971048605580264,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,debt_to_equity_ratio,0.12562922332951942,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,equity_multiplier,1.848443352136428,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,equity_to_assets_ratio,55.4890687121064,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,free_cash_flow,71611000000.0,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_growth,-3.3211378272198298,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,free_cash_flow_margin,25.418849654271558,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,gross_profit_margin,68.8237423861652,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,liabilities_to_assets_ratio,44.5109312878936,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,net_income_growth_yoy,15.539620586366523,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,net_profit_margin,36.146015248967075,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_margin,48.33170052959635,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,operating_cash_flow_ratio,0.964197198657395,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,operating_expense_ratio,23.201786145305334,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,operating_income_growth_yoy,17.449032741494797,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,operating_profit_margin,45.62195624085985,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,return_on_assets,18.004784443662558,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,return_on_equity,33.280824111537434,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,revenue_cagr,13.781533854254713,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,revenue_growth_yoy,14.93215623240672,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,total_assets_growth_yoy,20.860546349502012,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,total_debt,43151000000.0,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,working_capital,49913000000.0,True
+MSFT,2025,Conditional Pass,Debt Definition Review Required,1,working_capital_to_revenue,17.716985418352714,True

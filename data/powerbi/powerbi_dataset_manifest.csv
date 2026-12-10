@@ -1,0 +1,24 @@
+table_name,table_type,grain,primary_key,source,filename,row_count,column_count,null_cells
+DimCompany,Dimension,One row per company,ticker,Project company configuration,DimCompany.csv,3,3,0
+DimFiscalYear,Dimension,One row per fiscal year,fiscal_year,Project fiscal year configuration,DimFiscalYear.csv,5,3,0
+DimScenario,Dimension,One row per stress scenario,scenario_id,stress_testing/stress_scenario_dictionary.csv,DimScenario.csv,16,11,0
+DimKPI,Dimension,One row per financial KPI,kpi_key,src/kpi_config.py,DimKPI.csv,30,10,0
+DimWarningRule,Dimension,One row per early warning rule,rule_id,src/warning_config.py,DimWarningRule.csv,17,12,0
+FactFinancials,Fact,One row per company and fiscal year,"ticker, fiscal_year",processed/annual_financial_data.csv,FactFinancials.csv,15,25,0
+FactHealthScore,Fact,One row per company and fiscal year,"ticker, fiscal_year",scoring/financial_health_scores.csv,FactHealthScore.csv,15,21,9
+FactRiskProfile,Fact,One row per company and fiscal year,"ticker, fiscal_year",warnings/company_risk_profiles.csv,FactRiskProfile.csv,15,23,6
+FactKPI,Fact,"One row per company, fiscal year and KPI","ticker, fiscal_year, kpi_key",kpi/financial_kpis.csv,FactKPI.csv,450,8,39
+FactCategoryScore,Fact,"One row per company, year and scoring category","ticker, fiscal_year, category",scoring/category_health_scores.csv,FactCategoryScore.csv,90,13,12
+FactWarnings,Fact,"One row per company, year and warning rule","ticker, fiscal_year, rule_id",warnings/financial_warning_evaluations.csv,FactWarnings.csv,255,28,438
+FactPersistentRisk,Fact,One row per persistent company-year warning,"ticker, fiscal_year, rule_id",warnings/persistent_financial_risks.csv,FactPersistentRisk.csv,11,29,0
+FactManagementActions,Fact,One row per consolidated historical action,action_key,warnings/consolidated_management_actions.csv,FactManagementActions.csv,23,24,0
+FactDataQuality,Fact,One row per source data quality note,quality_note_key,processed/financial_data_quality_notes.csv,FactDataQuality.csv,6,7,0
+FactStressFinancials,Fact,"One row per company, fiscal year and scenario","ticker, fiscal_year, scenario_id",stress_testing/stressed_financial_statements.csv,FactStressFinancials.csv,48,44,0
+FactStressHealth,Fact,"One row per company, fiscal year and scenario","ticker, fiscal_year, scenario_id",stress_testing/stressed_financial_health_scores.csv,FactStressHealth.csv,48,27,0
+FactStressRisk,Fact,"One row per company, fiscal year and scenario","ticker, fiscal_year, scenario_id",stress_testing/stress_scenario_risk_profiles.csv,FactStressRisk.csv,48,30,8
+FactStressBreakEven,Fact,"One row per company, fiscal year and scenario","ticker, fiscal_year, scenario_id",stress_testing/stress_break_even_results.csv,FactStressBreakEven.csv,48,37,0
+FactStressResilience,Fact,"One row per company, fiscal year and scenario","ticker, fiscal_year, scenario_id",stress_testing/stress_financial_resilience_scores.csv,FactStressResilience.csv,48,95,0
+FactStressRankings,Fact,"One row per company, fiscal year and scenario","ticker, fiscal_year, scenario_id",stress_testing/stress_resilience_peer_rankings.csv,FactStressRankings.csv,48,103,0
+FactStressKPI,Fact,"One row per company, year, scenario and KPI","ticker, fiscal_year, scenario_id, kpi_key",stress_testing/stressed_financial_kpis.csv,FactStressKPI.csv,1440,9,0
+FactStressWarnings,Fact,"One row per company, year, scenario and warning rule","ticker, fiscal_year, scenario_id, rule_id",stress_testing/stress_warning_evaluations.csv,FactStressWarnings.csv,816,34,621
+FactStressActions,Fact,One row per consolidated scenario action,action_key,stress_testing/stress_consolidated_management_actions.csv,FactStressActions.csv,146,23,0
