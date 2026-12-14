@@ -46,3 +46,13 @@ Thumbs.db
 *.bak
 # Raw SEC EDGAR datasets
 data/raw/*.json
+# Local documentation archive
+/project_documentation.zip
+
+# Original Power BI backup
+/dashboard/financial_health_dashboard.pbix
+
+# Private learning and interview documents
+Private_Project_Learning_Manual.pdf
+Private_Project_Learning_Manual.docx
+Financial_Health_Project_Interview_QA.pdf
